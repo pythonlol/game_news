@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:17:19.637Z",
+  "updatedAt": "2026-11-29T13:58:12.266Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -2512,6 +2512,14 @@
     "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence": {
       "reason": "low-value",
       "at": "2026-11-29T08:17:19.637Z"
+    },
+    "https://www.gamespot.com/articles/zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-first-timer/": {
+      "reason": "low-value",
+      "at": "2026-11-29T13:58:12.266Z"
+    },
+    "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best": {
+      "reason": "low-value",
+      "at": "2026-11-29T13:58:12.266Z"
     }
   }
 }
