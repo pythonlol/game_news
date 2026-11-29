@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:54:58.790Z",
+  "updatedAt": "2026-11-29T08:17:19.637Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -2496,6 +2496,22 @@
     "https://news.xbox.com/en-us/2026/11/24/microsoft-flight-simulator-announces-a-marketplace-exclusive-the-inibuilds-global-jet/": {
       "reason": "low-value",
       "at": "2026-11-28T13:54:58.790Z"
+    },
+    "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps": {
+      "reason": "non-game",
+      "at": "2026-11-29T08:17:19.637Z"
+    },
+    "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang": {
+      "reason": "low-value",
+      "at": "2026-11-29T08:17:19.637Z"
+    },
+    "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet": {
+      "reason": "low-value",
+      "at": "2026-11-29T08:17:19.637Z"
+    },
+    "https://www.nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence": {
+      "reason": "low-value",
+      "at": "2026-11-29T08:17:19.637Z"
     }
   }
 }

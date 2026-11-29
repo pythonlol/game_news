@@ -1,13 +1,8 @@
 {
-  "updatedAt": "2026-11-28T13:54:58.790Z",
+  "updatedAt": "2026-11-29T08:17:19.637Z",
   "sources": [
     {
       "name": "Xbox Wire",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·腾讯",
       "status": "ok",
       "count": 10
     },
@@ -17,22 +12,12 @@
       "count": 10
     },
     {
-      "name": "Steam 官方新闻",
-      "status": "ok",
-      "count": 20
-    },
-    {
       "name": "PlayStation Blog",
       "status": "ok",
       "count": 10
     },
     {
-      "name": "必应资讯·原神",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·网易",
+      "name": "必应资讯·腾讯",
       "status": "ok",
       "count": 10
     },
@@ -42,14 +27,29 @@
       "count": 10
     },
     {
+      "name": "必应资讯·网易",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "必应资讯·原神",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "name": "必应资讯·Xbox",
       "status": "ok",
       "count": 10
     },
     {
+      "name": "Steam 官方新闻",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "name": "必应资讯·暴雪",
       "status": "ok",
-      "count": 0
+      "count": 10
     },
     {
       "name": "GameSpot",
@@ -62,6 +62,11 @@
       "count": 100
     },
     {
+      "name": "PC Gamer",
+      "status": "ok",
+      "count": 50
+    },
+    {
       "name": "Gematsu",
       "status": "ok",
       "count": 20
@@ -72,11 +77,6 @@
       "count": 20
     },
     {
-      "name": "PC Gamer",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "name": "Rock Paper Shotgun",
       "status": "ok",
       "count": 100
@@ -85,6 +85,11 @@
       "name": "Nintendo Life",
       "status": "ok",
       "count": 20
+    },
+    {
+      "name": "游民星空",
+      "status": "ok",
+      "count": 101
     },
     {
       "name": "机核",
@@ -102,14 +107,9 @@
       "count": 12
     },
     {
-      "name": "游民星空",
-      "status": "ok",
-      "count": 103
-    },
-    {
       "name": "17173",
       "status": "ok",
-      "count": 25
+      "count": 24
     }
   ]
 }
