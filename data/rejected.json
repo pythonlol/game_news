@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:58:12.266Z",
+  "updatedAt": "2026-11-30T09:24:53.593Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -2520,6 +2520,54 @@
     "https://www.nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best": {
       "reason": "low-value",
       "at": "2026-11-29T13:58:12.266Z"
+    },
+    "https://news.17173.com/content/11302026/151427199.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://news.17173.com/content/11302026/151416368.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://news.17173.com/content/11302026/140356124.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://news.17173.com/content/11302026/100614419.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://news.17173.com/content/11302026/100551029.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://news.17173.com/content/11302026/100448391.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://news.17173.com/content/11302026/100157550.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://www.gamersky.com/news/202611/2256260.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://www.gamersky.com/news/202611/2256081.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://www.gamersky.com/news/202611/2255866.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://www.ign.com/articles/nintendo-switch-2-gaming-pillow-deal-cyber-monday-2026": {
+      "reason": "non-game",
+      "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://www.ign.com/articles/lego-pokemon-up-scaled-red-minifigure-black-friday-deal-2026": {
+      "reason": "non-game",
+      "at": "2026-11-30T09:24:53.593Z"
     }
   }
 }
