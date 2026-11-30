@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:24:53.593Z",
+  "updatedAt": "2026-11-30T16:35:38.108Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -2568,6 +2568,42 @@
     "https://www.ign.com/articles/lego-pokemon-up-scaled-red-minifigure-black-friday-deal-2026": {
       "reason": "non-game",
       "at": "2026-11-30T09:24:53.593Z"
+    },
+    "https://www.3dmgame.com/news/202611/3961693.html": {
+      "reason": "low-value",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.gamersky.com/news/202611/2256568.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.ign.com/articles/metroid-prime-4-beyond-drops-to-30-on-switch-2-for-cyber-monday": {
+      "reason": "low-value",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.gamersky.com/news/202611/2256561.shtml": {
+      "reason": "low-value",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.ign.com/articles/nintendo-switch-2-cyber-monday-deals-2026": {
+      "reason": "low-value",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.gamersky.com/news/202611/2256544.shtml": {
+      "reason": "non-game",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time": {
+      "reason": "non-game",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.gamersky.com/news/202611/2256017.shtml": {
+      "reason": "non-game",
+      "at": "2026-11-30T16:35:38.108Z"
+    },
+    "https://www.gcores.com/articles/222877": {
+      "reason": "low-value",
+      "at": "2026-11-30T16:35:38.108Z"
     }
   }
 }
