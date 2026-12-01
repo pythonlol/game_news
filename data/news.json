@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:35:38.108Z",
+  "updatedAt": "2026-12-01T16:59:53.248Z",
   "items": [
     {
       "title": "Steam周销量排行榜:《EA SPORTS FC 27》登顶|2026年11月第3周",
@@ -1963,8 +1963,7 @@
       "summary": "Grab it from the costume shop. Rayman Legends Retold arrives this December and you'll be able to dress him up in all sorts of costumes. We've already got a look at the Assassin's Creed one and some ot",
       "source": "Nintendo Life",
       "companies": [
-        "ubisoft",
-        "nintendo"
+        "ubisoft"
       ],
       "titleZh": "《雷曼传奇重制版》揭晓 Switch 2 专属疯兔服装",
       "summaryZh": "从服装店买它。 《雷曼传奇重述》将于今年 12 月上市，您将能够为他穿上各种服装。我们已经了解了《刺客信条》和其他一些内容",
@@ -5634,6 +5633,78 @@
       "companies": [
         "mihoyo"
       ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Steam Deck 2026年11月游玩榜出炉 《影之刃零》新进前50",
+      "link": "https://www.3dmgame.com/news/202612/3961823.html",
+      "date": "2026-12-01T16:58:49.783Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "valve"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "61% of Steam users reckon Valve has a \"monopoly\", but most don't really care because the user experience is so good",
+      "link": "https://www.eurogamer.net/steam-monopoly-player-survey-platform-features",
+      "date": "2026-12-01T16:14:40.000Z",
+      "summary": "Steam's dominance of the PC platform has often been described as a functional monopoly, given the store's sheer scale and reach compared to all its competitors. That sentiment is most frequently share",
+      "source": "Eurogamer",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "61% 的 Steam 用户认为 Valve 具有“垄断性”，但大多数人并不在意，因为用户体验非常好",
+      "summaryZh": "与所有竞争对手相比，Steam 在 PC 平台上的主导地位经常被描述为功能垄断，因为该商店的规模和覆盖范围都非常巨大。这种情绪是最常分享的",
+      "qualityScore": 3
+    },
+    {
+      "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
+      "link": "https://www.eurogamer.net/steam-next-fest-february-2027-cancelled",
+      "date": "2026-12-01T09:04:20.000Z",
+      "summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit play",
+      "source": "Eurogamer",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "Valve 取消了 2027 年 2 月的 Steam Next Fest，因为它无法处理游戏和演示提交的数量，但没有提及 AI 问题",
+      "summaryZh": "Valve 宣布取消即将于 2027 年 2 月举行的 Steam Next Fest。 Next Fests 是游戏开发者发布演示以宣传其即将推出的游戏并招揽玩家的活动",
+      "qualityScore": 5
+    },
+    {
+      "title": "米哈游为什么要做一款治愈的“慢生活”游戏？对话《星布谷地》团队",
+      "link": "https://www.yystv.cn/p/14692",
+      "date": "2026-12-01T08:00:00.000Z",
+      "summary": "在一向以强世界观、重度二次元内容见长的米哈游作品中，即将于12月4日公测的新作《星布谷地》，选择了一条不寻常的路线——一头扎进了强调“慢生活”与“轻社交”的生活模拟赛道，把舞台搬到了一颗漂浮在宇宙中的小星球上。 与米哈游过往强二次元画风的风格相比，《星布谷地》呈现出的更多是一种成人童话质感，以及富含生活气息的新鲜。 如果你稍微观察过游戏的玩法，会发现《星布谷地》在“连接感”上做了很多尝试，任何风格",
+      "source": "游研社",
+      "companies": [
+        "mihoyo"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "《原神》《影之刃零》《鸣潮》入围，TGA 2026「玩家之声」投票开启",
+      "link": "https://www.gcores.com/articles/222942",
+      "date": "2026-12-01T02:48:13.000Z",
+      "summary": "<站内投票入口> TGA 2026「玩家之声」提名名单现已正式公布，《原神》《影之刃零》《鸣潮》三款国产游戏入围。作为游戏大奖中唯一由玩家100%票选决定的奖项，本次投票将12月2日上午10点截止，与其他奖项所有公开投票同步截止。最终获胜者将作为全球玩家的年度之选，在 TGA 舞台上隆重揭晓。 入选名单如下： 《007 初露锋芒》 《皇牌空战8：希孚之翼》 《弧光猎人》 《大步走》 《使命召唤：现",
+      "source": "机核",
+      "companies": [
+        "mihoyo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+      "link": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+      "date": "2026-11-30T23:20:43.000Z",
+      "summary": "Improvements enabling Steam to deal with the deluge will hopefully be in place in time for the June 2027 event.",
+      "source": "PC Gamer",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "Valve 取消了计划于 2 月份举行的 Steam Next Fest，因为该平台上的“游戏数量大幅增加”，但没有提及这些游戏的来源",
+      "summaryZh": "希望 Steam 能够在 2027 年 6 月的活动中及时完成改进，以应对洪水。",
       "qualityScore": 4
     }
   ]
