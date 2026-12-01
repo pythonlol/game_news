@@ -1,11 +1,6 @@
 {
-  "updatedAt": "2026-12-01T16:59:53.248Z",
+  "updatedAt": "2026-12-01T23:28:49.291Z",
   "sources": [
-    {
-      "name": "PlayStation Blog",
-      "status": "ok",
-      "count": 10
-    },
     {
       "name": "必应资讯·王者荣耀",
       "status": "ok",
@@ -17,12 +12,27 @@
       "count": 20
     },
     {
-      "name": "必应资讯·腾讯",
+      "name": "Xbox Wire",
       "status": "ok",
       "count": 10
     },
     {
-      "name": "Xbox Wire",
+      "name": "PlayStation Blog",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "必应资讯·腾讯",
+      "status": "ok",
+      "count": 9
+    },
+    {
+      "name": "必应资讯·原神",
+      "status": "ok",
+      "count": 14
+    },
+    {
+      "name": "必应资讯·Xbox",
       "status": "ok",
       "count": 10
     },
@@ -42,29 +52,9 @@
       "count": 10
     },
     {
-      "name": "必应资讯·原神",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·Xbox",
-      "status": "ok",
-      "count": 7
-    },
-    {
       "name": "GameSpot",
       "status": "ok",
       "count": 15
-    },
-    {
-      "name": "IGN",
-      "status": "ok",
-      "count": 20
-    },
-    {
-      "name": "Gematsu",
-      "status": "ok",
-      "count": 20
     },
     {
       "name": "Eurogamer",
@@ -72,9 +62,19 @@
       "count": 100
     },
     {
+      "name": "IGN",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "name": "PC Gamer",
       "status": "ok",
       "count": 50
+    },
+    {
+      "name": "Gematsu",
+      "status": "ok",
+      "count": 20
     },
     {
       "name": "Rock Paper Shotgun",
@@ -89,17 +89,12 @@
     {
       "name": "游民星空",
       "status": "ok",
-      "count": 102
+      "count": 99
     },
     {
       "name": "机核",
       "status": "ok",
       "count": 20
-    },
-    {
-      "name": "3DM游戏网",
-      "status": "ok",
-      "count": 34
     },
     {
       "name": "游研社",
@@ -110,6 +105,11 @@
       "name": "17173",
       "status": "ok",
       "count": 25
+    },
+    {
+      "name": "3DM游戏网",
+      "status": "ok",
+      "count": 35
     }
   ]
 }
