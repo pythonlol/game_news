@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-02T22:22:32.942Z",
+  "updatedAt": "2026-12-03T04:36:55.558Z",
   "items": [
+    {
+      "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
+      "link": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
+      "date": "2026-12-02T16:08:12.000Z",
+      "summary": "You can't yet enter tournaments on Linux, though, which I'm sure is devastating.",
+      "source": "PC Gamer",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "Epic 让《堡垒之夜》的反作弊功能在 Linux 上运行，但在 SteamOS 上与 Valve 相比变得被动攻击",
+      "summaryZh": "不过，你还不能参加 Linux 上的锦标赛，我相信这将是毁灭性的。",
+      "qualityScore": 4
+    },
+    {
+      "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
+      "link": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
+      "date": "2026-12-02T16:07:30.000Z",
+      "summary": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly o",
+      "source": "Eurogamer",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "随着 Valve 取消二月 Steam Next Fest，Itch.io 急忙填补空白并宣布举办自己的二月游戏节",
+      "summaryZh": "专注于独立游戏的 PC 游戏平台 Itch.io 嗅到了机遇。大约一天后，Valve 宣布取消二月份的 Steam Next Fest，同时正在研究如何应对日益增加的问题。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Itch.io are hosting a \"New games, demos and more festival\" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative",
+      "link": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative",
+      "date": "2026-12-02T12:30:00.000Z",
+      "summary": "Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest . They put it down to there being a recent \"substantial increase\" in game submissions, meanwhile f",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "Itch.io 正在举办“新游戏、演示和更多节日”，尽管名字很无聊，但听起来它可能是 Steam Next Fest 的盛大替代品",
+      "summaryZh": "就在本周，Valve 宣布取消 2027 年 2 月的 Steam Next Fest。他们将其归因于最近游戏提交量“大幅增加”，同时",
+      "qualityScore": 3
+    },
+    {
+      "title": "类魂动作游戏《牵念星芒》正式公布",
+      "link": "https://www.gcores.com/articles/222974",
+      "date": "2026-12-02T00:45:00.000Z",
+      "summary": "FURYU株式会社在亚洲最大的独立游戏直播活动“INDIE Live Expo”发表全新原创游戏《牵念星芒 ASTERCORD》，并且宣布Steam 版《恸哭幽光／CRYMELIGHT》发售。 《牵念星芒／ASTERCORD》是以遥远未来因人类战争而崩坏的世界为舞台，战败阵营的幸存者亚斯塔与玛丽诺作为战败的善后处理者再次奔赴战场的类魂动作游戏。本作采用切换枪击与近战攻击进行战斗的动作玩法，以及祭奠",
+      "source": "机核",
+      "companies": [
+        "mihoyo"
+      ],
+      "qualityScore": 4
+    },
     {
       "title": "Steam Deck 2026年11月游玩榜出炉 《影之刃零》新进前50",
       "link": "https://www.3dmgame.com/news/202612/3961823.html",
@@ -5702,56 +5752,6 @@
       "date": "2026-10-05T09:44:00.000Z",
       "summary": "",
       "source": "游民星空",
-      "companies": [
-        "mihoyo"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
-      "link": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
-      "date": "2026-12-02T16:08:12.000Z",
-      "summary": "You can't yet enter tournaments on Linux, though, which I'm sure is devastating.",
-      "source": "PC Gamer",
-      "companies": [
-        "valve"
-      ],
-      "titleZh": "Epic 让《堡垒之夜》的反作弊功能在 Linux 上运行，但在 SteamOS 上与 Valve 相比变得被动攻击",
-      "summaryZh": "不过，你还不能参加 Linux 上的锦标赛，我相信这将是毁灭性的。",
-      "qualityScore": 4
-    },
-    {
-      "title": "As Valve cancels February Steam Next Fest, Itch.io rushes to plug the gap and announces a February games festival of its own",
-      "link": "https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled",
-      "date": "2026-12-02T16:07:30.000Z",
-      "summary": "Indie-focused PC gaming platform Itch.io has sniffed an opportunity. A day or so after Valve announced it was cancelling February's Steam Next Fest - while it works out how to deal with increasingly o",
-      "source": "Eurogamer",
-      "companies": [
-        "valve"
-      ],
-      "titleZh": "随着 Valve 取消二月 Steam Next Fest，Itch.io 急忙填补空白并宣布举办自己的二月游戏节",
-      "summaryZh": "专注于独立游戏的 PC 游戏平台 Itch.io 嗅到了机遇。大约一天后，Valve 宣布取消二月份的 Steam Next Fest，同时正在研究如何应对日益增加的问题。",
-      "qualityScore": 4
-    },
-    {
-      "title": "Itch.io are hosting a \"New games, demos and more festival\" and despite its boring name, it sounds like it could be a grand Steam Next Fest alternative",
-      "link": "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative",
-      "date": "2026-12-02T12:30:00.000Z",
-      "summary": "Just this week, Valve announced that they are cancelling the February 2027 edition of Steam Next Fest . They put it down to there being a recent \"substantial increase\" in game submissions, meanwhile f",
-      "source": "Rock Paper Shotgun",
-      "companies": [
-        "valve"
-      ],
-      "titleZh": "Itch.io 正在举办“新游戏、演示和更多节日”，尽管名字很无聊，但听起来它可能是 Steam Next Fest 的盛大替代品",
-      "summaryZh": "就在本周，Valve 宣布取消 2027 年 2 月的 Steam Next Fest。他们将其归因于最近游戏提交量“大幅增加”，同时",
-      "qualityScore": 3
-    },
-    {
-      "title": "类魂动作游戏《牵念星芒》正式公布",
-      "link": "https://www.gcores.com/articles/222974",
-      "date": "2026-12-02T00:45:00.000Z",
-      "summary": "FURYU株式会社在亚洲最大的独立游戏直播活动“INDIE Live Expo”发表全新原创游戏《牵念星芒 ASTERCORD》，并且宣布Steam 版《恸哭幽光／CRYMELIGHT》发售。 《牵念星芒／ASTERCORD》是以遥远未来因人类战争而崩坏的世界为舞台，战败阵营的幸存者亚斯塔与玛丽诺作为战败的善后处理者再次奔赴战场的类魂动作游戏。本作采用切换枪击与近战攻击进行战斗的动作玩法，以及祭奠",
-      "source": "机核",
       "companies": [
         "mihoyo"
       ],
