@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-04T05:44:21.703Z",
+  "updatedAt": "2026-12-05T08:45:55.133Z",
   "items": [
+    {
+      "title": "米哈游新作《星布谷地》官宣今日上线！全新视频公布",
+      "link": "https://www.gamersky.com/news/202612/2259993.shtml",
+      "date": "2026-12-04T03:05:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "mihoyo"
+      ],
+      "qualityScore": 5
+    },
     {
       "title": "Epic gets Fortnite’s anti-cheat working on Linux, but gets passive aggressive with Valve over SteamOS",
       "link": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/",
@@ -5747,25 +5758,16 @@
       "qualityScore": 5
     },
     {
-      "title": "牌面拉满！米哈游《原神》登上央视：约一半玩家来自海外",
-      "link": "https://www.gamersky.com/news/202610/2222060.shtml",
-      "date": "2026-10-05T09:44:00.000Z",
-      "summary": "",
-      "source": "游民星空",
+      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+      "link": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+      "date": "2026-12-04T13:17:52.000Z",
+      "summary": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on &hellip;",
+      "source": "Gematsu",
       "companies": [
         "mihoyo"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "米哈游新作《星布谷地》官宣今日上线！全新视频公布",
-      "link": "https://www.gamersky.com/news/202612/2259993.shtml",
-      "date": "2026-12-04T03:05:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "mihoyo"
-      ],
+      "titleZh": "原神 7.3 版更新“她爱的世界”将于 12 月 16 日推出",
+      "summaryZh": "原神 7.3 版更新被称为“她爱的世界”，将于…",
       "qualityScore": 5
     }
   ]
