@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:45:55.133Z",
+  "updatedAt": "2026-12-05T14:00:30.880Z",
   "sources": [
     {
       "name": "Xbox Wire",
@@ -12,22 +12,22 @@
       "count": 10
     },
     {
-      "name": "必应资讯·王者荣耀",
-      "status": "ok",
-      "count": 10
-    },
-    {
       "name": "Steam 官方新闻",
       "status": "ok",
       "count": 20
     },
     {
-      "name": "必应资讯·网易",
+      "name": "必应资讯·王者荣耀",
       "status": "ok",
       "count": 10
     },
     {
       "name": "必应资讯·原神",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "必应资讯·网易",
       "status": "ok",
       "count": 10
     },
@@ -42,9 +42,9 @@
       "count": 10
     },
     {
-      "name": "必应资讯·暴雪",
+      "name": "IGN",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
       "name": "GameSpot",
@@ -52,14 +52,14 @@
       "count": 15
     },
     {
+      "name": "必应资讯·暴雪",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "name": "Eurogamer",
       "status": "ok",
       "count": 100
-    },
-    {
-      "name": "PlayStation Blog",
-      "status": "ok",
-      "count": 10
     },
     {
       "name": "PC Gamer",
@@ -72,12 +72,12 @@
       "count": 100
     },
     {
-      "name": "Gematsu",
+      "name": "PlayStation Blog",
       "status": "ok",
-      "count": 20
+      "count": 10
     },
     {
-      "name": "IGN",
+      "name": "Gematsu",
       "status": "ok",
       "count": 20
     },
@@ -89,17 +89,12 @@
     {
       "name": "游民星空",
       "status": "ok",
-      "count": 100
+      "count": 99
     },
     {
       "name": "机核",
       "status": "ok",
       "count": 20
-    },
-    {
-      "name": "17173",
-      "status": "ok",
-      "count": 25
     },
     {
       "name": "游研社",
@@ -110,6 +105,11 @@
       "name": "3DM游戏网",
       "status": "ok",
       "count": 34
+    },
+    {
+      "name": "17173",
+      "status": "ok",
+      "count": 25
     }
   ]
 }

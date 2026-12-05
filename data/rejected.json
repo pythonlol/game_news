@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:45:55.133Z",
+  "updatedAt": "2026-12-05T14:00:30.880Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3096,6 +3096,42 @@
     "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/": {
       "reason": "low-value",
       "at": "2026-12-05T08:45:55.133Z"
+    },
+    "https://www.gamersky.com/news/202612/2261248.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://www.gamersky.com/news/202612/2261226.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://www.gamersky.com/news/202612/2261132.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://www.gamersky.com/news/202612/2260819.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://www.gamersky.com/news/202612/2259020.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-05T14:00:30.880Z"
     }
   }
 }

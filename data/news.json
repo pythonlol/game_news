@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-05T08:45:55.133Z",
+  "updatedAt": "2026-12-05T14:00:30.880Z",
   "items": [
+    {
+      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
+      "link": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
+      "date": "2026-12-04T13:17:52.000Z",
+      "summary": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on &hellip;",
+      "source": "Gematsu",
+      "companies": [
+        "mihoyo"
+      ],
+      "titleZh": "原神 7.3 版更新“她爱的世界”将于 12 月 16 日推出",
+      "summaryZh": "原神 7.3 版更新被称为“她爱的世界”，将于…",
+      "qualityScore": 5
+    },
     {
       "title": "米哈游新作《星布谷地》官宣今日上线！全新视频公布",
       "link": "https://www.gamersky.com/news/202612/2259993.shtml",
@@ -5755,19 +5768,6 @@
       "companies": [
         "mihoyo"
       ],
-      "qualityScore": 5
-    },
-    {
-      "title": "Genshin Impact Version version 7.3 update ‘The World She Loves’ launches December 16",
-      "link": "https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16",
-      "date": "2026-12-04T13:17:52.000Z",
-      "summary": "The version 7.3 update for Genshin Impact, dubbed “The World She Loves,” will launch on &hellip;",
-      "source": "Gematsu",
-      "companies": [
-        "mihoyo"
-      ],
-      "titleZh": "原神 7.3 版更新“她爱的世界”将于 12 月 16 日推出",
-      "summaryZh": "原神 7.3 版更新被称为“她爱的世界”，将于…",
       "qualityScore": 5
     }
   ]
