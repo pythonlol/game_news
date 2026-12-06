@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:00:30.880Z",
+  "updatedAt": "2026-12-06T08:30:54.776Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3132,6 +3132,26 @@
     "https://www.gamersky.com/news/202612/2259020.shtml": {
       "reason": "low-value",
       "at": "2026-12-05T14:00:30.880Z"
+    },
+    "https://www.gamersky.com/news/202612/2261357.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-06T08:30:54.776Z"
+    },
+    "https://www.gamersky.com/news/202612/2261317.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-06T08:30:54.776Z"
+    },
+    "https://www.ign.com/articles/best-deals-for-december-5-2026": {
+      "reason": "non-game",
+      "at": "2026-12-06T08:30:54.776Z"
+    },
+    "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game": {
+      "reason": "non-game",
+      "at": "2026-12-06T08:30:54.776Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada": {
+      "reason": "low-value",
+      "at": "2026-12-06T08:30:54.776Z"
     }
   }
 }
