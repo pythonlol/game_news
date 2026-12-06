@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:30:54.776Z",
+  "updatedAt": "2026-12-06T14:11:41.945Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3152,6 +3152,26 @@
     "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada": {
       "reason": "low-value",
       "at": "2026-12-06T08:30:54.776Z"
+    },
+    "https://www.gamersky.com/news/202612/2261499.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-06T14:11:41.945Z"
+    },
+    "https://www.nintendolife.com/features/poll-which-999-nine-hours-nine-persons-nine-doors-box-art-is-the-best": {
+      "reason": "low-value",
+      "at": "2026-12-06T14:11:41.945Z"
+    },
+    "https://www.gamersky.com/news/202612/2261470.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-06T14:11:41.945Z"
+    },
+    "https://www.gamersky.com/news/202612/2261359.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-06T14:11:41.945Z"
+    },
+    "https://www.gcores.com/articles/222767": {
+      "reason": "low-value",
+      "at": "2026-12-06T14:11:41.945Z"
     }
   }
 }

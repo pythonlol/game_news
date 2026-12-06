@@ -1,13 +1,8 @@
 {
-  "updatedAt": "2026-12-06T08:30:54.776Z",
+  "updatedAt": "2026-12-06T14:11:41.945Z",
   "sources": [
     {
       "name": "PlayStation Blog",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·王者荣耀",
       "status": "ok",
       "count": 10
     },
@@ -22,12 +17,7 @@
       "count": 10
     },
     {
-      "name": "Xbox Wire",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·米哈游",
+      "name": "必应资讯·王者荣耀",
       "status": "ok",
       "count": 10
     },
@@ -37,34 +27,14 @@
       "count": 10
     },
     {
-      "name": "必应资讯·原神",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "name": "必应资讯·暴雪",
-      "status": "ok",
-      "count": 0
-    },
-    {
-      "name": "必应资讯·Xbox",
+      "name": "Xbox Wire",
       "status": "ok",
       "count": 10
     },
     {
-      "name": "GameSpot",
+      "name": "必应资讯·原神",
       "status": "ok",
-      "count": 15
-    },
-    {
-      "name": "PC Gamer",
-      "status": "ok",
-      "count": 50
-    },
-    {
-      "name": "Eurogamer",
-      "status": "ok",
-      "count": 100
+      "count": 0
     },
     {
       "name": "IGN",
@@ -72,9 +42,24 @@
       "count": 20
     },
     {
-      "name": "Gematsu",
+      "name": "必应资讯·米哈游",
       "status": "ok",
-      "count": 20
+      "count": 10
+    },
+    {
+      "name": "必应资讯·Xbox",
+      "status": "ok",
+      "count": 7
+    },
+    {
+      "name": "Eurogamer",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "name": "GameSpot",
+      "status": "ok",
+      "count": 15
     },
     {
       "name": "Rock Paper Shotgun",
@@ -82,14 +67,34 @@
       "count": 100
     },
     {
+      "name": "PC Gamer",
+      "status": "ok",
+      "count": 50
+    },
+    {
+      "name": "必应资讯·暴雪",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "name": "Gematsu",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "name": "Nintendo Life",
       "status": "ok",
       "count": 20
     },
     {
+      "name": "17173",
+      "status": "ok",
+      "count": 25
+    },
+    {
       "name": "游民星空",
       "status": "ok",
-      "count": 101
+      "count": 105
     },
     {
       "name": "机核",
@@ -100,11 +105,6 @@
       "name": "游研社",
       "status": "ok",
       "count": 12
-    },
-    {
-      "name": "17173",
-      "status": "ok",
-      "count": 25
     },
     {
       "name": "3DM游戏网",
