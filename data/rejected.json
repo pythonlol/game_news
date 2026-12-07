@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:24:48.189Z",
+  "updatedAt": "2026-12-07T16:41:10.475Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3212,6 +3212,74 @@
     "https://www.yystv.cn/p/14709": {
       "reason": "low-value",
       "at": "2026-12-07T09:24:48.189Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google/": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.gamespot.com/articles/nintendo-takes-30-off-switch-2-bundle-for-the-holidays-and-20-off-a-bunch-of-games/": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/141757754.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/141745100.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.ign.com/articles/pokemon-tcg-30th-celebration-mini-tins-amazon-restock": {
+      "reason": "non-game",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.gamersky.com/news/202612/2262345.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.ign.com/articles/switch-2-consoles-down-to-459-at-woot-but-the-deal-ends-today": {
+      "reason": "non-game",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/102027767.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/095528151.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/095513960.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/095458966.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/095447155.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://news.17173.com/content/12072026/095436038.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.yystv.cn/p/14714": {
+      "reason": "non-game",
+      "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.yystv.cn/p/14708": {
+      "reason": "low-value",
+      "at": "2026-12-07T16:41:10.475Z"
     }
   }
 }
