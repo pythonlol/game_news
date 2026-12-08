@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:41:10.475Z",
+  "updatedAt": "2026-12-08T11:37:57.842Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3280,6 +3280,54 @@
     "https://www.yystv.cn/p/14708": {
       "reason": "low-value",
       "at": "2026-12-07T16:41:10.475Z"
+    },
+    "https://www.gamersky.com/news/202612/2263186.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.gamersky.com/news/202612/2263097.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.gamersky.com/news/202612/2262903.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.gamersky.com/news/202612/2262869.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.gamersky.com/news/202612/2262484.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/nintendo-musics-personalised-2026-year-in-review-is-now-live": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/07/how-tiny-bookshops-new-expansion-hides-a-mystery/": {
+      "reason": "non-game",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.eurogamer.net/halo-creator-master-chief-activision-new-studio": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/gallery-fangamers-christmas-decs-are-guaranteed-to-spread-some-indie-festive-cheer": {
+      "reason": "non-game",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
+    },
+    "https://www.gamersky.com/news/202612/2262406.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-08T11:37:57.842Z"
     }
   }
 }
