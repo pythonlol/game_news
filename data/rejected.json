@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:53:34.102Z",
+  "updatedAt": "2026-12-09T03:04:11.780Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3488,6 +3488,18 @@
     "https://store.steampowered.com/news/285796/": {
       "reason": "low-value",
       "at": "2026-12-09T02:53:34.102Z"
+    },
+    "https://www.gamersky.com/news/202612/2263366.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T03:04:11.780Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/zelda-tears-of-the-kingdom-update-now-live-version-1-5-0-here-are-the-patch-notes": {
+      "reason": "low-value",
+      "at": "2026-12-09T03:04:11.780Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/": {
+      "reason": "low-value",
+      "at": "2026-12-09T03:04:11.780Z"
     }
   }
 }
