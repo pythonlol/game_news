@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:29:40.756Z",
+  "updatedAt": "2026-12-09T14:03:07.462Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3508,6 +3508,54 @@
     "https://www.3dmgame.com/news/202612/3962729.html": {
       "reason": "non-game",
       "at": "2026-12-09T03:29:40.756Z"
+    },
+    "https://www.3dmgame.com/news/202612/3962796.html": {
+      "reason": "non-game",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2264406.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2264371.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2264362.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2264038.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2264027.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2263847.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamersky.com/news/202612/2263651.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.gamespot.com/articles/how-halo-infinite-failed-cortana/": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.yystv.cn/p/14724": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
+    },
+    "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard": {
+      "reason": "low-value",
+      "at": "2026-12-09T14:03:07.462Z"
     }
   }
 }
