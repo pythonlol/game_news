@@ -1,3 +1,4 @@
 新建 文本文档.txt
 .bak-*/
 .tmp-*
+.cache/

@@ -2,10 +2,10 @@ name: 每日抓取游戏资讯
 
 on:
   schedule:
-    # GitHub Actions 定时任务在高负载时会延迟甚至静默跳过(2026-08-27 的 09:00 运行即被丢弃,
-    # 导致网页超过 26 小时未更新触发过期提示), 因此每天设两个触发点互为备份
-    - cron: "0 1 * * *" # UTC 01:00 ≈ 北京时间 09:00
-    - cron: "0 5 * * *" # UTC 05:00 ≈ 北京时间 13:00(备份触发点)
+    # 2026-12-09 由每天两次改为每 15 分钟。
+    # 实测 GitHub 定时任务延迟不可预测(42 分钟到 15 小时不等), 提高触发频率可对冲排队:
+    # 配合 .cache 里的 ETag 条件请求, 未变化的源返回 304 不重复下载解析, 单次运行仍只需数十秒。
+    - cron: "*/15 * * * *"
   workflow_dispatch: # 允许手动触发
   push: # 抓取脚本/模板/工作流变更时立即验证一次(机器人只提交网页/数据/RSS, 不会触发, 无循环)
     branches: [main]
@@ -27,6 +27,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+
+      # 增量状态跨运行保留: ETag/Last-Modified 用于 304 复用, 失败时用上次条目兜底
+      - name: 恢复增量缓存
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: feed-state-${{ github.run_id }}
+          restore-keys: |
+            feed-state-
 
       - name: 抓取资讯并生成网页
         run: node fetch_news.js

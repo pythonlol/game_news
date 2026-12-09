@@ -21,9 +21,22 @@ const FEED_FILE = path.join(ROOT, "feed.xml");
 const SITE_URL = "https://chichihehe.cc/game";
 const KEEP_DAYS = 60; // 历史资讯保留天数
 const MAX_PER_COMPANY = 50; // 每家公司最多保留条数
-const FETCH_TIMEOUT = 20000;
+const FETCH_TIMEOUT = 12000; // 2026-12-09 由 20000 收紧: 配合缓存兜底后失败不再丢数据
 const FETCH_CONCURRENCY = 5; // 同时抓取的来源数量上限
-const FETCH_RETRIES = 2; // 单个来源失败后的重试次数(间隔 1s/2s)
+const FETCH_RETRIES = 1; // 单个来源失败后的重试次数(2026-12-09 由 2 收紧, 原最坏耗时 20s×3=60s)
+
+// ---------- 增量抓取状态 ----------
+// 每个源持久化 ETag / Last-Modified 与上次解析结果:
+//   304 Not Modified → 直接复用上次条目, 省掉下载与解析(实测 22 源中 6 个支持, 304 快 5-12 倍)
+//   请求失败/超时     → 用上次条目兜底, 避免单个挂掉的源让当天数据缺口
+// 状态写在 .cache/(已 gitignore), CI 由 actions/cache 跨运行保留
+const FEED_STATE_FILE = path.join(ROOT, ".cache", "feed-state.json");
+let feedState = {};
+try {
+  feedState = JSON.parse(fs.readFileSync(FEED_STATE_FILE, "utf8"));
+} catch { /* 首次运行无状态, 按全量处理 */ }
+const feedStats = { notModified: 0, fetched: 0, fallback: 0 };
+const FEED_CACHE_MAX = 150; // 单源缓存条目上限, 防止状态文件无限膨胀
 
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
@@ -243,32 +256,52 @@ function parse17173(html) {
 }
 
 async function fetchFeed(source) {
+  const cached = feedState[source.url];
+  const headers = {
+    "User-Agent": UA,
+    Accept: "application/rss+xml,application/xml,text/xml,text/html,*/*",
+    "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
+  };
+  if (cached && cached.etag) headers["If-None-Match"] = cached.etag;
+  if (cached && cached.lastModified) headers["If-Modified-Since"] = cached.lastModified;
+
   let lastErr;
   for (let attempt = 0; attempt <= FETCH_RETRIES; attempt++) {
     if (attempt) await new Promise((r) => setTimeout(r, 1000 * attempt));
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), FETCH_TIMEOUT);
     try {
-      const res = await fetch(source.url, {
-        headers: {
-          "User-Agent": UA,
-          Accept: "application/rss+xml,application/xml,text/xml,text/html,*/*",
-          "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8",
-        },
-        signal: ctrl.signal,
-        redirect: "follow",
-      });
+      const res = await fetch(source.url, { headers, signal: ctrl.signal, redirect: "follow" });
+      // 304: 源内容未变, 直接复用上次解析结果
+      if (res.status === 304 && cached && cached.items) {
+        feedStats.notModified++;
+        return cached.items;
+      }
       if (!res.ok) throw new Error("HTTP " + res.status);
       const body = await res.text();
-      if (source.format === "html3dm") return parse3dm(body);
-      if (source.format === "htmlgamersky") return parseGamersky(body);
-      if (source.format === "html17173") return parse17173(body);
-      return parseFeed(body);
+      let items;
+      if (source.format === "html3dm") items = parse3dm(body);
+      else if (source.format === "htmlgamersky") items = parseGamersky(body);
+      else if (source.format === "html17173") items = parse17173(body);
+      else items = parseFeed(body);
+      feedState[source.url] = {
+        etag: res.headers.get("etag"),
+        lastModified: res.headers.get("last-modified"),
+        items: items.slice(0, FEED_CACHE_MAX),
+      };
+      feedStats.fetched++;
+      return items;
     } catch (e) {
       lastErr = e;
     } finally {
       clearTimeout(timer);
     }
+  }
+  // 全部尝试失败: 有上次结果就兜底, 不让单个挂掉的源造成数据缺口
+  if (cached && cached.items && cached.items.length) {
+    feedStats.fallback++;
+    console.log(`[WARN] ${source.name} 抓取失败(${lastErr.message}), 沿用上次 ${cached.items.length} 条`);
+    return cached.items;
   }
   throw lastErr;
 }
@@ -289,12 +322,15 @@ async function mapLimit(list, limit, fn) {
 }
 
 // ---------- 翻译: 非中文标题/摘要 -> 中文 ----------
-// 主用阿里云百炼 qwen-mt-turbo(密钥经 DASHSCOPE_API_KEY 环境变量注入,
+// 主用阿里云百炼 qwen-mt-plus(密钥经 DASHSCOPE_API_KEY 环境变量注入,
 // GitHub Actions 中配置为 repo secret, 代码不落盘密钥); 无密钥或失败时
 // 回退谷歌免费端点(gtx 与 dict-chrome-ex 互备, 需 350ms 限流防 429)。
 // 译文以 titleZh/summaryZh 写入数据文件持久缓存, 已有译文的条目不会重复请求
+// 2026-12-09: qwen-mt-turbo 已于 2026-10-10 下线(官方现仅提供 mt-plus/flash/lite),
+// 此前 CI 每天 4 次 HTTP 404 后全部回退谷歌限流端点, 74 段文本串行耗时 34s。
 const TRANSLATE_BATCH = 20; // 每次请求合并的文本条数
 const TRANSLATE_INTERVAL = 350; // 谷歌免费端点相邻请求的最小间隔, 防限流
+const TRANSLATE_MODEL = "qwen-mt-plus";
 
 function needsTranslation(s) {
   return !!s && !/[一-鿿]/.test(s);
@@ -310,7 +346,7 @@ async function translateViaBailian(texts) {
     headers: { "Content-Type": "application/json", Authorization: "Bearer " + key },
     // qwen-mt 不支持 system 角色, 指令并入 user 消息
     body: JSON.stringify({
-      model: "qwen-mt-turbo",
+      model: TRANSLATE_MODEL,
       messages: [{ role: "user", content: "Translate each numbered line below into Simplified Chinese. Keep the numbering format (one line per input line, same order). Output ONLY the numbered translations.\n\n" + numbered }],
     }),
     signal: AbortSignal.timeout(60000),
@@ -908,6 +944,17 @@ async function main() {
   data.updatedAt = new Date().toISOString();
   saveData(data);
   saveJson(HEALTH_FILE, { updatedAt: data.updatedAt, sources: health });
+
+  // 落盘增量状态, 供下次运行做条件请求与失败兜底
+  try {
+    fs.mkdirSync(path.dirname(FEED_STATE_FILE), { recursive: true });
+    fs.writeFileSync(FEED_STATE_FILE, JSON.stringify(feedState), "utf8");
+    console.log(
+      `抓取方式: 304 复用 ${feedStats.notModified} 源 / 重新解析 ${feedStats.fetched} 源 / 失败沿用上次 ${feedStats.fallback} 源`,
+    );
+  } catch (e) {
+    console.log(`[WARN] 增量状态写入失败(不影响本次数据): ${e.message}`);
+  }
 
   // 记下本轮判为低质的链接（30 天后清理，避免文件无限增长），下轮抓取直接跳过
   const nowMs = Date.now();
