@@ -90,16 +90,12 @@ const SOURCES = [
   { name: "PlayStation Blog", url: "https://blog.playstation.com/feed/", type: "official", companyId: "sony" },
   { name: "Xbox Wire", url: "https://news.xbox.com/en-us/feed/", type: "official", companyId: "xbox" },
   { name: "Steam 官方新闻", url: "https://store.steampowered.com/feeds/news.xml", type: "official", companyId: "valve" },
-  // 按公司检索的必应资讯 RSS(国内厂商官网无 RSS, 中文媒体覆盖更稳定;
-  // 公司级 + 产品级查询词混用, 产品级召回率明显更高)
-  { name: "必应资讯·腾讯", url: "https://www.bing.com/search?q=" + encodeURIComponent("腾讯游戏 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "tencent" },
-  { name: "必应资讯·王者荣耀", url: "https://www.bing.com/search?q=" + encodeURIComponent("王者荣耀 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "tencent" },
-  { name: "必应资讯·网易", url: "https://www.bing.com/search?q=" + encodeURIComponent("网易游戏 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "netease" },
-  { name: "必应资讯·米哈游", url: "https://www.bing.com/search?q=" + encodeURIComponent("米哈游 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "mihoyo" },
-  { name: "必应资讯·原神", url: "https://www.bing.com/search?q=" + encodeURIComponent("原神 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "mihoyo" },
-  // Xbox Wire 与暴雪官网 RSS 不稳定/已下线, 用必应检索兜底
-  { name: "必应资讯·Xbox", url: "https://www.bing.com/search?q=" + encodeURIComponent("Xbox 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "xbox" },
-  { name: "必应资讯·暴雪", url: "https://www.bing.com/search?q=" + encodeURIComponent("暴雪 新闻") + "&format=rss&setlang=zh-CN", type: "search", companyId: "blizzard" },
+  // 2026-12-09 移除 7 个必应资讯源:
+  //   Bing 搜索 RSS 返回的不是新闻而是通用搜索结果——实测「腾讯游戏 新闻」返回腾讯网首页
+  //   与腾讯视频频道, 「原神 新闻」返回空响应, 「暴雪 新闻」返回百度百科「暴」字释义。
+  //   isJunkSearchResult 能正确过滤掉这些导航页, 于是 7 个源长期「抓到 10 条、入库 0 条」。
+  //   国内厂商资讯已由中文媒体源充分覆盖(腾讯 50 / 网易 50 / 米哈游 30 / 暴雪 51 条),
+  //   保留它们只是每天多发 7 次无效请求。
   // 游戏媒体
   { name: "IGN", url: "https://feeds.ign.com/ign/all", type: "media" },
   { name: "GameSpot", url: "https://www.gamespot.com/feeds/mashup/", type: "media" },
@@ -115,18 +111,6 @@ const SOURCES = [
   { name: "游民星空", url: "https://www.gamersky.com/news/", type: "media", format: "htmlgamersky" },
   { name: "17173", url: "https://news.17173.com/", type: "media", format: "html17173" },
 ];
-
-// 搜索类来源的导航页垃圾过滤(官网首页/百科/邮箱等非资讯结果)
-function isJunkSearchResult(item) {
-  if (/首页|百度百科|维基|邮箱|登录|注册|下载|社区|网易云音乐/.test(item.title)) return true;
-  try {
-    const u = new URL(item.link);
-    if (u.hostname.endsWith("wikipedia.org")) return true; // 百科词条不是资讯
-    const segs = u.pathname.split("/").filter(Boolean);
-    if (segs.length <= 1 && !/\d{3,}/.test(u.pathname)) return true; // 裸域名或浅层导航页
-  } catch {}
-  return false;
-}
 
 // 所有来源通用: 壁纸/图集类内容不算厂商资讯
 function isGlobalJunk(item) {
@@ -917,17 +901,11 @@ async function main() {
   let rejected = {};
   try { rejected = JSON.parse(fs.readFileSync(REJECTED_FILE, "utf8")).links || {}; } catch {}
   // 清理历史数据里的噪音(与新增条目同一套过滤规则)
-  const searchNames = new Set(SOURCES.filter((s) => s.type === "search").map((s) => s.name));
-  searchNames.add("必应资讯"); // 兼容来源改名前的历史数据
   const mediaNames = new Set(SOURCES.filter((s) => s.type === "media").map((s) => s.name));
   mediaNames.add("3DM厂商新闻"); // 已下线来源的历史数据同样按媒体规则重算
   const beforeClean = data.items.length;
   data.items = data.items.filter((it) => {
     if (!isSafeLink(it.link)) return false;
-    if (searchNames.has(it.source)) {
-      if (isGlobalJunk(it) || isJunkSearchResult(it)) return false;
-      return matchCompanies(it.title + " " + (it.summary || "")).some((cid) => it.companies.includes(cid));
-    }
     // 媒体来源: 关键词表调整后(剔除平台词)重算归属, 洗掉历史上"提到 Switch/PS5 就算
     // 任天堂/索尼新闻"的错配; 重算后不属于任何厂商的条目直接删除
     if (mediaNames.has(it.source)) {
@@ -963,11 +941,8 @@ async function main() {
       if (!isSafeLink(it.link)) continue;
       if (rejected[it.link]) continue; // 已判定为低质，跳过
       if (isGlobalJunk(it)) continue;
-      if (src.type === "search" && isJunkSearchResult(it)) continue;
       const text = it.title + " " + it.summary;
-      let companies = src.companyId ? [src.companyId] : matchCompanies(text);
-      // 搜索源噪音大: 标题/摘要必须确实命中该公司关键词才收录
-      if (src.type === "search" && !matchCompanies(text).includes(src.companyId)) continue;
+      const companies = src.companyId ? [src.companyId] : matchCompanies(text);
       if (companies.length === 0) continue;
       const key = it.link;
       if (existing.has(key)) {
