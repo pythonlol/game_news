@@ -30,10 +30,20 @@ const FETCH_RETRIES = 1; // 单个来源失败后的重试次数(2026-12-09 由 
 //   304 Not Modified → 直接复用上次条目, 省掉下载与解析(实测 22 源中 6 个支持, 304 快 5-12 倍)
 //   请求失败/超时     → 用上次条目兜底, 避免单个挂掉的源让当天数据缺口
 // 状态写在 .cache/(已 gitignore), CI 由 actions/cache 跨运行保留
+//
+// 缓存的是「解析后」的条目, 所以解析逻辑一旦变更, 旧缓存里的错误数据会被 304 继续复用:
+// 2026-12-09 修了 parseFeed 的 CDATA link 后, Steam 仍因命中旧缓存而 20 条全丢。
+// 因此状态文件带版本号, 解析逻辑变更时递增, 旧状态整体作废重建。
+const FEED_STATE_VERSION = 2;
 const FEED_STATE_FILE = path.join(ROOT, ".cache", "feed-state.json");
 let feedState = {};
 try {
-  feedState = JSON.parse(fs.readFileSync(FEED_STATE_FILE, "utf8"));
+  const raw = JSON.parse(fs.readFileSync(FEED_STATE_FILE, "utf8"));
+  if (raw && raw.__v === FEED_STATE_VERSION && raw.feeds) {
+    feedState = raw.feeds;
+  } else if (raw && raw.__v !== undefined) {
+    console.log(`增量状态版本不符(v${raw.__v} != v${FEED_STATE_VERSION}), 重新建立`);
+  }
 } catch { /* 首次运行无状态, 按全量处理 */ }
 const feedStats = { notModified: 0, fetched: 0, fallback: 0 };
 const FEED_CACHE_MAX = 150; // 单源缓存条目上限, 防止状态文件无限膨胀
@@ -985,7 +995,11 @@ async function main() {
   // 落盘增量状态, 供下次运行做条件请求与失败兜底
   try {
     fs.mkdirSync(path.dirname(FEED_STATE_FILE), { recursive: true });
-    fs.writeFileSync(FEED_STATE_FILE, JSON.stringify(feedState), "utf8");
+    fs.writeFileSync(
+      FEED_STATE_FILE,
+      JSON.stringify({ __v: FEED_STATE_VERSION, feeds: feedState }),
+      "utf8",
+    );
     console.log(
       `抓取方式: 304 复用 ${feedStats.notModified} 源 / 重新解析 ${feedStats.fetched} 源 / 失败沿用上次 ${feedStats.fallback} 源`,
     );
