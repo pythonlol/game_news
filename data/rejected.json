@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:46:33.523Z",
+  "updatedAt": "2026-12-09T02:53:34.102Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3476,6 +3476,18 @@
     "https://store.steampowered.com/news/286827/": {
       "reason": "low-value",
       "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/295555/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:53:34.102Z"
+    },
+    "https://store.steampowered.com/news/293917/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:53:34.102Z"
+    },
+    "https://store.steampowered.com/news/285796/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:53:34.102Z"
     }
   }
 }
