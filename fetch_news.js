@@ -169,6 +169,16 @@ function decodeEntities(s) {
     });
 }
 
+// 只解码命名实体, 用于清理历史数据: 那些条目是 decodeEntities 补全命名实体之前
+// 解析入库的, summary 里残留 &hellip; &eacute; 等。不能直接再跑一遍 decodeEntities,
+// 否则原文里字面的 &amp;lt; 会被二次解码成 <。
+function decodeNamedEntitiesOnly(s) {
+  return s.replace(/&([a-zA-Z][a-zA-Z0-9]{1,10});/g, (m, name) => {
+    const v = NAMED_ENTITIES[name] || NAMED_ENTITIES[name.toLowerCase()];
+    return v === undefined ? m : v;
+  });
+}
+
 function stripCdata(s) {
   const m = s.match(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/);
   return m ? m[1] : s;
@@ -896,6 +906,13 @@ ${items}
 // ---------- 主流程 ----------
 async function main() {
   const data = loadData();
+  // 清理历史数据里残留的命名实体: 这些条目是 decodeEntities 补全命名实体之前
+  // 解析入库的, 摘要里还留着 &hellip; &eacute; 等原文(实测 28 条)。
+  for (const it of data.items) {
+    for (const f of ["title", "summary", "titleZh", "summaryZh"]) {
+      if (it[f]) it[f] = decodeNamedEntitiesOnly(it[f]);
+    }
+  }
   // 已被质量精筛判为低质的链接，不再重复收录（否则每天都要重新抓、重新判定）
   let rejected = {};
   try { rejected = JSON.parse(fs.readFileSync(REJECTED_FILE, "utf8")).links || {}; } catch {}
