@@ -132,6 +132,17 @@ function escapeRegExp(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
+// 常见命名实体(2026-12-09 补): 原实现只认 6 个实体与数字实体, 数据里实测残留
+// &hellip; 22 次、&eacute; 5 次、&nbsp; &ndash; &rsquo; 各若干, 会原样显示在页面上。
+const NAMED_ENTITIES = {
+  nbsp: " ", hellip: "…", mdash: "—", ndash: "–",
+  ldquo: "“", rdquo: "”", lsquo: "‘", rsquo: "’",
+  laquo: "«", raquo: "»", middot: "·", bull: "•",
+  eacute: "é", egrave: "è", agrave: "à", ccedil: "ç", ntilde: "ñ", uuml: "ü", ouml: "ö", auml: "ä",
+  rarr: "→", larr: "←", harr: "↔", deg: "°", copy: "©", reg: "®", trade: "™",
+  times: "×", divide: "÷", plusmn: "±", frac12: "½", prime: "′", Prime: "″",
+};
+
 function decodeEntities(s) {
   return s
     .replace(/&amp;/g, "&")
@@ -141,7 +152,11 @@ function decodeEntities(s) {
     .replace(/&#0?39;/g, "'")
     .replace(/&apos;/g, "'")
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-zA-Z][a-zA-Z0-9]{1,10});/g, (m, name) => {
+      const v = NAMED_ENTITIES[name] || NAMED_ENTITIES[name.toLowerCase()];
+      return v === undefined ? m : v;
+    });
 }
 
 function stripCdata(s) {
@@ -174,11 +189,23 @@ function parseFeed(xml) {
     const titleM = b.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
     const title = titleM ? decodeEntities(stripHtml(stripCdata(titleM[1]))) : "";
     // RSS: <link>url</link> ; Atom: <link href="url" .../>
+    // 2026-12-09 修复两处:
+    //   1. 漏调 stripCdata — Steam 的 link 形如 <![CDATA[https://...]]>, 原样保留会被
+    //      isSafeLink(要求 ^https?://) 过滤, 导致 Steam 官方新闻 20 条全部丢失
+    //   2. Atom 常有多个 link 且 rel="self"(feed 自身) 排在前面, 直接取第一个会拿到
+    //      feed 地址而非文章链接, 故优先取 rel="alternate"
     let link = "";
-    const linkTag = b.match(/<link([^>]*?)\/?>([\s\S]*?)<\/link>/i) || b.match(/<link([^>]*?)\/>/i);
-    if (linkTag) {
-      const hrefM = (linkTag[1] || "").match(/href\s*=\s*"([^"]+)"/i);
-      link = hrefM ? hrefM[1] : decodeEntities((linkTag[2] || "").trim());
+    const altM = b.match(/<link[^>]*\brel="alternate"[^>]*>/i);
+    const tagM =
+      altM ||
+      b.match(/<link([^>]*?)\/?>([\s\S]*?)<\/link>/i) ||
+      b.match(/<link([^>]*?)\/>/i);
+    if (tagM) {
+      const attrs = tagM[1] || tagM[0];
+      const hrefM = attrs.match(/href\s*=\s*"([^"]+)"/i);
+      link = hrefM
+        ? decodeEntities(stripCdata(hrefM[1].trim()))
+        : decodeEntities(stripCdata((tagM[2] || "").trim()));
     }
     const dateM =
       b.match(/<pubDate[^>]*>([\s\S]*?)<\/pubDate>/i) ||
@@ -249,7 +276,9 @@ function parse17173(html) {
     const title = decodeEntities(stripHtml(m[8])).trim();
     if (seen.has(link) || title.length < 4) continue;
     seen.add(link);
-    const d = new Date(Number(m[4]), Number(m[2]) - 1, Number(m[3]), Number(m[5]), Number(m[6]), Number(m[7]));
+    // 2026-12-09 修复: 原用 new Date(y, m, d, h, mi, s) 按本地时区解析, 而 URL 里是北京时间。
+    // CI 与服务器都是 UTC, 会整体偏 8 小时。显式按 +08:00 解析。
+    const d = new Date(`${m[4]}-${m[2]}-${m[3]}T${m[5]}:${m[6]}:${m[7]}+08:00`);
     items.push({ title, link, date: isNaN(d) ? null : d.toISOString(), summary: "" });
   }
   return items;
@@ -688,7 +717,15 @@ function renderHtml(data, health) {
     byCompany[cid].sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   }
 
-  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  // 2026-12-09 补上单引号转义: 与 renderRss 的 escXml 保持一致。
+  // 当前所有用法都在双引号属性或文本节点里, 不可利用, 但一旦有人改用单引号属性就会成为 XSS 入口。
+  const esc = (s) =>
+    String(s == null ? "" : s)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   const fmtDate = (iso) => {
     if (!iso) return "";
     const d = new Date(iso);
