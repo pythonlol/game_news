@@ -16,6 +16,11 @@ DEST_DIR=/opt/game-news
 SRC_DIR=${GAME_NEWS_SRC:-/opt/game-news-src}
 LOG=$DEST_DIR/update.log
 RAW_BASE="https://raw.githubusercontent.com/pythonlol/game_news/main"
+
+# 高频运行(每 15 分钟)下日志约 200KB/天, 超过 5MB 轮转一次, 只保留最近一份
+if [ -f "$LOG" ] && [ "$(stat -c%s "$LOG" 2>/dev/null || echo 0)" -gt 5242880 ]; then
+  mv "$LOG" "$LOG.1"
+fi
 # 直连失败时依次尝试加速代理
 PROXIES=(
   ""
