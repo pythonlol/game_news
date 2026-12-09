@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:14:52.243Z",
+  "updatedAt": "2026-12-09T01:55:21.087Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3380,6 +3380,30 @@
     "https://www.yystv.cn/p/14713": {
       "reason": "low-value",
       "at": "2026-12-08T16:14:52.243Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes": {
+      "reason": "low-value",
+      "at": "2026-12-09T01:55:21.087Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist": {
+      "reason": "non-game",
+      "at": "2026-12-09T01:55:21.087Z"
+    },
+    "https://www.gcores.com/radios/223159": {
+      "reason": "low-value",
+      "at": "2026-12-09T01:55:21.087Z"
+    },
+    "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/": {
+      "reason": "low-value",
+      "at": "2026-12-09T01:55:21.087Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/": {
+      "reason": "low-value",
+      "at": "2026-12-09T01:55:21.087Z"
+    },
+    "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield": {
+      "reason": "low-value",
+      "at": "2026-12-09T01:55:21.087Z"
     }
   }
 }

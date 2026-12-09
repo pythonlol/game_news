@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-08T16:14:52.243Z",
+  "updatedAt": "2026-12-09T01:55:21.087Z",
   "sources": [
     {
-      "name": "Xbox Wire",
+      "name": "Steam 官方新闻",
       "status": "ok",
-      "count": 10
+      "count": 20
     },
     {
-      "name": "必应资讯·王者荣耀",
+      "name": "Xbox Wire",
       "status": "ok",
       "count": 10
     },
@@ -17,17 +17,22 @@
       "count": 10
     },
     {
-      "name": "Steam 官方新闻",
+      "name": "必应资讯·网易",
       "status": "ok",
-      "count": 20
+      "count": 10
     },
     {
-      "name": "必应资讯·原神",
+      "name": "必应资讯·王者荣耀",
       "status": "ok",
       "count": 10
     },
     {
       "name": "必应资讯·米哈游",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "必应资讯·暴雪",
       "status": "ok",
       "count": 10
     },
@@ -42,14 +47,9 @@
       "count": 10
     },
     {
-      "name": "Eurogamer",
+      "name": "必应资讯·原神",
       "status": "ok",
-      "count": 100
-    },
-    {
-      "name": "必应资讯·网易",
-      "status": "ok",
-      "count": 10
+      "count": 14
     },
     {
       "name": "GameSpot",
@@ -57,14 +57,14 @@
       "count": 15
     },
     {
+      "name": "Eurogamer",
+      "status": "ok",
+      "count": 100
+    },
+    {
       "name": "PC Gamer",
       "status": "ok",
       "count": 50
-    },
-    {
-      "name": "必应资讯·暴雪",
-      "status": "ok",
-      "count": 10
     },
     {
       "name": "Rock Paper Shotgun",
@@ -82,9 +82,9 @@
       "count": 20
     },
     {
-      "name": "游研社",
+      "name": "游民星空",
       "status": "ok",
-      "count": 12
+      "count": 99
     },
     {
       "name": "机核",
@@ -92,14 +92,14 @@
       "count": 20
     },
     {
-      "name": "游民星空",
+      "name": "游研社",
       "status": "ok",
-      "count": 99
+      "count": 12
     },
     {
-      "name": "3DM游戏网",
-      "status": "ok",
-      "count": 36
+      "name": "IGN",
+      "status": "fail",
+      "error": "HTTP 403"
     },
     {
       "name": "17173",
@@ -107,9 +107,9 @@
       "count": 25
     },
     {
-      "name": "IGN",
-      "status": "fail",
-      "error": "HTTP 403"
+      "name": "3DM游戏网",
+      "status": "ok",
+      "count": 36
     }
   ]
 }
