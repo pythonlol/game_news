@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:33:01.360Z",
+  "updatedAt": "2026-12-09T02:46:33.523Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3436,6 +3436,46 @@
     "https://www.eurogamer.net/fortunes-weave-wave-2-dlc-free-update-anna": {
       "reason": "low-value",
       "at": "2026-12-09T02:33:01.360Z"
+    },
+    "https://www.3dmgame.com/news/202612/3962711.html": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/298076/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/297840/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/metroid-ravenous-decorative-cards-and-pin-set-pre-order-bonuses-revealed": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/295560/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/289665/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/289185/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
+    },
+    "https://store.steampowered.com/news/286827/": {
+      "reason": "low-value",
+      "at": "2026-12-09T02:46:33.523Z"
     }
   }
 }
