@@ -12,6 +12,11 @@
 #   3. DASHSCOPE_API_KEY 已在环境变量, 或写在 $SRC_DIR/.env(权限建议 600)
 #   .cache/ 会被脚本写入并跨次保留, 用于 ETag 条件请求与失败兜底。
 set -u
+
+# cron 的默认 PATH 只有 /usr/bin:/bin, 不含 /usr/local/bin, 会导致找不到 node
+# 而误判「本地抓取条件不足」并回退到拉取模式(2026-12-09 实测)。这里显式补上。
+export PATH="$PATH:/usr/local/bin:/usr/bin:/bin"
+
 DEST_DIR=/opt/game-news
 SRC_DIR=${GAME_NEWS_SRC:-/opt/game-news-src}
 LOG=$DEST_DIR/update.log
