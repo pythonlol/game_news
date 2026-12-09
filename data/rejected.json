@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:04:11.780Z",
+  "updatedAt": "2026-12-09T03:29:40.756Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3959481.html": {
       "reason": "non-game",
@@ -3500,6 +3500,14 @@
     "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/": {
       "reason": "low-value",
       "at": "2026-12-09T03:04:11.780Z"
+    },
+    "https://www.3dmgame.com/news/202612/3962734.html": {
+      "reason": "non-game",
+      "at": "2026-12-09T03:29:40.756Z"
+    },
+    "https://www.3dmgame.com/news/202612/3962729.html": {
+      "reason": "non-game",
+      "at": "2026-12-09T03:29:40.756Z"
     }
   }
 }

@@ -1,13 +1,8 @@
 {
-  "updatedAt": "2026-12-09T03:04:11.780Z",
+  "updatedAt": "2026-12-09T03:29:40.756Z",
   "sources": [
     {
       "name": "Xbox Wire",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·王者荣耀",
       "status": "ok",
       "count": 10
     },
@@ -17,39 +12,9 @@
       "count": 20
     },
     {
-      "name": "必应资讯·腾讯",
+      "name": "GameSpot",
       "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·网易",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·米哈游",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "PlayStation Blog",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·原神",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·Xbox",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "必应资讯·暴雪",
-      "status": "ok",
-      "count": 10
+      "count": 15
     },
     {
       "name": "Eurogamer",
@@ -57,24 +22,24 @@
       "count": 100
     },
     {
-      "name": "GameSpot",
-      "status": "ok",
-      "count": 15
-    },
-    {
       "name": "PC Gamer",
       "status": "ok",
       "count": 50
     },
     {
-      "name": "Rock Paper Shotgun",
-      "status": "ok",
-      "count": 100
-    },
-    {
       "name": "Gematsu",
       "status": "ok",
       "count": 20
+    },
+    {
+      "name": "PlayStation Blog",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "Rock Paper Shotgun",
+      "status": "ok",
+      "count": 100
     },
     {
       "name": "Nintendo Life",
@@ -87,6 +52,11 @@
       "error": "HTTP 403"
     },
     {
+      "name": "机核",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "name": "游民星空",
       "status": "ok",
       "count": 103
@@ -95,11 +65,6 @@
       "name": "游研社",
       "status": "ok",
       "count": 12
-    },
-    {
-      "name": "机核",
-      "status": "ok",
-      "count": 20
     },
     {
       "name": "3DM游戏网",
