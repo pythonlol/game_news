@@ -1,70 +1,6 @@
 {
-  "updatedAt": "2026-12-10T05:01:38.887Z",
+  "updatedAt": "2026-12-10T20:50:33.696Z",
   "links": {
-    "https://news.17173.com/content/11102026/140802771.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-10T07:58:50.319Z"
-    },
-    "https://www.gamersky.com/news/202611/2243867.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-10T07:58:50.319Z"
-    },
-    "https://www.gamersky.com/news/202611/2243827.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-10T07:58:50.319Z"
-    },
-    "https://www.gamersky.com/news/202611/2243819.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-10T07:58:50.319Z"
-    },
-    "https://www.gamersky.com/news/202611/2243756.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-10T07:58:50.319Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/switch-2-supposedly-jailbroken-via-software-only-exploit": {
-      "reason": "low-value",
-      "at": "2026-11-10T07:58:50.319Z"
-    },
-    "https://www.3dmgame.com/news/202611/3959558.html": {
-      "reason": "low-value",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.3dmgame.com/news/202611/3959543.html": {
-      "reason": "non-game",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.gamersky.com/news/202611/2244132.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.pcgamer.com/games/world-of-warcraft/im-so-glad-im-not-using-a-questing-addon-in-world-of-warcraft-forever/": {
-      "reason": "non-game",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.gamersky.com/news/202611/2244098.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.eurogamer.net/world-of-warcraft-forever-ipad-handheld": {
-      "reason": "non-game",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/why-is-it-not-fun-doug-bowser-gives-a-peek-into-nintendos-strategy-sessions": {
-      "reason": "non-game",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.gamersky.com/news/202611/2242627.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.gamersky.com/news/202611/2243996.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
-    "https://www.gamersky.com/news/202611/2243926.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-10T13:15:59.177Z"
-    },
     "https://news.17173.com/content/11112026/114922026.shtml": {
       "reason": "low-value",
       "at": "2026-11-11T07:29:27.914Z"
@@ -2752,6 +2688,82 @@
     "https://www.nintendolife.com/guides/pokemon-pokopia-dazzling-decorations-dlc-how-to-start-begin": {
       "reason": "low-value",
       "at": "2026-12-10T05:01:38.887Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-10th-december": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/japanese-charts-dragon-quest-monsters-destroys-gta-6-and-legend-of-zelda-ocarina-of-time": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gamersky.com/news/202612/2265477.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gamersky.com/news/202612/2265439.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gamersky.com/news/202612/2265429.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gcores.com/articles/223251": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/digital-foundry-delivers-its-tech-review-for-xenoblade-chronicles-3-on-switch-2": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gamersky.com/news/202612/2265174.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gamersky.com/news/202612/2265086.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gcores.com/articles/223343": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/psa-switch-game-vouchers-expire-at-the-end-of-january-2027": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.gcores.com/articles/223323": {
+      "reason": "non-game",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
+    },
+    "https://www.yystv.cn/p/14719": {
+      "reason": "low-value",
+      "at": "2026-12-10T20:50:33.696Z"
     }
   }
 }
