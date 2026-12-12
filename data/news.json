@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-12T03:55:00.939Z",
+  "updatedAt": "2026-12-12T19:11:31.229Z",
   "items": [
+    {
+      "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
+      "link": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+      "date": "2026-12-11T12:30:13.000Z",
+      "summary": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will …",
+      "source": "Gematsu",
+      "companies": [
+        "mihoyo"
+      ],
+      "titleZh": "《崩坏：星穹铁道》4.8版本更新“胶片中的旅人”将于12月23日上线。",
+      "summaryZh": "《崩坏：星穹铁道》4.8版本更新，名为“胶片中的旅人”，将……",
+      "qualityScore": 5
+    },
     {
       "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
       "link": "https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced",
@@ -5744,32 +5757,6 @@
       "companies": [
         "ea"
       ],
-      "qualityScore": 5
-    },
-    {
-      "title": "Battlefield 6 Comes To Game Pass, Game Of The Year Edition Announced",
-      "link": "https://www.gamespot.com/articles/battlefield-6-comes-to-game-pass-as-30-microtransaction-that-instantly-unlocks-all-guns-is-now-available/",
-      "date": "2026-10-13T15:59:29.000Z",
-      "summary": "It's a big day for Xbox Game Pass, as developer Battlefield Studios has launched Battlefield 6 into Game Pass, and it comes at a big moment for the game. Battlefield 6 is now available for Xbox Game P",
-      "source": "GameSpot",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "《战地 6》加入 Game Pass，年度游戏版公布",
-      "summaryZh": "对于 Xbox Game Pass 来说，这是一个重要的日子，因为开发商 Battlefield Studios 已将《战地 6》发布到 Game Pass 中，而这一天也恰逢该游戏的重要时刻。 《战地 6》现已适用于 Xbox Game P",
-      "qualityScore": 4
-    },
-    {
-      "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
-      "link": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
-      "date": "2026-12-11T12:30:13.000Z",
-      "summary": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will …",
-      "source": "Gematsu",
-      "companies": [
-        "mihoyo"
-      ],
-      "titleZh": "《崩坏：星穹铁道》4.8版本更新“胶片中的旅人”将于12月23日上线。",
-      "summaryZh": "《崩坏：星穹铁道》4.8版本更新，名为“胶片中的旅人”，将……",
       "qualityScore": 5
     }
   ]
