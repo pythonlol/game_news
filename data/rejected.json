@@ -1,50 +1,6 @@
 {
-  "updatedAt": "2026-12-11T10:46:22.021Z",
+  "updatedAt": "2026-12-12T03:55:00.939Z",
   "links": {
-    "https://news.17173.com/content/11112026/201119031.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://news.17173.com/content/11112026/190959528.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.3dmgame.com/news/202611/3959711.html": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.eurogamer.net/world-of-warcraft-forever-now-playing": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.gamersky.com/news/202611/2244881.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.ign.com/articles/nintendo-switch-2-drops-to-all-time-low-price-of-309-in-early-black-friday-deal": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-is-a-huge-success-for-nintendo-and-just-broke-a-switch-2-sales-record": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.gamersky.com/news/202611/2244842.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.gamersky.com/news/202611/2244838.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.ign.com/articles/we-asked-nintendo-of-americas-nate-bihldorff-about-localizing-ocarina-of-times-most-obscure-secrets": {
-      "reason": "low-value",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
-    "https://www.tencent.com/index.php/zh-cn/business.html": {
-      "reason": "non-game",
-      "at": "2026-11-11T12:27:11.494Z"
-    },
     "https://news.17173.com/content/11122026/080744231.shtml": {
       "reason": "low-value",
       "at": "2026-11-12T07:56:39.097Z"
@@ -2768,6 +2724,54 @@
     "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list": {
       "reason": "low-value",
       "at": "2026-12-11T10:46:22.021Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963073.html": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.gamersky.com/news/202612/2266222.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.gamersky.com/news/202612/2266212.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.gamersky.com/news/202612/2266187.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/": {
+      "reason": "non-game",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/": {
+      "reason": "non-game",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond/": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.gcores.com/radios/223157": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
+    },
+    "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/": {
+      "reason": "low-value",
+      "at": "2026-12-12T03:55:00.939Z"
     }
   }
 }
