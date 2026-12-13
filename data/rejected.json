@@ -1,54 +1,6 @@
 {
-  "updatedAt": "2026-12-13T07:59:00.626Z",
+  "updatedAt": "2026-12-13T23:34:33.021Z",
   "links": {
-    "https://news.17173.com/content/11132026/191231238.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.3dmgame.com/news/202611/3960045.html": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.gamersky.com/news/202611/2246321.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/these-30plus-games-are-coming-to-nintendo-switch-eshop-this-week-november-12": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.gamersky.com/news/202611/2246251.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.gamersky.com/news/202611/2246209.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.nintendolife.com/guides/zelda-ocarina-of-time-walkthrough-switch-2-remake": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.gamespot.com/articles/this-happy-ending-for-two-games-with-identical-names-was-a-headache-for-nintendo/": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/the-pokemon-company-is-giving-away-free-in-game-pokopia-furniture-and-its-adorable": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/nab-a-free-shiny-legendary-with-pokemon-legends-z-as-new-limited-time-mystery-gift-code": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/nintendo-reveals-switch-2-black-friday-deals-us": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
-    "https://www.honorofkings.com/zh-CN/index.html": {
-      "reason": "low-value",
-      "at": "2026-11-13T12:52:43.754Z"
-    },
     "https://www.3dmgame.com/news/202611/3960087.html": {
       "reason": "low-value",
       "at": "2026-11-14T07:19:34.704Z"
@@ -2652,6 +2604,54 @@
     "https://news.xbox.com/en-us/2026/12/10/new-xbox-announcements-from-the-game-awards-2026/": {
       "reason": "low-value",
       "at": "2026-12-13T07:59:00.626Z"
+    },
+    "https://news.17173.com/content/12142026/070005026.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.gamespot.com/articles/the-best-nintendo-switch-games-of-2026-according-to-metacritic/": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.gamersky.com/news/202612/2266351.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.gamersky.com/news/202612/2266683.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.gamersky.com/news/202612/2266635.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.gamersky.com/news/202612/2266619.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://store.steampowered.com/news/298873/": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced": {
+      "reason": "low-value",
+      "at": "2026-12-13T23:34:33.021Z"
     }
   }
 }
