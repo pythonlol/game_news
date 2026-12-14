@@ -51,10 +51,11 @@ const FEED_CACHE_MAX = 150; // 单源缓存条目上限, 防止状态文件无�
 const UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36";
 
-// ---------- 10 家目标厂商及关键词 ----------
+// ---------- 目标厂商及关键词 ----------
 // 关键词只保留"强词"(公司/子品牌/独占作品), 平台/商店词(Steam、Switch、PS5、Xbox、
 // Game Pass 等)一律剔除: 多平台发售新闻里这些词必然出现, 会把同一条资讯同时错归给
 // 任天堂/索尼/微软/Valve 四家。弱归属新闻宁可不收, 也不要错收。
+// 2026-12-14: 由 10 家扩到 18 家, 并新增「其他」分组收录无厂商匹配的条目(见 OTHER_ID)。
 const COMPANIES = [
   { id: "tencent", name: "腾讯游戏", en: "Tencent Games", keywords: ["Tencent", "腾讯", "Level Infinite", "TiMi Studio", "天美", "光子工作室", "WeGame", "王者荣耀", "Honor of Kings", "和平精英", "英雄联盟", "League of Legends", "Valorant", "无畏契约", "穿越火线", "三角洲行动", "Riot Games", "拳头游戏"] },
   { id: "netease", name: "网易游戏", en: "NetEase Games", keywords: ["NetEase", "网易", "梦幻西游", "大话西游", "第五人格", "Identity V", "逆水寒", "永劫无间", "Naraka", "蛋仔派对", "Marvel Rivals", "漫威争锋", "率土之滨", "燕云十六声"] },
@@ -66,11 +67,33 @@ const COMPANIES = [
   { id: "ea", name: "EA", en: "Electronic Arts", keywords: ["Electronic Arts", "EA Sports", "Apex Legends", "Battlefield", "战地", "The Sims", "模拟人生", "EA FC", "FIFA", "Need for Speed", "极品飞车"] },
   { id: "ubisoft", name: "育碧", en: "Ubisoft", keywords: ["Ubisoft", "育碧", "Assassin's Creed", "刺客信条", "Far Cry", "孤岛惊魂", "Rainbow Six", "彩虹六号", "The Division", "全境封锁"] },
   { id: "valve", name: "Valve", en: "Valve", keywords: ["Valve", "Steam Deck", "Half-Life", "半条命", "Dota", "Counter-Strike", "CS2", "反恐精英", "Portal", "传送门", "Team Fortress"] },
+  // ---------- 2026-12-14 扩充 8 家 ----------
+  // 起因: 实测 12-12 之后 191 条新条目里 187 条(97.9%)因不属原 10 家厂商被丢弃,
+  // 页面内容停更。这 8 家是按被丢弃条目的实际厂商归属统计出来的(合计 37 条, 19.8%)。
+  // 关键词只用「公司名 + 知名独占作品」, 不用容易误匹配的泛词(如单独的 "Epic"、"2K")。
+  { id: "cdprojekt", name: "CD Projekt", en: "CD Projekt Red", keywords: ["CD Projekt", "CDPR", "The Witcher", "巫师", "Cyberpunk", "赛博朋克"] },
+  { id: "taketwo", name: "Take-Two / R星", en: "Take-Two Interactive", keywords: ["Take-Two", "Rockstar", "R星", "GTA", "Grand Theft Auto", "Red Dead", "荒野大镖客", "2K Games", "Borderlands", "无主之地", "Civilization", "文明"] },
+  { id: "sega", name: "Sega / 世嘉", en: "Sega", keywords: ["Sega", "世嘉", "Sonic", "索尼克", "Persona", "女神异闻录", "Yakuza", "如龙", "Total War", "全面战争", "Atlus", "阿特拉斯"] },
+  { id: "capcom", name: "卡普空", en: "Capcom", keywords: ["Capcom", "卡普空", "Resident Evil", "生化危机", "Monster Hunter", "怪物猎人", "Street Fighter", "街头霸王", "Devil May Cry", "鬼泣"] },
+  { id: "bandai", name: "万代南梦宫", en: "Bandai Namco", keywords: ["Bandai Namco", "万代南梦宫", "万代", "FromSoftware", "宫崎英高", "Elden Ring", "艾尔登法环", "Dark Souls", "黑魂", "Tekken", "铁拳", "Gundam", "高达"] },
+  { id: "epic", name: "Epic Games", en: "Epic Games", keywords: ["Epic Games", "Fortnite", "堡垒之夜", "Unreal Engine", "虚幻引擎"] },
+  { id: "squareenix", name: "Square Enix", en: "Square Enix", keywords: ["Square Enix", "史克威尔艾尼克斯", "Final Fantasy", "最终幻想", "Dragon Quest", "勇者斗恶龙", "Kingdom Hearts", "王国之心", "NieR", "尼尔"] },
+  { id: "activision", name: "动视", en: "Activision", keywords: ["Activision", "动视", "Call of Duty", "使命召唤", "Warzone", "战区"] },
 ];
+
+// 「其他」分组: 2026-12-14 新增。实测 12-12 之后 191 条新条目里 187 条不属任何目标厂商
+// (中小厂商与独立游戏: Injustice 3、Eve Online、Phasmophobia、Crimson Desert 等),
+// 关键词表追不全这类条目, 一律丢弃会让页面内容停更。故不再强制要求匹配厂商,
+// 无匹配的条目归入「其他」分组展示。
+const OTHER_ID = "other";
+const OTHER_NAME = "其他厂商";
+const OTHER_EN = "Other publishers";
+// 「其他」是兜底分组, 供给远大于单个厂商(实测 150 条 vs 厂商最多 50 条), 单独给更高配额
+const MAX_PER_OTHER = 150;
 
 // 常用英文单词类关键词强制大小写敏感, 避免把普通词误判为厂商
 // (如 "ea" 出现在普通文本中、"portal" 指门户网站)
-const CASE_SENSITIVE = new Set(["EA", "Portal"]);
+const CASE_SENSITIVE = new Set(["EA", "Portal", "GTA"]);
 
 // 匹配规则: 纯 ASCII 关键词加词边界(防 "Steam" 命中 "steampunk"、"CS2" 命中单词内部),
 // CASE_SENSITIVE 中的词额外要求大小写一致; 中文关键词保持子串匹配
@@ -712,8 +735,14 @@ function groupByStory(items) {
 function renderHtml(data, health) {
   const byCompany = {};
   for (const c of COMPANIES) byCompany[c.id] = [];
+  byCompany[OTHER_ID] = []; // 无归属条目的兜底分组
   for (const it of data.items) {
-    for (const cid of it.companies) {
+    const comps = it.companies || [];
+    if (!comps.length) {
+      byCompany[OTHER_ID].push(it);
+      continue;
+    }
+    for (const cid of comps) {
       if (byCompany[cid]) byCompany[cid].push(it);
     }
   }
@@ -780,7 +809,7 @@ function renderHtml(data, health) {
         <li class="news-item" data-time="${it.date || ""}">
           <a href="${esc(it.link)}" target="_blank" rel="noopener"${it.titleZh ? ` title="${esc(it.title)}"` : ""}>${esc(it.titleZh || it.title)}</a>${isNew(it) ? `<span class="new-badge">NEW</span>` : ""}
           <div class="meta">${it.date ? `<span class="time" title="${esc(fmtFull(it.date))}">${relTime(it.date)}</span>` : ""}<span class="source">${esc(it.source)}</span>${
-            showTime ? it.companies.map((cid) => `<span class="tag">${esc(companyName[cid] || cid)}</span>`).join("") : ""
+            showTime ? (it.companies || []).map((cid) => `<span class="tag">${esc(companyName[cid] || cid)}</span>`).join("") : ""
           }${altLinks.length ? `<span class="alt">另外 ${altLinks.length} 家也报道了：${altLinks.join(" · ")}</span>` : ""}</div>
           ${it.summary || it.summaryZh ? `<p class="summary">${esc(it.summaryZh || it.summary)}</p>` : ""}
         </li>`;
@@ -804,10 +833,12 @@ function renderHtml(data, health) {
       </section>`;
 
   // 每家厂商默认展示前 VISIBLE_COUNT 组, 其余折叠, 避免页面过长; 分组结果同时供侧边导航计数
+  // 「其他」分组作为兜底放在最后
+  const SECTIONS = [...COMPANIES, { id: OTHER_ID, name: OTHER_NAME, en: OTHER_EN }];
   const companyGroups = {};
-  for (const c of COMPANIES) companyGroups[c.id] = groupByStory(byCompany[c.id]);
+  for (const c of SECTIONS) companyGroups[c.id] = groupByStory(byCompany[c.id]);
   const VISIBLE_COUNT = 5;
-  const sections = COMPANIES.map((c, idx) => {
+  const sections = SECTIONS.map((c, idx) => {
     const groups = companyGroups[c.id];
     const head = groups.slice(0, VISIBLE_COUNT).map((g) => renderItem(g.item, false, g.others)).join("");
     const rest = groups.slice(VISIBLE_COUNT);
@@ -826,7 +857,7 @@ function renderHtml(data, health) {
 
   // 桌面宽屏下 nav 渲染为侧边栏, 各链接附带条数角标(小屏由 CSS 隐藏)
   const nav = `<a href="#today">今日最新<span class="count">${todayGroups.length}</span></a>` +
-    COMPANIES.map((c) => `<a href="#${c.id}">${esc(c.name)}<span class="count">${companyGroups[c.id].length}</span></a>`).join("") +
+    SECTIONS.map((c) => `<a href="#${c.id}">${esc(c.name)}<span class="count">${companyGroups[c.id].length}</span></a>`).join("") +
     `<input class="search" id="q" type="search" placeholder="搜索资讯…" aria-label="搜索资讯">`;
   const updatedAt = data.updatedAt
     ? new Date(data.updatedAt).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false })
@@ -860,7 +891,9 @@ function renderRss(data) {
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
     .slice(0, 60)
     .map((it) => {
-      const desc = [it.summaryZh || it.summary, `来源: ${it.source}`, `厂商: ${it.companies.map((cid) => companyName[cid] || cid).join(", ")}`]
+      const comps = it.companies || [];
+      const compLabel = comps.length ? comps.map((cid) => companyName[cid] || cid).join(", ") : OTHER_NAME;
+      const desc = [it.summaryZh || it.summary, `来源: ${it.source}`, `厂商: ${compLabel}`]
         .filter(Boolean)
         .join(" | ");
       return `    <item>
@@ -876,9 +909,9 @@ function renderRss(data) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>每日游戏资讯 · 十大厂商</title>
+    <title>每日游戏资讯 · 十八家厂商</title>
     <link>${SITE_URL}/</link>
-    <description>腾讯、网易、米哈游、任天堂、索尼、微软、暴雪、EA、育碧、Valve 最新动态, 每天自动更新</description>
+    <description>腾讯游戏、网易游戏、米哈游、任天堂、索尼 PlayStation、微软 Xbox、暴雪、EA、育碧、Valve、CD Projekt、Take-Two / R星、Sega / 世嘉、卡普空、万代南梦宫、Epic Games、Square Enix、动视等十八家厂商最新动态, 每天自动更新</description>
     <language>zh-CN</language>
     <lastBuildDate>${lastBuild}</lastBuildDate>
 ${items}
@@ -907,12 +940,10 @@ async function main() {
   data.items = data.items.filter((it) => {
     if (!isSafeLink(it.link)) return false;
     // 媒体来源: 关键词表调整后(剔除平台词)重算归属, 洗掉历史上"提到 Switch/PS5 就算
-    // 任天堂/索尼新闻"的错配; 重算后不属于任何厂商的条目直接删除
+    // 任天堂/索尼新闻"的错配。2026-12-14 起不再删除无归属条目, 它们归入「其他」分组。
     if (mediaNames.has(it.source)) {
       if (isGlobalJunk(it)) return false;
-      const c = matchCompanies(it.title + " " + (it.summary || ""));
-      if (!c.length) return false;
-      it.companies = c;
+      it.companies = matchCompanies(it.title + " " + (it.summary || ""));
     }
     return true;
   });
@@ -942,8 +973,8 @@ async function main() {
       if (rejected[it.link]) continue; // 已判定为低质，跳过
       if (isGlobalJunk(it)) continue;
       const text = it.title + " " + it.summary;
+      // 2026-12-14 起不再丢弃无厂商匹配的条目, companies 为空数组即归入「其他」分组
       const companies = src.companyId ? [src.companyId] : matchCompanies(text);
-      if (companies.length === 0) continue;
       const key = it.link;
       if (existing.has(key)) {
         // 已有条目: 合并新匹配到的厂商
@@ -978,10 +1009,12 @@ async function main() {
   // 每厂商限量
   const count = {};
   all = all.filter((it) => {
-    // 按"条目主厂商"(第一个)计数限量
-    const main = it.companies[0];
+    const comps = it.companies || [];
+    // 按"条目主厂商"(第一个)计数限量; 无归属条目归入「其他」, 用独立配额
+    const main = comps[0] || OTHER_ID;
+    const cap = comps.length ? MAX_PER_COMPANY : MAX_PER_OTHER;
     count[main] = (count[main] || 0) + 1;
-    return count[main] <= MAX_PER_COMPANY;
+    return count[main] <= cap;
   });
 
   data.items = all;
