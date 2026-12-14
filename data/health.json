@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:34:33.021Z",
+  "updatedAt": "2026-12-14T07:08:15.491Z",
   "sources": [
     {
       "name": "Xbox Wire",
@@ -7,14 +7,14 @@
       "count": 10
     },
     {
+      "name": "Steam 官方新闻",
+      "status": "ok",
+      "count": 20
+    },
+    {
       "name": "GameSpot",
       "status": "ok",
       "count": 15
-    },
-    {
-      "name": "PlayStation Blog",
-      "status": "ok",
-      "count": 10
     },
     {
       "name": "Eurogamer",
@@ -22,7 +22,7 @@
       "count": 100
     },
     {
-      "name": "Steam 官方新闻",
+      "name": "Gematsu",
       "status": "ok",
       "count": 20
     },
@@ -30,11 +30,6 @@
       "name": "PC Gamer",
       "status": "ok",
       "count": 50
-    },
-    {
-      "name": "Gematsu",
-      "status": "ok",
-      "count": 20
     },
     {
       "name": "Rock Paper Shotgun",
@@ -57,24 +52,29 @@
       "count": 20
     },
     {
-      "name": "3DM游戏网",
-      "status": "ok",
-      "count": 34
-    },
-    {
       "name": "游研社",
       "status": "ok",
       "count": 12
     },
     {
+      "name": "PlayStation Blog",
+      "status": "ok",
+      "count": 10
+    },
+    {
       "name": "游民星空",
       "status": "ok",
-      "count": 100
+      "count": 103
     },
     {
       "name": "17173",
       "status": "ok",
       "count": 25
+    },
+    {
+      "name": "3DM游戏网",
+      "status": "ok",
+      "count": 33
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:34:33.021Z",
+  "updatedAt": "2026-12-14T07:08:15.491Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3960087.html": {
       "reason": "low-value",
@@ -2652,6 +2652,22 @@
     "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced": {
       "reason": "low-value",
       "at": "2026-12-13T23:34:33.021Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963230.html": {
+      "reason": "low-value",
+      "at": "2026-12-14T07:08:15.491Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963222.html": {
+      "reason": "non-game",
+      "at": "2026-12-14T07:08:15.491Z"
+    },
+    "https://www.gamersky.com/news/202612/2266795.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-14T07:08:15.491Z"
+    },
+    "https://www.gcores.com/radios/223497": {
+      "reason": "low-value",
+      "at": "2026-12-14T07:08:15.491Z"
     }
   }
 }

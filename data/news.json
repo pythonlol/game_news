@@ -1,6 +1,103 @@
 {
-  "updatedAt": "2026-12-13T23:34:33.021Z",
+  "updatedAt": "2026-12-14T07:08:15.491Z",
   "items": [
+    {
+      "title": "上线仅三年！腾讯《全境封锁2》国服今日停运",
+      "link": "https://www.gamersky.com/news/202612/2267017.shtml",
+      "date": "2026-12-14T06:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "tencent",
+        "ubisoft"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "漫谈塞尔达传说丨重制永恒经典·一剑穿越七年 Vol.6",
+      "link": "https://www.gcores.com/radios/223496",
+      "date": "2026-12-13T23:00:00.000Z",
+      "summary": "书接上回，RED和时央再次聊起《塞尔达传说：时之笛》重制版，将上期节目未能尽述的感受和盘托出。从受限于时代的原版体验，到重制版焕然一新的改动，从跨越数十载的细节到拾遗补缺的新增要素，这部重制版既做到了忠于经典的箱庭设计，又让新玩家能够顺畅地体验原作的精髓，对系列未来的发展也颇有试水之意。这部作品里还藏有哪些隐藏设定？重制版存在哪些遗憾？系列未来又将向何处去？且听我们的讨论，也欢迎留下你的思考。 ▽",
+      "source": "机核",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《Halo: Campaign Evolved》免费更新上线，Firefight模式回归 | Official XBOX Podcast",
+      "link": "https://news.17173.com/content/12132026/064207154.shtml",
+      "date": "2026-12-12T22:42:07.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "xbox"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+      "link": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+      "date": "2026-12-12T22:36:14.000Z",
+      "summary": "On this episode of the Official XBOX Podcast, we’re sitting down with the Halo team to talk all things Firefight. With new maps, new experiences, and new challenges, the team is diving in to how it’s ",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "《Halo：战役进化》免费更新回归“火力战” | 官方XBOX播客",
+      "summaryZh": "在本期官方XBOX播客中，我们与《光环》团队坐下来聊聊关于“火力战”的一切。随着新地图、新体验和新挑战的加入，团队正在深入探讨它是如何……",
+      "qualityScore": 5
+    },
+    {
+      "title": "Halo: Campaign Evolved ‘Firefight’ update launches December 15",
+      "link": "https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15",
+      "date": "2026-12-12T18:45:33.000Z",
+      "summary": "Publisher Xbox Game Studios and developer Halo Studios will release the “Firefight” update for Halo: …",
+      "source": "Gematsu",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "《Halo：战役进化》“火力战”更新将于12月15日上线",
+      "summaryZh": "发行商Xbox Game Studios和开发商Halo Studios将为《Halo：…》发布“火力战”更新。",
+      "qualityScore": 5
+    },
+    {
+      "title": "《星际战甲》：天诺在中国",
+      "link": "https://www.gcores.com/videos/223438",
+      "date": "2026-12-12T10:00:00.000Z",
+      "summary": "在这部纪录片中，我们采访了《星际战甲》开发商 DE Studio、腾讯国区运营团队，以及多位中国玩家。从 DE 的发展历程、游戏设计理念与长线运营经验，到中国社区的成长、国服运营中的挑战与改变，再到玩家与开发者之间的故事，他们从各自的经历出发，分享了对这款游戏的理解与感情。 这些来自不同位置的讲述，共同拼出了《星际战甲》在中国的故事，也让我们看到，一款游戏能被玩家一直喜爱,背后有哪些值得坚持的东西",
+      "source": "机核",
+      "companies": [
+        "tencent"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+      "link": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+      "date": "2026-12-12T04:08:37.000Z",
+      "summary": "Today’s Until Dawn 2 Live showcase at Alamo Drafthouse offered a closer look at the haunting paradise of Akishima Island, with new gameplay, a panel with the cast and more. If you missed the livestrea",
+      "source": "PlayStation Blog",
+      "companies": [
+        "sony"
+      ],
+      "titleZh": "《直到黎明2》音乐揭晓：作曲家公布，原声带详情披露",
+      "summaryZh": "今天在阿拉莫德莱夫豪斯举行的《直到黎明2》直播展示会，带来了对秋岛这个令人难忘的天堂更深入的了解，包括全新游戏玩法、演员阵容访谈等。如果你错过了这场直播……",
+      "qualityScore": 4
+    },
+    {
+      "title": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
+      "link": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
+      "date": "2026-12-11T18:00:00.000Z",
+      "summary": "Over the years, the Super Animal Royale community has constantly surprised us with how it somehow balances wholesome friendliness with crazy levels of competitive skill. It’s been an ongoing design ch",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "社区赛事如何启发了《超级动物大逃杀》的竞技模式",
+      "summaryZh": "多年来，《超级动物大逃杀》社区不断让我们惊喜，它总能在温馨友好的氛围中展现出惊人的竞技水平。这一直是我们设计上的一个持续挑战……",
+      "qualityScore": 3
+    },
     {
       "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
       "link": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
@@ -15,6 +112,32 @@
       "qualityScore": 5
     },
     {
+      "title": "Chants Of Sennaar Dev Returns With More Language Puzzles In 'The Fall Of Sil Myrrha'",
+      "link": "https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha",
+      "date": "2026-12-11T12:30:00.000Z",
+      "summary": "Word up. Chants of Sennaar was an easy GOTY nominee for some of us at Nintendo Life Towers when it launched on Switch back in 2023, so you can imagine how excited we are to see Focus Entertainment and",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "《塞纳尔之歌》开发者携更多语言谜题回归——《希尔·米拉的陨落》",
+      "summaryZh": "没错。《塞纳尔之歌》在2023年登陆Switch时，就曾是我们在Nintendo Life编辑部心目中的年度最佳候选之一，所以你可以想象我们看到Focus Entertainment和……有多兴奋。",
+      "qualityScore": 3
+    },
+    {
+      "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
+      "link": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+      "date": "2026-12-11T04:00:57.000Z",
+      "summary": "Today at The Game Awards, Playground Games debuted the trailer for Forza Horizon 6: Racers Paradise, the all-new expansion coming to Forza Horizon 6 on January 21, 2027. Forza Horizon 6: Racers Paradi",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "冲向巅峰：《极限竞速6：赛车天堂》即将于1月21日上线",
+      "summaryZh": "今天在TGA颁奖典礼上，Playground Games首次公开了《极限竞速6：赛车天堂》的预告片，这款全新的扩展内容将于2027年1月21日登陆《极限竞速6》。《极限竞速6：赛车天堂》……",
+      "qualityScore": 5
+    },
+    {
       "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
       "link": "https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced",
       "date": "2026-12-11T03:28:15.000Z",
@@ -25,6 +148,159 @@
       ],
       "titleZh": "《崩坏：星穹铁道》与《最终幻想VII 重制版》系列合作正式公布",
       "summaryZh": "米哈游宣布将与史克威尔艾尼克斯的《最终幻想VII 重制版》系列展开合作，推出一款免费游玩的游戏……",
+      "qualityScore": 5
+    },
+    {
+      "title": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
+      "link": "https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/",
+      "date": "2026-12-11T03:08:48.000Z",
+      "summary": "Revealed during The Game Awards 2026, Rundisc and Focus Entertainment have officially unveiled The Fall of Sil Myrrha. Set in the same universe as the beloved Chants of Sennaar yet designed as a bold ",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "《希尔·米拉的陨落》正式公布：一款设定在《塞纳尔之歌》宇宙中的解谜冒险游戏",
+      "summaryZh": "在2026年TGA颁奖典礼上，Rundisc与Focus Entertainment正式公布了《希尔·米拉的陨落》。这款游戏设定在备受喜爱的《塞纳尔之歌》同一宇宙中，但被打造成了一个大胆的……",
+      "qualityScore": 5
+    },
+    {
+      "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time",
+      "link": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+      "date": "2026-12-11T02:55:00.000Z",
+      "summary": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside the news that the game will launch on April 2, 2",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "《Spyro：超越领域》将于2027年4月2日登场——揭秘其如何首次成为真正的开放世界游戏",
+      "summaryZh": "在TGA颁奖典礼期间，Spyro粉丝首次深入了解了即将推出的《Spyro：超越领域》的世界、角色和玩法，同时宣布游戏将于2027年4月2日发售。",
+      "qualityScore": 5
+    },
+    {
+      "title": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
+      "link": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
+      "date": "2026-12-11T02:22:13.000Z",
+      "summary": "God of War Laufey’s story trailer debuted at The Game Awards, revealing brand new details about Faye’s adventure through the afterlife of the gods coming to you on May 20, 2027. After awakening unexpe",
+      "source": "PlayStation Blog",
+      "companies": [
+        "sony"
+      ],
+      "titleZh": "《战神：劳菲》全新剧情预告片展示了费伊致命的魔法",
+      "summaryZh": "《战神：劳菲》的剧情预告片在TGA颁奖典礼上首发，揭示了关于费伊穿越众神来世冒险的全新细节，该冒险将于2027年5月20日与玩家见面。在意外苏醒之后……",
+      "qualityScore": 5
+    },
+    {
+      "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
+      "link": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
+      "date": "2026-12-11T02:12:00.000Z",
+      "summary": "Clutch, the story-led open-world racing game from a team of former Forza Horizon devs, has a release date. It's being released 8th March on PC, PS5, and Xbox Series S/X. Read more",
+      "source": "Eurogamer",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "《极限竞速》系列资深开发者的叙事驱动赛车游戏《Clutch》确定发售日期",
+      "summaryZh": "由前《极限竞速》团队成员打造的叙事驱动型开放世界赛车游戏《Clutch》，已确定发售日期。该游戏将于3月8日在PC、PS5和Xbox Series S/X平台推出。了解更多内容",
+      "qualityScore": 4
+    },
+    {
+      "title": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+      "link": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+      "date": "2026-12-10T13:02:50.000Z",
+      "summary": "Giant videogame publisher Tencent have sunk an additional &euro;448 million into slightly less giant publisher Ubisoft, of which &euro;350 million will go to Vantage Studios – the subsidiary Tencent a",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "tencent",
+        "ubisoft"
+      ],
+      "titleZh": "腾讯再向育碧投入4.48亿欧元，以换取对《刺客信条》、《孤岛惊魂》和《彩虹六号》子公司Vantage Studios的更多控制权。",
+      "summaryZh": "巨大的游戏发行商腾讯又向稍小一些的发行商育碧追加投资了4.48亿欧元，其中3.5亿欧元将用于Vantage Studios——腾讯持有的子公司。",
+      "qualityScore": 5
+    },
+    {
+      "title": "Behind the Gran Turismo 7 Spec IV Update: An Interview with Series Producer Kazunori Yamauchi",
+      "link": "https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/",
+      "date": "2026-12-10T13:00:15.000Z",
+      "summary": "Part 2 of the free Gran Turismo 7 Spec IV update launches today, December 10. Along with the return of the classic original circuit Autumn Ring—now featuring new layouts—the update introduces seven ne",
+      "source": "PlayStation Blog",
+      "companies": [
+        "sony"
+      ],
+      "titleZh": "《GT赛车7》Spec IV更新背后的故事：系列制作人山内一典访谈",
+      "summaryZh": "免费的《GT赛车7》Spec IV更新第二部分于今天，12月10日上线。除了经典赛道秋之环回归——现在还新增了多种布局——此次更新还引入了七款新车。",
+      "qualityScore": 3
+    },
+    {
+      "title": "Salt and Sacrilege announced, coming to PS5 next year",
+      "link": "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/",
+      "date": "2026-12-09T20:00:32.000Z",
+      "summary": "We just announced the third title in the Salt and Sanctuary series: Salt and Sacrilege, a grim and grisly 2D Soulslike that’s got tight, parry-heavy combat, a labyrinthine open world, and an endless d",
+      "source": "PlayStation Blog",
+      "companies": [
+        "sony"
+      ],
+      "titleZh": "《盐与亵渎》宣布推出，明年登陆PS5",
+      "summaryZh": "我们刚刚公布了《盐与圣所》系列的第三部作品：《盐与亵渎》，这是一款阴郁而血腥的2D类魂游戏，拥有紧凑且注重格挡的战斗系统、迷宫般的开放世界以及无尽的挑战。",
+      "qualityScore": 5
+    },
+    {
+      "title": "谁会想到，《守望先锋》能这样度过自己的十周年",
+      "link": "https://www.yystv.cn/p/14728",
+      "date": "2026-12-09T09:15:00.000Z",
+      "summary": "上周末，在广州体育馆举行的2026年《守望先锋》冠军系列赛（OWCS）全球总决赛现场，韩国战队T1以4∶3战胜了ZETA DIVISION，拿下冠军，为今年的整体赛事划下了一个句点。 对于《守望先锋》来说，这是非比寻常的一年。 今年是这款游戏发售十周年。年初暴雪宣布游戏名称去掉此前更新的“2”，重置赛季编号，并在第一赛季一口气推出五名新英雄，更公开了全年加入十名新英雄的计划。如今，这个计划中的最后",
+      "source": "游研社",
+      "companies": [
+        "blizzard"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "任天堂《银河战士》大量情报!地图能重组 引入3D战斗",
+      "link": "https://www.gamersky.com/news/202612/2263367.shtml",
+      "date": "2026-12-09T01:47:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Guns of Eschaton, the occultic Western Soulslike FPS from the late art director of Half-Life 2 and Dishonored, is out now",
+      "link": "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now",
+      "date": "2026-12-08T21:40:10.000Z",
+      "summary": "As far as Soulslikes go, Guns of Eschaton is certainly one that actually manages to grab my attention. Weird, apocalyptic Western vibes from the late Half-Life 2 and Dishonored art director Viktor Ant",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "来自《半衰期2》和《耻辱》已故艺术总监的神秘西部类魂FPS《末世枪战》现已发售",
+      "summaryZh": "在众多类魂游戏中，《末世枪战》确实成功吸引了我的注意。这款由已故《半衰期2》和《耻辱》艺术总监维克托·安特创作的诡异、末日风格的西部游戏令人印象深刻。",
+      "qualityScore": 5
+    },
+    {
+      "title": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+      "link": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+      "date": "2026-12-08T19:54:06.000Z",
+      "summary": "Hey there PS VR2 players, we are happy to announce that our hit VR title Payday: Aces High is coming to PS VR2 in early 2027! In this solo and co-op game, you get to put on the mask as one of the elit",
+      "source": "PlayStation Blog",
+      "companies": [
+        "sony"
+      ],
+      "titleZh": "《劫案：王牌高飞》将于2027年为PS VR2带来充满动作的抢劫体验",
+      "summaryZh": "亲爱的PS VR2玩家，我们很高兴地宣布，我们的热门VR游戏《劫案：王牌高飞》将于2027年初登陆PS VR2！在这款单人及合作游戏中，你将戴上面具，扮演精英团队的一员。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
+      "link": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
+      "date": "2026-12-08T12:35:20.000Z",
+      "summary": "It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update . The patch notes list t",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "《传送门2》及其他多人Source 1引擎游戏受到远程代码执行漏洞影响，《传送门2》的合作模式目前已被完全禁用。",
+      "summaryZh": "看来短期内阿特拉斯或P-body将无法进行常规测试了，因为Valve在昨日的一次紧急更新中已经关闭了《传送门2》的合作匹配功能。补丁说明中列出了……",
       "qualityScore": 5
     },
     {
@@ -3516,6 +3792,19 @@
       "qualityScore": 4
     },
     {
+      "title": "Now Available on Steam - Domino VR",
+      "link": "https://store.steampowered.com/news/290724/",
+      "date": "2026-11-04T17:39:19.000Z",
+      "summary": "Domino VR is Now Available on Steam! Build domino chains as big and silly as you like, then give them a push. Domino VR is a VR physics sandbox with real-scale dominoes, contraptions, 24 puzzle levels",
+      "source": "Steam 官方新闻",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "现已在Steam上架——《多米诺VR》",
+      "summaryZh": "《多米诺VR》现已在Steam上架！你可以随心所欲地搭建庞大又有趣的多米诺骨牌链，然后轻轻推倒它们。《多米诺VR》是一款VR物理沙盒游戏，提供真实比例的多米诺骨牌、各种机关装置以及24个谜题关卡。",
+      "qualityScore": 3
+    },
+    {
       "title": "God of War Laufey delayed three months to May 2027, as Sony Santa Monica escapes a packed February",
       "link": "https://www.eurogamer.net/god-of-war-laufey-delayed-may-three-months",
       "date": "2026-11-04T17:32:10.000Z",
@@ -3724,28 +4013,6 @@
       "qualityScore": 4
     },
     {
-      "title": "索尼这次真败了？PS美日商店下架PS VR2",
-      "link": "https://www.gamersky.com/news/202611/2240689.shtml",
-      "date": "2026-11-04T06:49:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "sony"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "《索尼克赛车 交叉世界》赛季2正式开幕，赛季2付费DLC第一弹“哥斯拉”今日上线",
-      "link": "https://www.gcores.com/articles/221920",
-      "date": "2026-11-04T04:24:41.000Z",
-      "summary": "世嘉宣布，正在销售中的《索尼克赛车 交叉世界》已于今日（11月4日）上线赛季2的付费DLC第一弹“哥斯拉礼包”。“哥斯拉”登陆《索尼克赛车 交叉世界》，玩家可体验联动赛道“逃亡哥斯拉”。游戏中还将新增以作品世界观为主题设计的特别赛车“Godzilla Cruiser”、“King Ghidorah Coupe”和“Mothra Surf”。详情请关注今日公开的宣传片。 此外，大型更新Ver.2.0",
-      "source": "机核",
-      "companies": [
-        "sony"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "《极限竞速：地平线6》现已实装“都市生活”更新",
       "link": "https://www.gcores.com/articles/221860",
       "date": "2026-11-04T00:50:00.000Z",
@@ -3887,19 +4154,6 @@
       "qualityScore": 3
     },
     {
-      "title": "Grand Theft Auto VI pre-download begins November 10",
-      "link": "https://blog.playstation.com/2026/11/03/grand-theft-auto-vi-pre-download-begins-november-10/",
-      "date": "2026-11-03T15:28:13.000Z",
-      "summary": "Grand Theft Auto VI launches November 19 on PlayStation 5, with pre-download available starting November 10. Whether you’re returning to the series or jumping in for the first time, here are a few key",
-      "source": "PlayStation Blog",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "Grand Theft Auto VI 预下载将于 11 月 10 日开始",
-      "summaryZh": "Grand Theft Auto VI 将于 11 月 19 日在 PlayStation 5 上发布，并于 11 月 10 日开始提供预下载。无论您是重返该系列还是首次体验该系列，以下是一些关键信息",
-      "qualityScore": 5
-    },
-    {
       "title": "官宣！网易停止投资 名越工作室走向解散",
       "link": "https://www.gamersky.com/news/202611/2239451.shtml",
       "date": "2026-11-03T15:06:00.000Z",
@@ -3909,19 +4163,6 @@
         "netease"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "Sonic Racing: CrossWorlds Year Two begins today with Duel Mode, new characters, gadgets and more",
-      "link": "https://blog.playstation.com/2026/11/03/sonic-racing-crossworlds-year-two-begins-today-with-duel-mode-new-characters-gadgets-and-more/",
-      "date": "2026-11-03T14:00:04.000Z",
-      "summary": "Sonic Racing: CrossWorlds Year Two is officially launching later today, with more racers, more vehicles, and more courses joining the ever-growing universe of Sonic Racing: CrossWorlds. In addition, Y",
-      "source": "PlayStation Blog",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "《索尼克赛车：交叉世界》第二年今天开始，提供决斗模式、新角色、小工具等",
-      "summaryZh": "《索尼克赛车：交叉世界》第二年将于今天晚些时候正式推出，更多赛车手、更多车辆和更多赛道将加入不断发展的《索尼克赛车：交叉世界》宇宙。此外，Y",
-      "qualityScore": 3
     },
     {
       "title": "The Overwatch devs hear your complaints about skin distribution but concede that some cosmetics need to 'support the actual bottom-line business'",
@@ -3945,19 +4186,6 @@
       "companies": [
         "xbox"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Helldivers 2: new poisonous Terminid types, more bug caves spawn across the galaxy today",
-      "link": "https://blog.playstation.com/2026/11/03/helldivers-2-new-poisonous-terminid-types-more-bug-caves-spawn-across-the-galaxy-today/",
-      "date": "2026-11-03T13:02:22.000Z",
-      "summary": "Attention, Helldivers. The Ministry of Truth confirms that a new Terminid strain is skittering across the front lines. Designated the Noxious strain, these menaces are fast, venomous, and fundamentall",
-      "source": "PlayStation Blog",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "《Helldivers 2》：新的有毒终端类型，今天在银河系中出现更多虫洞",
-      "summaryZh": "注意，地狱潜水员。真理部证实，一种新的特米尼德病毒正在前线掠过。这些威胁被称为“有毒菌株”，速度快、有毒且具有根本性。",
       "qualityScore": 4
     },
     {
@@ -4038,17 +4266,6 @@
       "qualityScore": 5
     },
     {
-      "title": "外媒证实《战争机器：事变日》5亿美元预算确有其事",
-      "link": "https://www.gcores.com/articles/221836",
-      "date": "2026-11-03T03:00:37.000Z",
-      "summary": "此前，业内人士汤姆·亨德森与伊森·加奇曾报道《战争机器：事变日》制作成本高达5亿至6亿美元，同时游戏累计销量仅40万（Steam及Xbox合计，不含XGP）。 Windows Central 同步证实，微软财务审计部门确实将《战争机器5》至《战争机器：事变日》期间约5亿美元的预算划入开发本作的 The Coalition 工作室。 然而， Windows Central 认为需要更广泛的背景，强调",
-      "source": "机核",
-      "companies": [
-        "xbox"
-      ],
-      "qualityScore": 5
-    },
-    {
       "title": "抽卡怪猎真行!腾讯《怪物猎人：旅人》爆了！多地区登顶",
       "link": "https://www.gamersky.com/news/202611/2239616.shtml",
       "date": "2026-11-03T02:47:00.000Z",
@@ -4104,19 +4321,6 @@
       "titleZh": "在失去网易的资助后，如龙创作者的新工作室及其首款游戏《龙帮》已不复存在。",
       "summaryZh": "在发行商网易从类似 Yakuza 的项目中撤资几个月后，Nagoshi Studio 已正式关闭，其首款游戏《龙之帮》似乎也不再存在了。阅读更多",
       "qualityScore": 5
-    },
-    {
-      "title": "Nintendo tried adding fast travel to The Legend of Zelda: Ocarina of Time remake, before devs realised \"we were missing out on the moments of discovery\"",
-      "link": "https://www.eurogamer.net/nintendo-fast-travel-legend-of-zelda-ocarina-of-time-remake",
-      "date": "2026-11-02T18:01:38.000Z",
-      "summary": "The Legend of Zelda: Ocarina of Time is being wrapped up in all kinds of modern touches for its imminent Nintendo Switch 2 remake (that owl seems to be less chatty , for starters), but there's at leas",
-      "source": "Eurogamer",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "任天堂尝试在《塞尔达传说：时之笛》重制版中添加快速旅行功能，但开发人员意识到“我们错过了发现的时刻”",
-      "summaryZh": "《塞尔达传说：时之笛》即将在 Nintendo Switch 2 上重制，它被各种现代风格所包裹（对于初学者来说，那只猫头鹰似乎不那么健谈），但至少有",
-      "qualityScore": 4
     },
     {
       "title": "全面实现3A游戏质感后，国产大作还能追赶哪个技术风口",
@@ -4235,17 +4439,6 @@
       "qualityScore": 3
     },
     {
-      "title": "微软撤资后项目重启：《毁灭战士》之父新作签下全新发行商",
-      "link": "https://www.gcores.com/articles/221815",
-      "date": "2026-11-02T08:46:21.000Z",
-      "summary": "《毁灭战士》与《雷神之锤》创作者、游戏制作人约翰·罗梅罗确认，旗下位于爱尔兰的工作室 Romero Games 已为开发中的第一人称射击游戏寻得新的发行商。该项目在2025年因微软终止发行合同而陷入资金困境，目前已由小型团队恢复开发。据悉，新发行商给予了团队充分的创作自由，并未对游戏内容提出干涉。 2022年，工作室宣布使用虚幻引擎5开发这款全新IP作品。在微软于2025年取消资助后，原先110人",
-      "source": "机核",
-      "companies": [
-        "xbox"
-      ],
-      "qualityScore": 5
-    },
-    {
       "title": "热游情报：我来打叶问！《影之刃零》正式发售在线峰值超77万！米哈游《星布谷地》公测定档 影之刃零 - 星布谷地 - 怪物猎人：旅人",
       "link": "https://news.17173.com/content/11022026/084223703.shtml",
       "date": "2026-11-02T08:42:23.000Z",
@@ -4318,19 +4511,6 @@
       "qualityScore": 4
     },
     {
-      "title": "Modern Warfare 4 on Switch 2 has much worse input lag than PS5",
-      "link": "https://www.eurogamer.net/modern-warfare-4-switch-2-input-lag-digital-foundry",
-      "date": "2026-11-01T17:27:29.000Z",
-      "summary": "Call of Duty: Modern Warfare 4 on Switch 2 has noticeably worse input lag than on PS5, which could put Nintendo players at a disadvantage in multiplayer. Read more",
-      "source": "Eurogamer",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "Switch 2 上的《现代战争 4》的输入延迟比 PS5 严重得多",
-      "summaryZh": "Switch 2 上的《使命召唤：现代战争 4》的输入延迟明显比 PS5 上的要差，这可能会让任天堂玩家在多人游戏中处于劣势。阅读更多",
-      "qualityScore": 4
-    },
-    {
       "title": "Petit Planet coming to Switch 2 in 2027",
       "link": "https://www.gematsu.com/2026/11/petit-planet-coming-to-switch-2-in-2027",
       "date": "2026-11-01T12:00:44.000Z",
@@ -4355,30 +4535,6 @@
       "qualityScore": 5
     },
     {
-      "title": "曝Xbox将损失一员大将!老IP《极限竞速8》创始人效力27年要退了",
-      "link": "https://www.gamersky.com/news/202611/2238691.shtml",
-      "date": "2026-11-01T10:18:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "xbox"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Pikmin 4 Nintendo Switch 2 Edition launches 12th November and a demo is out tomorrow",
-      "link": "https://www.eurogamer.net/pikmin-4-switch-2-edition-release-date-demo",
-      "date": "2026-11-01T10:04:13.000Z",
-      "summary": "Pikmin 4 Nintendo Switch 2 Edition will launch on 12th November, bundled with a new mode called Dandori Academy. Read more",
-      "source": "Eurogamer",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "《皮克敏 4》Nintendo Switch 2 版将于 11 月 12 日推出，演示将于明天发布",
-      "summaryZh": "《皮克敏 4》Nintendo Switch 2 版将于 11 月 12 日推出，捆绑名为 Dandori Academy 的新模式。阅读更多",
-      "qualityScore": 5
-    },
-    {
       "title": "《英雄联盟》2026全球总决赛八强出炉，最后三个席位确定",
       "link": "https://www.3dmgame.com/news/202611/3958523.html",
       "date": "2026-11-01T07:06:02.743Z",
@@ -4388,19 +4544,6 @@
         "tencent"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "Forza co-creator Dan Greenawalt is reportedly leaving Microsoft",
-      "link": "https://www.pcgamer.com/games/racing/forza-co-creator-dan-greenawalt-is-reportedly-leaving-microsoft/",
-      "date": "2026-11-01T04:05:48.000Z",
-      "summary": "Another nail in Motorsport's coffin.",
-      "source": "PC Gamer",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "据报道《极限竞速》联合创始人 Dan Greenawalt 将离开微软",
-      "summaryZh": "赛车运动棺材上的又一颗钉子。",
-      "qualityScore": 4
     },
     {
       "title": "meco1e宣布从无畏契约职业赛场退役",
@@ -4436,17 +4579,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《战争机器2、3、审判》被移植PC！AI移植太吓人",
-      "link": "https://www.gamersky.com/news/202610/2238289.shtml",
-      "date": "2026-10-31T03:55:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "xbox"
-      ],
-      "qualityScore": 3
-    },
-    {
       "title": "《英雄联盟》全球总决赛淘汰赛  HLE以2:0的比分击败G2",
       "link": "https://www.gamersky.com/news/202610/2238285.shtml",
       "date": "2026-10-31T03:45:00.000Z",
@@ -4454,17 +4586,6 @@
       "source": "游民星空",
       "companies": [
         "tencent"
-      ],
-      "qualityScore": 5
-    },
-    {
-      "title": "彭博社记者：《战争机器：事变日》5亿美元成本属实！3A现状",
-      "link": "https://www.gamersky.com/news/202610/2238273.shtml",
-      "date": "2026-10-31T03:12:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "xbox"
       ],
       "qualityScore": 5
     },
@@ -4481,19 +4602,6 @@
       "titleZh": "暴雪暗示《魔兽世界：永远》的控制台端口 - “在任何你想要的地方玩它，在某个时候，无论你想玩什么”",
       "summaryZh": "在主宰 PC MMO 战场二十多年后，暴雪娱乐似乎比以往任何时候都更加认真地对待《魔兽世界》主机移植的想法。阅读更多",
       "qualityScore": 4
-    },
-    {
-      "title": "In Puckoff: Reloaded, Hockey Is About More Than Scoring Goals",
-      "link": "https://news.xbox.com/en-us/2026/10/30/in-puckoff-reloaded-hockey-is-about-more/",
-      "date": "2026-10-30T18:00:00.000Z",
-      "summary": "What happens when five Finnish developers take the hockey they grew up playing on frozen ponds and turn it into a story about the greatest underground hockey player who ever lived? When I think about ",
-      "source": "Xbox Wire",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "在《Puckoff：重装上阵》中，曲棍球不仅仅是进球",
-      "summaryZh": "当五名芬兰开发商将他们在结冰的池塘上打的曲棍球变成一个关于有史以来最伟大的地下曲棍球运动员的故事时，会发生什么？当我想到",
-      "qualityScore": 3
     },
     {
       "title": "Wooshy wuxia actioner Phantom Blade Zero is sharp enough on the Steam Machine, if blunted on the Steam Deck",
@@ -4518,19 +4626,6 @@
         "tencent"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "Forza director, who'd been with Turn 10 for 27 years leaves Microsoft, following studios merger with Playground Games",
-      "link": "https://www.eurogamer.net/director-leaves-forza-playground-games-merge-microsoft",
-      "date": "2026-10-30T14:16:41.000Z",
-      "summary": "Dan Greenawalt, director, founder, and vice president at Turn 10 Games, has departed from the studio after spending 27 years as part of the company. This comes as Turn 10 is merged with Playground Gam",
-      "source": "Eurogamer",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "在工作室与 Playground Games 合并后，在 Turn 10 工作了 27 年的 Forza 总监离开了微软",
-      "summaryZh": "Turn 10 Games 的董事、创始人兼副总裁 Dan Greenawalt 在为公司工作了 27 年后离开了工作室。这是 Turn 10 与 Playground Gam 合并的结果",
-      "qualityScore": 4
     },
     {
       "title": "Honkai: Star Rail version 4.7 update ‘Now, Lay Laughter to All Stars’ launches November 11",
@@ -4839,19 +4934,6 @@
       "qualityScore": 4
     },
     {
-      "title": "Project Titan's end 'immediately instilled a culture of humility' in the Overwatch team which has helped them see the last decade through",
-      "link": "https://www.pcgamer.com/games/fps/project-titans-end-immediately-instilled-a-culture-of-humility-in-the-overwatch-team-which-has-helped-them-see-the-last-decade-through/",
-      "date": "2026-10-28T11:53:09.000Z",
-      "summary": "\"Overwatch was born out of the ashes of a previous [game].\"",
-      "source": "PC Gamer",
-      "companies": [
-        "blizzard"
-      ],
-      "titleZh": "泰坦计划的结束“立即向《守望先锋》团队灌输了一种谦逊的文化”，这帮助他们度过了过去的十年",
-      "summaryZh": "“《守望先锋》是在前一款游戏的废墟中诞生的。”",
-      "qualityScore": 4
-    },
-    {
       "title": "V社更新审核要求，开发者必须游玩送审游戏5分钟",
       "link": "https://www.gcores.com/articles/221584",
       "date": "2026-10-28T09:31:12.000Z",
@@ -4925,20 +5007,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Pokémon Unite closing down for good, but you'll still be able to use it afterwards, sort of",
-      "link": "https://www.eurogamer.net/pokemon-unite-closing-date",
-      "date": "2026-10-27T10:56:34.000Z",
-      "summary": "That's it for Pokémon Unite . Tencent 's once-popular MOBA is being switched off in March 2027. The Pokémon Company announced the news today, saying: \"We regret to inform you that servic",
-      "source": "Eurogamer",
-      "companies": [
-        "tencent",
-        "nintendo"
-      ],
-      "titleZh": "《神奇宝贝联盟》永久关闭，但之后你仍然可以使用它，有点像",
-      "summaryZh": "这就是 Pokémon Unite 的内容。腾讯曾经风靡一时的 MOBA 游戏将于 2027 年 3 月关停。神奇宝贝公司今天宣布了这一消息，并表示：“我们很遗憾地通知您，该服务",
-      "qualityScore": 5
-    },
-    {
       "title": "《逆水寒》2.3.4版本10月30日上线，新增“大富翁”玩法",
       "link": "https://www.3dmgame.com/news/202610/3957975.html",
       "date": "2026-10-27T10:12:55.125Z",
@@ -4948,17 +5016,6 @@
         "netease"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "《英雄联盟》2026全球总决赛Team Liquid横扫AL！",
-      "link": "https://www.3dmgame.com/news/202610/3957971.html",
-      "date": "2026-10-27T10:12:55.125Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "tencent"
-      ],
-      "qualityScore": 4
     },
     {
       "title": "Assassin's Creed Black Flag Resynced's final major update adds long-awaited New Game Plus, new Nightmare difficulty and much more",
@@ -4972,18 +5029,6 @@
       "titleZh": "《刺客信条：黑旗》重新同步的最终重大更新增加了期待已久的新游戏附加内容、新的噩梦难度等等",
       "summaryZh": "经过一段时间的沉寂和一些小更新后，育碧今天发布了《刺客信条：黑旗重新同步》的大型更新。这是游戏的最后一个主要补丁，其中包括一些",
       "qualityScore": 5
-    },
-    {
-      "title": "《宝可梦》MOBA官宣停服！腾讯打造 运营近六年",
-      "link": "https://www.gamersky.com/news/202610/2235769.shtml",
-      "date": "2026-10-27T06:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "tencent",
-        "nintendo"
-      ],
-      "qualityScore": 4
     },
     {
       "title": "【抽奖】《抵抗者》将参展CPOPwave：用游戏为载体，讲好中国故事",
@@ -5530,17 +5575,6 @@
       "qualityScore": 5
     },
     {
-      "title": "目标钓上1亿条鱼的增量游戏《钓遍海里的鱼》Steam免费试玩版现已上线，预计参加10月新品节",
-      "link": "https://www.gcores.com/articles/221110",
-      "date": "2026-10-19T06:48:05.000Z",
-      "summary": "游戏公司Piisu Inc.宣布，短篇增量钓鱼动作游戏《钓遍海里的鱼（Fish Them All!）》的免费试玩版已于2026年10月 19日在Steam上线。试玩版可体验正式版开头约30~40分钟的游戏内容，支持 Windows / macOS，同时兼容 Steam Deck，并提供日语、英语、简体中文、繁体中文等共14种语言。 <内嵌内容，请前往机核查看> 本作还预计参加于2026年10月20",
-      "source": "机核",
-      "companies": [
-        "valve"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "DICE回应《战地风云6》第五赛季素材风波，承认未达到玩家预期",
       "link": "https://www.gcores.com/articles/221076",
       "date": "2026-10-19T01:40:00.000Z",
@@ -5576,30 +5610,6 @@
       "titleZh": "《战地 6》开发者在玩家用 5 支手枪瞄准“安全”拼写错误和化妆品后做出回应",
       "summaryZh": "在玩家针对第五季添加的一些有争议的装饰后，《战地 6》团队做出了回应。",
       "qualityScore": 3
-    },
-    {
-      "title": "《生化危机4：黄金版》Switch2版对比Steam Deck视频出炉 帧率测试中Switch2读数更高",
-      "link": "https://www.gamersky.com/news/202610/2230254.shtml",
-      "date": "2026-10-17T14:33:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "valve"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Steam's Achievement Sets beta aims to stop new content breaking your completion status",
-      "link": "https://www.eurogamer.net/steam-achievement-sets-beta",
-      "date": "2026-10-17T13:12:01.000Z",
-      "summary": "Valve is beta testing Steam Achievement Sets, a feature that lets developers group a game's achievements into collections. Read more",
-      "source": "Eurogamer",
-      "companies": [
-        "valve"
-      ],
-      "titleZh": "Steam 的成就集测试版旨在阻止新内容破坏您的完成状态",
-      "summaryZh": "Valve 正在测试 Steam 成就集，该功能可让开发者将游戏的成就分组到集合中。阅读更多",
-      "qualityScore": 5
     },
     {
       "title": "当《地平线》老兵请来了《皮囊》的编剧，我们终于等到了剧情类赛车游戏？",
@@ -5699,17 +5709,6 @@
       "titleZh": "《战犬》第 2 季的所有新内容",
       "summaryZh": "随着第二季的到来，《战狗》即将迎来新的变革。战术射击游戏将获得全新的武器库、新的载具、一轮平衡性调整以及更多强化战场的方式。你",
       "qualityScore": 3
-    },
-    {
-      "title": "育碧德国工作室计划裁员 曾参与开发《纪元1800》",
-      "link": "https://www.3dmgame.com/news/202610/3956579.html",
-      "date": "2026-10-15T05:31:40.646Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "ubisoft"
-      ],
-      "qualityScore": 4
     }
   ]
 }
