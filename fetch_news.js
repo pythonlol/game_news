@@ -969,6 +969,11 @@ async function main() {
   // 放在翻译之后(用中文标题判断更准), 限量之前(被筛掉的条目不占厂商名额)
   const quality = await filterByQuality(all);
   all = quality.kept;
+  // filterByQuality 的 kept 是「已判定条目 + 新判定条目追加在末尾」, 丢失了时间降序;
+  // 而下面的每厂商限量是按数组顺序取前 N 条, 不恢复排序的话新条目会被旧条目挤掉。
+  // 2026-12-14 实测: 12-12 之后的 4 条新条目每轮都进了 all 却在限量后全部消失,
+  // 页面最新内容停在 12-11, 且「新增 18 条、现有共 476 条」长期不变。
+  all.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
   // 每厂商限量
   const count = {};
