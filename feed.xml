@@ -1,17 +1,388 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>每日游戏资讯 · 十大厂商</title>
+    <title>每日游戏资讯 · 十八家厂商</title>
     <link>https://chichihehe.cc/game/</link>
-    <description>腾讯、网易、米哈游、任天堂、索尼、微软、暴雪、EA、育碧、Valve 最新动态, 每天自动更新</description>
+    <description>腾讯游戏、网易游戏、米哈游、任天堂、索尼 PlayStation、微软 Xbox、暴雪、EA、育碧、Valve、CD Projekt、Take-Two / R星、Sega / 世嘉、卡普空、万代南梦宫、Epic Games、Square Enix、动视等十八家厂商最新动态, 每天自动更新</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:08:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:25:36 GMT</lastBuildDate>
+    <item>
+      <title>《巫师4》披露战斗细节，希里改用完整法术并可挥链作战</title>
+      <link>https://www.3dmgame.com/news/202612/3963036.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963036.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: CD Projekt</description>
+    </item>
+    <item>
+      <title>日本游戏业界知名剧本作家麻枝准因病去世 享年52岁</title>
+      <link>https://www.3dmgame.com/news/202612/3962650.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3962650.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《深渊传奇 重响》确认删去原版温泉支线 剧情将更聚焦卢克成长</title>
+      <link>https://www.3dmgame.com/news/202612/3963233.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963233.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>PlayStation技术总监称部分3A项目预算达2亿美元 建议控规模用AI</title>
+      <link>https://www.3dmgame.com/news/202612/3963191.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963191.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《深渊传奇 重响》集结原版与《绯红结系》开发成员 新成员主张保留部分原版体验</title>
+      <link>https://www.3dmgame.com/news/202612/3963231.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963231.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>灯塔城市建造游戏《沉没之光》筹备12月测试 核心玩法尚未公开</title>
+      <link>https://www.3dmgame.com/news/202612/3963227.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963227.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>谢锋发文祝贺《影之刃零》TGA 获奖，向世界传递中国功夫内核</title>
+      <link>https://www.3dmgame.com/news/202612/3963226.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963226.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《仁王3》第二弹DLC《天草大乱》公开武士新招演示 各类武器共新增超50种武技</title>
+      <link>https://www.3dmgame.com/news/202612/3963223.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963223.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《秋叶原迷踪》制作人称中国市场贡献了游戏总销售额的47%</title>
+      <link>https://www.3dmgame.com/news/202612/3963224.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963224.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《生化危机9》DLC“斯宾塞的回响”日本定价1200日元</title>
+      <link>https://www.3dmgame.com/news/202612/3963187.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963187.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 卡普空</description>
+    </item>
+    <item>
+      <title>《地下赌场》公布并开放Steam试玩！玩家扮鼹鼠挖赌机凑筹码</title>
+      <link>https://www.3dmgame.com/news/202612/3963220.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963220.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>Pixel确认《泽兰战队：进阶版》日本Switch版2027年4月8日发售！</title>
+      <link>https://www.3dmgame.com/news/202612/3963219.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3963219.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>TGA:《GTA6》登顶，《影之刃零》获最佳动作</title>
+      <link>https://www.3dmgame.com/news/202612/3962935.html</link>
+      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3962935.html</guid>
+      <pubDate>Mon, 14 Dec 2026 07:21:17 GMT</pubDate>
+      <description>来源: 3DM游戏网 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>龙组《异于天堂》首发XGP！预载49GB 战斗机制新颖</title>
+      <link>https://www.gamersky.com/news/202612/2267096.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267096.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 07:16:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《仁王3》故事正式完结！新增百层挑战 续作要大变</title>
+      <link>https://www.gamersky.com/news/202612/2267086.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267086.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 07:12:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>DC全新3A大作确认带内购！高级版附赠游戏内货币</title>
+      <link>https://www.gamersky.com/news/202612/2267080.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267080.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 07:09:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>一起玩，一起造！2026星图游戏嘉年华亮点抢先看</title>
+      <link>https://www.gamersky.com/news/202612/2267073.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267073.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 07:06:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《给他爱6》大尺度成就名太逆天！Xbox承认误封</title>
+      <link>https://www.gamersky.com/news/202612/2267065.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267065.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 06:58:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>梁其伟已不在乎《影之刃零》销量！只求青史留 最怕爆暗雷</title>
+      <link>https://www.gamersky.com/news/202612/2267062.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267062.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 06:55:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《巫师4》确认不能操作杰洛特！但他会深度参与</title>
+      <link>https://www.gamersky.com/news/202612/2267052.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267052.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 06:48:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: CD Projekt</description>
+    </item>
+    <item>
+      <title>TGA真能带货！《堕落之主2》杀疯 PS港区预购飙升</title>
+      <link>https://www.gamersky.com/news/202612/2267041.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267041.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 06:39:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>­­­《异于天堂 STRANGER THAN HEAVEN》特别节目将于12月17日直播</title>
+      <link>https://www.gcores.com/articles/223499</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223499</guid>
+      <pubDate>Mon, 14 Dec 2026 06:35:33 GMT</pubDate>
+      <description>世嘉宣布，《异于天堂 STRANGER THAN HEAVEN》特别直播节目“ STRANGER THAN HEAVEN Special Show”将于12月17日北京时间22:00播出。本作预计于2027年1月15日发售。 本次特别节目将公布《STRANGER THAN HEAVEN》的重磅消息。随着游戏发售日临近，更多最新资讯也将于本次特别节目中揭晓。敬请收看！直播链接等详细信息，将于后续通过 | 来源: 机核 | 厂商: Sega / 世嘉</description>
+    </item>
+    <item>
+      <title>《数码宝贝》大型DLC中文预告!换主角 50新数码宝贝</title>
+      <link>https://www.gamersky.com/news/202612/2267031.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267031.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 06:31:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>梁其伟称《影之刃零》遗憾太多！跳票50天基本推倒重做</title>
+      <link>https://www.gamersky.com/news/202612/2267022.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267022.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 06:22:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
     <item>
       <title>上线仅三年！腾讯《全境封锁2》国服今日停运</title>
       <link>https://www.gamersky.com/news/202612/2267017.shtml</link>
       <guid isPermaLink="false">https://www.gamersky.com/news/202612/2267017.shtml</guid>
       <pubDate>Mon, 14 Dec 2026 06:15:00 GMT</pubDate>
       <description>来源: 游民星空 | 厂商: 腾讯游戏, 育碧</description>
+    </item>
+    <item>
+      <title>谢锋发文祝贺《影之刃零》TGA 获奖，向世界传递中国功夫内核</title>
+      <link>https://www.gcores.com/articles/223498</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223498</guid>
+      <pubDate>Mon, 14 Dec 2026 06:05:59 GMT</pubDate>
+      <description>2026年TGA颁奖典礼于北京时间12月11日早上落下帷幕，国产3A武侠动作游戏《影之刃零》斩获最佳动作游戏奖项，中国驻美大使谢锋在海外社交平台公开发文祝贺，还同时发布了央视新闻关于本次活动的报道视频——游戏制作人梁其伟在颁奖典礼现场发表获奖感言。 谢锋在推文里写到，继《黑神话：悟空》之后，《影之刃零》成为第二款拿下TGA最佳动作游戏的国产游戏，中国功夫的意义是守护所爱之人，为正义挺身而出。这也正 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>Rex Regum Qeon 确定阵容，签下 xavi8k 和 pho</title>
+      <link>https://news.17173.com/content/12142026/123708169.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/123708169.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 04:37:08 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>一起玩，一起造！2026星图游戏嘉年华亮点抢先看</title>
+      <link>https://www.yystv.cn/p/14747</link>
+      <guid isPermaLink="false">https://www.yystv.cn/p/14747</guid>
+      <pubDate>Mon, 14 Dec 2026 04:25:00 GMT</pubDate>
+      <description>12月18日至20日，2026星图游戏嘉年华（SGC）将在上海西岸国际会展中心一层一号展厅举办。本届嘉年华由中国音像与数字出版协会游戏出版工作委员会指导，北京君如云科技有限公司、上海游研文化传播有限公司主办，特邀合作方 IndieFun 倾力支持。 作为2026年度中国游戏产业年会的重要组成部分，2026星图游戏嘉年华以“一起玩，一起造”为理念，集中呈现300余款游戏作品，涵盖国产动作游戏、独立游 | 来源: 游研社 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>仁王系列确认要暂停了！暂无续作计划 开放世界太累了</title>
+      <link>https://www.gamersky.com/news/202612/2266997.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266997.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 04:11:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《白银之城》PS商店评分4.85分！95%玩家直接给满分</title>
+      <link>https://www.gamersky.com/news/202612/2266993.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266993.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 04:08:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《逃离塔科夫》开启无限期停服维护</title>
+      <link>https://www.gcores.com/articles/223494</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223494</guid>
+      <pubDate>Mon, 14 Dec 2026 03:47:09 GMT</pubDate>
+      <description>12月13日，Battlestate Games 宣布将临时关停《逃离塔科夫》服务器进行维护，预计为停机6小时。随后官方表示将6小时改为无限期停服维护。据悉，团队在维护期间发现必须采取额外措施，以确保游戏重新上线后顺利稳定运行。 官方对造成的不便致歉，并表示确认所有系统正常后便会恢复访问。工作室还承诺向所有玩家提供停服补偿，维护完成后也会发布最新消息。在延长维护时，Battlestate Game | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>韩国动作新作《洛奇英雄传：反抗命运》即将开测</title>
+      <link>https://www.gamersky.com/news/202612/2266954.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266954.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 03:39:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《逆转裁判123》只卖35！玩新作前必玩 游民史低狂荐</title>
+      <link>https://www.gamersky.com/news/202612/2266937.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266937.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 03:16:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>国产动作新游《猿公剑》新情报！独特战斗机制曝光招</title>
+      <link>https://www.gamersky.com/news/202612/2266920.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266920.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 03:08:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>格斗迷的年末狂欢，八位堂杯年度总决赛观赛小记</title>
+      <link>https://www.gcores.com/articles/223486</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223486</guid>
+      <pubDate>Mon, 14 Dec 2026 03:00:00 GMT</pubDate>
+      <description>历时八个月，参与选手横跨多个不同领域和年龄段，作为游戏外设品牌「八位堂」在年底举办的《街霸6》项目收官之战，「八位堂杯·街霸同盟赛年度总决赛」上个周末在深圳南山区风华大剧院正式打响！作为格斗游戏爱好者的我很高兴能够受邀前往现场观赛。 今年的八位堂杯自 4 月 3 日揭幕战开赛以来，赛事先后覆盖高校赛、大众赛与 KOL 选秀三个不同维度进行选拔，从校园到社区，从职业选手到民间草根，不设年龄、性别与段 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>利润减半仍坚持发光盘！《堕落之主2》诚意十足</title>
+      <link>https://www.gamersky.com/news/202612/2266144.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266144.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:55:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《仁王3》公布DLC新预告：确认新增超50个武技！</title>
+      <link>https://www.gamersky.com/news/202612/2266880.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266880.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:50:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>官宣重制！魔域口袋版精灵游侠重制计划</title>
+      <link>https://news.17173.com/content/12142026/104848371.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/104848371.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:48:48 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>2027年ENC电竞世界杯增设预选赛，ENC电子竞技队（中国）已锁定14个项目的正赛席位</title>
+      <link>https://www.gcores.com/articles/223491</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223491</guid>
+      <pubDate>Mon, 14 Dec 2026 02:40:24 GMT</pubDate>
+      <description>电竞发展基金会（Esports Foundation，简称EF）于11月18日启动了2027电竞世界杯征程（Road to ENC 2027）。该项目支持电竞世界杯队伍合作伙伴举办当地活动和赛事，增设资格赛，允许已晋级的团队项目扩充备战阵容，并推出全年更新的ENC排名榜。首届ENC电竞世界杯正赛阶段将于2027年11月在沙特阿拉伯利雅得举行。 电竞发展基金会首席执行官Ralf Reichert 表 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>庆祝《影之刃零》TGA获奖，咪咕游戏60元抵扣券、66小时云时长免费送</title>
+      <link>https://www.gcores.com/articles/223489</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223489</guid>
+      <pubDate>Mon, 14 Dec 2026 02:30:11 GMT</pubDate>
+      <description>12月11日，备受全球游戏玩家关注的2026年TGA（The Game Awards）颁奖典礼在美国洛杉矶落下帷幕。国产3A武侠动作游戏《影之刃零》斩获最佳动作游戏大奖，为国产游戏再添国际荣誉。作为《影之刃零》独家云游戏授权平台，咪咕游戏特别推出“影零出鞘 剑耀全球”岁末特惠活动，带来专属游戏购买补贴及云游戏时长福利，标准版领券后仅需208元，邀广大玩家共贺国产游戏高光时刻。 东方武侠再获国际认可 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《巫师4》城市设计太疯狂！富人住上层 底层藏怪物</title>
+      <link>https://www.gamersky.com/news/202612/2266790.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266790.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:23:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: CD Projekt</description>
+    </item>
+    <item>
+      <title>《影之刃零》幕后大佬回应TGA获奖：燃尽了但有遗憾</title>
+      <link>https://www.gamersky.com/news/202612/2266390.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266390.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:20:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>再赴家族之约 《石器时代》复刻新作 12 月 4 日公测启幕</title>
+      <link>https://news.17173.com/content/12142026/101731606.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/101731606.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:17:31 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>外媒编辑评选2026年度游戏！给他爱6第2 影之刃第10</title>
+      <link>https://www.gamersky.com/news/202612/2266763.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266763.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:12:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《超凡战队：能量之战》开发商 nWay 宣布关闭</title>
+      <link>https://news.17173.com/content/12142026/100901997.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/100901997.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 02:09:01 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>VCT Pacific Kickoff揭幕战对阵抽签结果出炉</title>
+      <link>https://news.17173.com/content/12142026/094124706.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/094124706.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 01:41:24 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>VCT EMEA Kickoff揭幕战对阵抽签结果出炉</title>
+      <link>https://news.17173.com/content/12142026/094113693.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/094113693.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 01:41:13 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>VCT Americas Kickoff揭幕战对阵抽签结果出炉</title>
+      <link>https://news.17173.com/content/12142026/094054180.shtml</link>
+      <guid isPermaLink="false">https://news.17173.com/content/12142026/094054180.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 01:40:54 GMT</pubDate>
+      <description>来源: 17173 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>曝《大镖客3》开发中！南北战争背景 主角非亚瑟</title>
+      <link>https://www.gamersky.com/news/202612/2266733.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266733.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 01:35:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>突发：逃离塔科夫官宣无限期停服维护！上线时间未知</title>
+      <link>https://www.gamersky.com/news/202612/2266731.shtml</link>
+      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2266731.shtml</guid>
+      <pubDate>Mon, 14 Dec 2026 01:32:00 GMT</pubDate>
+      <description>来源: 游民星空 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《九段坂怪奇丛书》正式公布Steam页面</title>
+      <link>https://www.gcores.com/articles/223478</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223478</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 GMT</pubDate>
+      <description>由 nekonotes 发行的日式怪奇视觉小说《九段坂怪奇丛书》正式公布 Steam 页面。开发团队表示，本作的故事独立成篇，沿单一剧情推进。剧情文本提供日语、英语、简体中文与繁体中文。 剧情方面，九段坂山彦是大学不可思议研究会的一员。某天，在社团集训时结识的阿莉耶来找他，说起一件怪事：有人在水乃渡的海边看见了一个白色的东西，身子像鱼，却又有几分像人。 山彦拗不过阿莉耶，只好陪她去一趟水乃渡。当地 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《酒鬼女神的酒诡》销量突破两百万</title>
+      <link>https://www.gcores.com/articles/223477</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223477</guid>
+      <pubDate>Mon, 14 Dec 2026 01:10:00 GMT</pubDate>
+      <description>Alliance Arts 宣布，上周二发售的《酒鬼女神的酒诡》销量突破两百万份。本作中，玩家与一位爱你爱到想杀了自己的恶魔，展开一场俄罗斯轮盘赌形式的豪饮生存战，看谁先撑不住呕心吐魂。喝得越醉，越能挣脱规则，纵情享受快活到死的酩酊一晚。 制作人表示：“望大家能像品一杯烈酒那样，带着轻松的心情享受本作。怀着这样的心愿诞生的本作，能够传递到世界各地如此多的玩家手中，全体开发团队由衷地感到高兴。 向与 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>《控制：共振》现已推出试玩Demo</title>
+      <link>https://www.gcores.com/articles/223475</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223475</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <description>《控制：共振》现已推出试玩Demo。在这款由 Remedy Entertainment 开发、广受好评的动作角色扮演游戏中，玩家可以体验游戏的开篇章节，感受战斗系统的魅力，还能在撤离区的专属区域自由构建构筑。据悉试玩版提供两种难度供玩家选择： 剧情模式： 降低战斗难度，让你能更轻松地体验剧情。 普通模式： 游戏默认难度，敌人更强，战斗也更具挑战性。 完成第一个主线任务「醒来」后，还会解锁两个额外任 | 来源: 机核 | 厂商: 其他厂商</description>
+    </item>
+    <item>
+      <title>在线派对游戏《你画我猜》现已推出“漫画模式”更新</title>
+      <link>https://www.gcores.com/articles/223480</link>
+      <guid isPermaLink="false">https://www.gcores.com/articles/223480</guid>
+      <pubDate>Mon, 14 Dec 2026 00:45:00 GMT</pubDate>
+      <description>在线派对游戏《你画我猜》现已推出“漫画模式”更新更新。据悉，漫画模式是一种支持 2-16 位玩家的全新游戏模式。玩家将和朋友们轮番执笔，共创属于自己的漫画，最后在漫画展会上售卖它们。默认设置下，玩家只能看到漫画标题和当前画格的前两幅画格，所以要发动聪明的小脑瓜和最佳绘画实力才能让故事精彩继续。 开发团队表示，希望这个模式能提供充足的空间让大家可以自由地探索尝试，玩出想要的感觉：无论是时间更充裕的绘 | 来源: 机核 | 厂商: 其他厂商</description>
     </item>
     <item>
       <title>漫谈塞尔达传说丨重制永恒经典·一剑穿越七年 Vol.6</title>
@@ -21,410 +392,39 @@
       <description>书接上回，RED和时央再次聊起《塞尔达传说：时之笛》重制版，将上期节目未能尽述的感受和盘托出。从受限于时代的原版体验，到重制版焕然一新的改动，从跨越数十载的细节到拾遗补缺的新增要素，这部重制版既做到了忠于经典的箱庭设计，又让新玩家能够顺畅地体验原作的精髓，对系列未来的发展也颇有试水之意。这部作品里还藏有哪些隐藏设定？重制版存在哪些遗憾？系列未来又将向何处去？且听我们的讨论，也欢迎留下你的思考。 ▽ | 来源: 机核 | 厂商: 任天堂</description>
     </item>
     <item>
-      <title>《Halo: Campaign Evolved》免费更新上线，Firefight模式回归 | Official XBOX Podcast</title>
-      <link>https://news.17173.com/content/12132026/064207154.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/12132026/064207154.shtml</guid>
-      <pubDate>Sat, 12 Dec 2026 22:42:07 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 微软 Xbox</description>
+      <title>《辛普森一家：打与跑》将于2027年夏季推出Switch 2版重制版。</title>
+      <link>https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027</link>
+      <guid isPermaLink="false">https://www.nintendolife.com/news/2026/12/the-simpsons-hit-and-run-is-getting-a-switch-2-remaster-in-summer-2027</guid>
+      <pubDate>Sun, 13 Dec 2026 23:00:00 GMT</pubDate>
+      <description>更新：“首曝”定于四月。继各种传闻和报道之后，我们现已获得官方确认，《辛普森一家：打与跑》将在2027年夏季推出重制版。阅读全文 | 来源: Nintendo Life | 厂商: 其他厂商</description>
     </item>
     <item>
-      <title>《Halo：战役进化》免费更新回归“火力战” | 官方XBOX播客</title>
-      <link>https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/</link>
-      <guid isPermaLink="false">https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/</guid>
-      <pubDate>Sat, 12 Dec 2026 22:36:14 GMT</pubDate>
-      <description>在本期官方XBOX播客中，我们与《光环》团队坐下来聊聊关于“火力战”的一切。随着新地图、新体验和新挑战的加入，团队正在深入探讨它是如何…… | 来源: Xbox Wire | 厂商: 微软 Xbox</description>
+      <title>罗杰·克雷格·史密斯将在《不义联盟3》中饰演蝙蝠侠，并据称也将出演Rocksteady的下一款阿卡姆游戏。</title>
+      <link>https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/</link>
+      <guid isPermaLink="false">https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/</guid>
+      <pubDate>Sun, 13 Dec 2026 22:58:37 GMT</pubDate>
+      <description>曾经扮演年轻版蝙蝠侠（以及索尼克、艾齐奥）的演员，或许在今后的游戏里将成为常规的蝙蝠侠。 | 来源: PC Gamer | 厂商: Sega / 世嘉</description>
     </item>
     <item>
-      <title>《Halo：战役进化》“火力战”更新将于12月15日上线</title>
-      <link>https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15</link>
-      <guid isPermaLink="false">https://www.gematsu.com/2026/12/halo-campaign-evolved-firefight-update-launches-december-15</guid>
-      <pubDate>Sat, 12 Dec 2026 18:45:33 GMT</pubDate>
-      <description>发行商Xbox Game Studios和开发商Halo Studios将为《Halo：…》发布“火力战”更新。 | 来源: Gematsu | 厂商: 微软 Xbox</description>
+      <title>《毁灭战士》究竟是真正的3D还是“2.5D”？史上最具影响力的FPS创作者们回顾了他们关于打造“PC史上最大突破”的大胆承诺。</title>
+      <link>https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/</link>
+      <guid isPermaLink="false">https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:31:40 GMT</pubDate>
+      <description>在新书《九十年代泥足深陷：定义一个时代的FPS》节选中，id Software的创始人讨论了《毁灭战士》开发初期的情况。 | 来源: PC Gamer | 厂商: 其他厂商</description>
     </item>
     <item>
-      <title>《星际战甲》：天诺在中国</title>
-      <link>https://www.gcores.com/videos/223438</link>
-      <guid isPermaLink="false">https://www.gcores.com/videos/223438</guid>
-      <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
-      <description>在这部纪录片中，我们采访了《星际战甲》开发商 DE Studio、腾讯国区运营团队，以及多位中国玩家。从 DE 的发展历程、游戏设计理念与长线运营经验，到中国社区的成长、国服运营中的挑战与改变，再到玩家与开发者之间的故事，他们从各自的经历出发，分享了对这款游戏的理解与感情。 这些来自不同位置的讲述，共同拼出了《星际战甲》在中国的故事，也让我们看到，一款游戏能被玩家一直喜爱,背后有哪些值得坚持的东西 | 来源: 机核 | 厂商: 腾讯游戏</description>
+      <title>本周日本游戏发售：《银色宫殿》，SUNSOFT回归！复古游戏精选2，更多作品</title>
+      <link>https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more</link>
+      <guid isPermaLink="false">https://www.gematsu.com/2026/12/this-weeks-japanese-game-releases-silver-palace-sunsoft-is-back-retro-game-selection-2-more</guid>
+      <pubDate>Sun, 13 Dec 2026 18:57:50 GMT</pubDate>
+      <description>《银色宫殿》登陆PlayStation 5、PC、iOS和Android平台，SUNSOFT回归！复古游戏…… | 来源: Gematsu | 厂商: 其他厂商</description>
     </item>
     <item>
-      <title>《直到黎明2》音乐揭晓：作曲家公布，原声带详情披露</title>
-      <link>https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/</link>
-      <guid isPermaLink="false">https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/</guid>
-      <pubDate>Sat, 12 Dec 2026 04:08:37 GMT</pubDate>
-      <description>今天在阿拉莫德莱夫豪斯举行的《直到黎明2》直播展示会，带来了对秋岛这个令人难忘的天堂更深入的了解，包括全新游戏玩法、演员阵容访谈等。如果你错过了这场直播…… | 来源: PlayStation Blog | 厂商: 索尼 PlayStation</description>
-    </item>
-    <item>
-      <title>社区赛事如何启发了《超级动物大逃杀》的竞技模式</title>
-      <link>https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/</link>
-      <guid isPermaLink="false">https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:00:00 GMT</pubDate>
-      <description>多年来，《超级动物大逃杀》社区不断让我们惊喜，它总能在温馨友好的氛围中展现出惊人的竞技水平。这一直是我们设计上的一个持续挑战…… | 来源: Xbox Wire | 厂商: 微软 Xbox</description>
-    </item>
-    <item>
-      <title>《崩坏：星穹铁道》4.8版本更新“胶片中的旅人”将于12月23日上线。</title>
-      <link>https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23</link>
-      <guid isPermaLink="false">https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23</guid>
-      <pubDate>Fri, 11 Dec 2026 12:30:13 GMT</pubDate>
-      <description>《崩坏：星穹铁道》4.8版本更新，名为“胶片中的旅人”，将…… | 来源: Gematsu | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>《塞纳尔之歌》开发者携更多语言谜题回归——《希尔·米拉的陨落》</title>
-      <link>https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha</link>
-      <guid isPermaLink="false">https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha</guid>
-      <pubDate>Fri, 11 Dec 2026 12:30:00 GMT</pubDate>
-      <description>没错。《塞纳尔之歌》在2023年登陆Switch时，就曾是我们在Nintendo Life编辑部心目中的年度最佳候选之一，所以你可以想象我们看到Focus Entertainment和……有多兴奋。 | 来源: Nintendo Life | 厂商: 任天堂</description>
-    </item>
-    <item>
-      <title>冲向巅峰：《极限竞速6：赛车天堂》即将于1月21日上线</title>
-      <link>https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/</link>
-      <guid isPermaLink="false">https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/</guid>
-      <pubDate>Fri, 11 Dec 2026 04:00:57 GMT</pubDate>
-      <description>今天在TGA颁奖典礼上，Playground Games首次公开了《极限竞速6：赛车天堂》的预告片，这款全新的扩展内容将于2027年1月21日登陆《极限竞速6》。《极限竞速6：赛车天堂》…… | 来源: Xbox Wire | 厂商: 微软 Xbox</description>
-    </item>
-    <item>
-      <title>《崩坏：星穹铁道》与《最终幻想VII 重制版》系列合作正式公布</title>
-      <link>https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced</link>
-      <guid isPermaLink="false">https://www.gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced</guid>
-      <pubDate>Fri, 11 Dec 2026 03:28:15 GMT</pubDate>
-      <description>米哈游宣布将与史克威尔艾尼克斯的《最终幻想VII 重制版》系列展开合作，推出一款免费游玩的游戏…… | 来源: Gematsu | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>《希尔·米拉的陨落》正式公布：一款设定在《塞纳尔之歌》宇宙中的解谜冒险游戏</title>
-      <link>https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/</link>
-      <guid isPermaLink="false">https://news.xbox.com/en-us/2026/12/10/the-fall-of-sil-myrrha-revealed/</guid>
-      <pubDate>Fri, 11 Dec 2026 03:08:48 GMT</pubDate>
-      <description>在2026年TGA颁奖典礼上，Rundisc与Focus Entertainment正式公布了《希尔·米拉的陨落》。这款游戏设定在备受喜爱的《塞纳尔之歌》同一宇宙中，但被打造成了一个大胆的…… | 来源: Xbox Wire | 厂商: 微软 Xbox</description>
-    </item>
-    <item>
-      <title>《Spyro：超越领域》将于2027年4月2日登场——揭秘其如何首次成为真正的开放世界游戏</title>
-      <link>https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/</link>
-      <guid isPermaLink="false">https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/</guid>
-      <pubDate>Fri, 11 Dec 2026 02:55:00 GMT</pubDate>
-      <description>在TGA颁奖典礼期间，Spyro粉丝首次深入了解了即将推出的《Spyro：超越领域》的世界、角色和玩法，同时宣布游戏将于2027年4月2日发售。 | 来源: Xbox Wire | 厂商: 微软 Xbox</description>
-    </item>
-    <item>
-      <title>《战神：劳菲》全新剧情预告片展示了费伊致命的魔法</title>
-      <link>https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/</link>
-      <guid isPermaLink="false">https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/</guid>
-      <pubDate>Fri, 11 Dec 2026 02:22:13 GMT</pubDate>
-      <description>《战神：劳菲》的剧情预告片在TGA颁奖典礼上首发，揭示了关于费伊穿越众神来世冒险的全新细节，该冒险将于2027年5月20日与玩家见面。在意外苏醒之后…… | 来源: PlayStation Blog | 厂商: 索尼 PlayStation</description>
-    </item>
-    <item>
-      <title>《极限竞速》系列资深开发者的叙事驱动赛车游戏《Clutch》确定发售日期</title>
-      <link>https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game</link>
-      <guid isPermaLink="false">https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game</guid>
-      <pubDate>Fri, 11 Dec 2026 02:12:00 GMT</pubDate>
-      <description>由前《极限竞速》团队成员打造的叙事驱动型开放世界赛车游戏《Clutch》，已确定发售日期。该游戏将于3月8日在PC、PS5和Xbox Series S/X平台推出。了解更多内容 | 来源: Eurogamer | 厂商: 微软 Xbox</description>
-    </item>
-    <item>
-      <title>腾讯再向育碧投入4.48亿欧元，以换取对《刺客信条》、《孤岛惊魂》和《彩虹六号》子公司Vantage Studios的更多控制权。</title>
-      <link>https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios</link>
-      <guid isPermaLink="false">https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios</guid>
-      <pubDate>Thu, 10 Dec 2026 13:02:50 GMT</pubDate>
-      <description>巨大的游戏发行商腾讯又向稍小一些的发行商育碧追加投资了4.48亿欧元，其中3.5亿欧元将用于Vantage Studios——腾讯持有的子公司。 | 来源: Rock Paper Shotgun | 厂商: 腾讯游戏, 育碧</description>
-    </item>
-    <item>
-      <title>《GT赛车7》Spec IV更新背后的故事：系列制作人山内一典访谈</title>
-      <link>https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/</link>
-      <guid isPermaLink="false">https://blog.playstation.com/2026/12/10/behind-the-gran-turismo-7-spec-iv-update-an-interview-with-series-producer-kazunori-yamauchi/</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:15 GMT</pubDate>
-      <description>免费的《GT赛车7》Spec IV更新第二部分于今天，12月10日上线。除了经典赛道秋之环回归——现在还新增了多种布局——此次更新还引入了七款新车。 | 来源: PlayStation Blog | 厂商: 索尼 PlayStation</description>
-    </item>
-    <item>
-      <title>《盐与亵渎》宣布推出，明年登陆PS5</title>
-      <link>https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/</link>
-      <guid isPermaLink="false">https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year/</guid>
-      <pubDate>Wed, 09 Dec 2026 20:00:32 GMT</pubDate>
-      <description>我们刚刚公布了《盐与圣所》系列的第三部作品：《盐与亵渎》，这是一款阴郁而血腥的2D类魂游戏，拥有紧凑且注重格挡的战斗系统、迷宫般的开放世界以及无尽的挑战。 | 来源: PlayStation Blog | 厂商: 索尼 PlayStation</description>
-    </item>
-    <item>
-      <title>谁会想到，《守望先锋》能这样度过自己的十周年</title>
-      <link>https://www.yystv.cn/p/14728</link>
-      <guid isPermaLink="false">https://www.yystv.cn/p/14728</guid>
-      <pubDate>Wed, 09 Dec 2026 09:15:00 GMT</pubDate>
-      <description>上周末，在广州体育馆举行的2026年《守望先锋》冠军系列赛（OWCS）全球总决赛现场，韩国战队T1以4∶3战胜了ZETA DIVISION，拿下冠军，为今年的整体赛事划下了一个句点。 对于《守望先锋》来说，这是非比寻常的一年。 今年是这款游戏发售十周年。年初暴雪宣布游戏名称去掉此前更新的“2”，重置赛季编号，并在第一赛季一口气推出五名新英雄，更公开了全年加入十名新英雄的计划。如今，这个计划中的最后 | 来源: 游研社 | 厂商: 暴雪</description>
-    </item>
-    <item>
-      <title>任天堂《银河战士》大量情报!地图能重组 引入3D战斗</title>
-      <link>https://www.gamersky.com/news/202612/2263367.shtml</link>
-      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2263367.shtml</guid>
-      <pubDate>Wed, 09 Dec 2026 01:47:00 GMT</pubDate>
-      <description>来源: 游民星空 | 厂商: 任天堂</description>
-    </item>
-    <item>
-      <title>来自《半衰期2》和《耻辱》已故艺术总监的神秘西部类魂FPS《末世枪战》现已发售</title>
-      <link>https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now</link>
-      <guid isPermaLink="false">https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now</guid>
-      <pubDate>Tue, 08 Dec 2026 21:40:10 GMT</pubDate>
-      <description>在众多类魂游戏中，《末世枪战》确实成功吸引了我的注意。这款由已故《半衰期2》和《耻辱》艺术总监维克托·安特创作的诡异、末日风格的西部游戏令人印象深刻。 | 来源: Rock Paper Shotgun | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>《劫案：王牌高飞》将于2027年为PS VR2带来充满动作的抢劫体验</title>
-      <link>https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/</link>
-      <guid isPermaLink="false">https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/</guid>
-      <pubDate>Tue, 08 Dec 2026 19:54:06 GMT</pubDate>
-      <description>亲爱的PS VR2玩家，我们很高兴地宣布，我们的热门VR游戏《劫案：王牌高飞》将于2027年初登陆PS VR2！在这款单人及合作游戏中，你将戴上面具，扮演精英团队的一员。 | 来源: PlayStation Blog | 厂商: 索尼 PlayStation</description>
-    </item>
-    <item>
-      <title>《传送门2》及其他多人Source 1引擎游戏受到远程代码执行漏洞影响，《传送门2》的合作模式目前已被完全禁用。</title>
-      <link>https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now</link>
-      <guid isPermaLink="false">https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now</guid>
-      <pubDate>Tue, 08 Dec 2026 12:35:20 GMT</pubDate>
-      <description>看来短期内阿特拉斯或P-body将无法进行常规测试了，因为Valve在昨日的一次紧急更新中已经关闭了《传送门2》的合作匹配功能。补丁说明中列出了…… | 来源: Rock Paper Shotgun | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>原神 7.3 版更新“她爱的世界”将于 12 月 16 日推出</title>
-      <link>https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16</link>
-      <guid isPermaLink="false">https://www.gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16</guid>
-      <pubDate>Fri, 04 Dec 2026 13:17:52 GMT</pubDate>
-      <description>原神 7.3 版更新被称为“她爱的世界”，将于… | 来源: Gematsu | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>米哈游新作《星布谷地》官宣今日上线！全新视频公布</title>
-      <link>https://www.gamersky.com/news/202612/2259993.shtml</link>
-      <guid isPermaLink="false">https://www.gamersky.com/news/202612/2259993.shtml</guid>
-      <pubDate>Fri, 04 Dec 2026 03:05:00 GMT</pubDate>
-      <description>来源: 游民星空 | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>Epic 让《堡垒之夜》的反作弊功能在 Linux 上运行，但在 SteamOS 上与 Valve 相比变得被动攻击</title>
-      <link>https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/</link>
-      <guid isPermaLink="false">https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/</guid>
-      <pubDate>Wed, 02 Dec 2026 16:08:12 GMT</pubDate>
-      <description>不过，你还不能参加 Linux 上的锦标赛，我相信这将是毁灭性的。 | 来源: PC Gamer | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>随着 Valve 取消二月 Steam Next Fest，Itch.io 急忙填补空白并宣布举办自己的二月游戏节</title>
-      <link>https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled</link>
-      <guid isPermaLink="false">https://www.eurogamer.net/itch-festival-steam-next-fest-cancelled</guid>
-      <pubDate>Wed, 02 Dec 2026 16:07:30 GMT</pubDate>
-      <description>专注于独立游戏的 PC 游戏平台 Itch.io 嗅到了机遇。大约一天后，Valve 宣布取消二月份的 Steam Next Fest，同时正在研究如何应对日益增加的问题。 | 来源: Eurogamer | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>Itch.io 正在举办“新游戏、演示和更多节日”，尽管名字很无聊，但听起来它可能是 Steam Next Fest 的盛大替代品</title>
-      <link>https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative</link>
-      <guid isPermaLink="false">https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and-more-festival-and-despite-its-boring-name-it-sounds-like-it-could-be-a-grand-steam-next-fest-alternative</guid>
-      <pubDate>Wed, 02 Dec 2026 12:30:00 GMT</pubDate>
-      <description>就在本周，Valve 宣布取消 2027 年 2 月的 Steam Next Fest。他们将其归因于最近游戏提交量“大幅增加”，同时 | 来源: Rock Paper Shotgun | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>类魂动作游戏《牵念星芒》正式公布</title>
-      <link>https://www.gcores.com/articles/222974</link>
-      <guid isPermaLink="false">https://www.gcores.com/articles/222974</guid>
-      <pubDate>Wed, 02 Dec 2026 00:45:00 GMT</pubDate>
-      <description>FURYU株式会社在亚洲最大的独立游戏直播活动“INDIE Live Expo”发表全新原创游戏《牵念星芒 ASTERCORD》，并且宣布Steam 版《恸哭幽光／CRYMELIGHT》发售。 《牵念星芒／ASTERCORD》是以遥远未来因人类战争而崩坏的世界为舞台，战败阵营的幸存者亚斯塔与玛丽诺作为战败的善后处理者再次奔赴战场的类魂动作游戏。本作采用切换枪击与近战攻击进行战斗的动作玩法，以及祭奠 | 来源: 机核 | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>Steam Deck 2026年11月游玩榜出炉 《影之刃零》新进前50</title>
-      <link>https://www.3dmgame.com/news/202612/3961823.html</link>
-      <guid isPermaLink="false">https://www.3dmgame.com/news/202612/3961823.html</guid>
-      <pubDate>Tue, 01 Dec 2026 16:58:49 GMT</pubDate>
-      <description>来源: 3DM游戏网 | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>61% 的 Steam 用户认为 Valve 具有“垄断性”，但大多数人并不在意，因为用户体验非常好</title>
-      <link>https://www.eurogamer.net/steam-monopoly-player-survey-platform-features</link>
-      <guid isPermaLink="false">https://www.eurogamer.net/steam-monopoly-player-survey-platform-features</guid>
-      <pubDate>Tue, 01 Dec 2026 16:14:40 GMT</pubDate>
-      <description>与所有竞争对手相比，Steam 在 PC 平台上的主导地位经常被描述为功能垄断，因为该商店的规模和覆盖范围都非常巨大。这种情绪是最常分享的 | 来源: Eurogamer | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>Valve 取消了 2027 年 2 月的 Steam Next Fest，因为它无法处理游戏和演示提交的数量，但没有提及 AI 问题</title>
-      <link>https://www.eurogamer.net/steam-next-fest-february-2027-cancelled</link>
-      <guid isPermaLink="false">https://www.eurogamer.net/steam-next-fest-february-2027-cancelled</guid>
-      <pubDate>Tue, 01 Dec 2026 09:04:20 GMT</pubDate>
-      <description>Valve 宣布取消即将于 2027 年 2 月举行的 Steam Next Fest。 Next Fests 是游戏开发者发布演示以宣传其即将推出的游戏并招揽玩家的活动 | 来源: Eurogamer | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>米哈游为什么要做一款治愈的“慢生活”游戏？对话《星布谷地》团队</title>
-      <link>https://www.yystv.cn/p/14692</link>
-      <guid isPermaLink="false">https://www.yystv.cn/p/14692</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-      <description>在一向以强世界观、重度二次元内容见长的米哈游作品中，即将于12月4日公测的新作《星布谷地》，选择了一条不寻常的路线——一头扎进了强调“慢生活”与“轻社交”的生活模拟赛道，把舞台搬到了一颗漂浮在宇宙中的小星球上。 与米哈游过往强二次元画风的风格相比，《星布谷地》呈现出的更多是一种成人童话质感，以及富含生活气息的新鲜。 如果你稍微观察过游戏的玩法，会发现《星布谷地》在“连接感”上做了很多尝试，任何风格 | 来源: 游研社 | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>《原神》《影之刃零》《鸣潮》入围，TGA 2026「玩家之声」投票开启</title>
-      <link>https://www.gcores.com/articles/222942</link>
-      <guid isPermaLink="false">https://www.gcores.com/articles/222942</guid>
-      <pubDate>Tue, 01 Dec 2026 02:48:13 GMT</pubDate>
-      <description>&lt;站内投票入口&gt; TGA 2026「玩家之声」提名名单现已正式公布，《原神》《影之刃零》《鸣潮》三款国产游戏入围。作为游戏大奖中唯一由玩家100%票选决定的奖项，本次投票将12月2日上午10点截止，与其他奖项所有公开投票同步截止。最终获胜者将作为全球玩家的年度之选，在 TGA 舞台上隆重揭晓。 入选名单如下： 《007 初露锋芒》 《皇牌空战8：希孚之翼》 《弧光猎人》 《大步走》 《使命召唤：现 | 来源: 机核 | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>Valve 取消了计划于 2 月份举行的 Steam Next Fest，因为该平台上的“游戏数量大幅增加”，但没有提及这些游戏的来源</title>
-      <link>https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/</link>
-      <guid isPermaLink="false">https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/</guid>
-      <pubDate>Mon, 30 Nov 2026 23:20:43 GMT</pubDate>
-      <description>希望 Steam 能够在 2027 年 6 月的活动中及时完成改进，以应对洪水。 | 来源: PC Gamer | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>Steam周销量排行榜:《EA SPORTS FC 27》登顶|2026年11月第3周</title>
-      <link>https://www.gcores.com/articles/222747</link>
-      <guid isPermaLink="false">https://www.gcores.com/articles/222747</guid>
-      <pubDate>Thu, 26 Nov 2026 00:50:00 GMT</pubDate>
-      <description>V 社于今日公布了2026年11月最新一期的 Steam 全球销量排行榜。一如既往，榜单排除免费游戏常青树，从而带来更好的游戏及硬件选购参考。本周的排行榜中，《EA SPORTS FC 27》强势登顶，《使命召唤：现代战争 4》紧随其后。详情如下： 1.《EA SPORTS FC 27》 &lt;内嵌内容，请前往机核查看&gt; 2.《使命召唤：现代战争 4》 &lt;内嵌内容，请前往机核查看&gt; 3.《Bodyca | 来源: 机核 | 厂商: EA</description>
-    </item>
-    <item>
-      <title>已故 BBC 足球解说员用 AI 为 EA Sports FC 复活：家人称这是“感人的致敬”，但一些球迷称其“恶心”和“惨淡”</title>
-      <link>https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/</link>
-      <guid isPermaLink="false">https://www.pcgamer.com/software/ai/deceased-bbc-football-commentator-resurrected-with-ai-for-ea-sports-fc-the-family-says-its-a-touching-tribute-but-some-fans-call-it-gross-and-bleak/</guid>
-      <pubDate>Wed, 25 Nov 2026 20:23:51 GMT</pubDate>
-      <description>传奇足球专家约翰·莫特森 (John Motson) 将以 AI 形式在今天的 EA FC 27 游戏更新中回归该系列。 | 来源: PC Gamer | 厂商: EA</description>
-    </item>
-    <item>
-      <title>在他去世三年后，EA 正在利用人工智能在 FC 27 中带回一位著名评论员</title>
-      <link>https://www.gamespot.com/articles/three-years-after-his-death-ea-is-using-ai-to-bring-back-a-famed-commentator-in-fc-27/</link>
-      <guid isPermaLink="false">https://www.gamespot.com/articles/three-years-after-his-death-ea-is-using-ai-to-bring-back-a-famed-commentator-in-fc-27/</guid>
-      <pubDate>Wed, 25 Nov 2026 18:59:56 GMT</pubDate>
-      <description>EA Sports FC 27 在该系列历史上首次添加人工智能生成的评论员，英国著名评论员约翰·莫特森 (John Motson) 为足球冠军合成了自己的声音。莫特森, | 来源: GameSpot | 厂商: EA</description>
-    </item>
-    <item>
-      <title>EA Sports FC 27 将在生成式 AI 的帮助下复活约翰·莫特森 (John Motson)，因为显然足球比赛需要有人在坟墓外大喊进球</title>
-      <link>https://www.rockpapershotgun.com/ea-sports-fc-27-to-resurrect-john-motson-with-help-from-generative-ai-because-apparently-football-games-need-someone-yelling-about-goals-from-beyond-the-grave</link>
-      <guid isPermaLink="false">https://www.rockpapershotgun.com/ea-sports-fc-27-to-resurrect-john-motson-with-help-from-generative-ai-because-apparently-football-games-need-someone-yelling-about-goals-from-beyond-the-grave</guid>
-      <pubDate>Wed, 25 Nov 2026 15:12:40 GMT</pubDate>
-      <description>在今天我从未想过要写的句子中，英国足球评论员约翰·莫特森追随了达斯·维德的脚步。在最新的游戏实例中，有一个死c | 来源: Rock Paper Shotgun | 厂商: EA</description>
-    </item>
-    <item>
-      <title>Steam大奖现已开放提名，十款名作角逐“名作堂”大奖</title>
-      <link>https://www.gcores.com/articles/222739</link>
-      <guid isPermaLink="false">https://www.gcores.com/articles/222739</guid>
-      <pubDate>Wed, 25 Nov 2026 00:45:00 GMT</pubDate>
-      <description>Valve 于今日宣布，2026年 Steam 大奖提名及黑五特卖现已开启。玩家可通过 Steam 主页访问 Steam 大奖提名页面，也可以访问喜爱作品的开发者发布的活动页面，为每个奖项提名一款游戏。 本次不仅有 借鉴自昔日门类的怀旧奖项 ，更有全新的“名作堂”奖，让玩家在 Steam 历届“年度游戏”获奖作品中选出最棒的名作。详情如下： 名作堂奖 历届年度最佳游戏奖获奖作品齐聚一堂，角逐过去  | 来源: 机核 | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>由《Apex Legends》前领导人创立的工作室将在未发布游戏的情况下关闭</title>
-      <link>https://www.pcgamer.com/gaming-industry/studio-founded-by-former-apex-legends-leaders-is-closing-without-releasing-a-game/</link>
-      <guid isPermaLink="false">https://www.pcgamer.com/gaming-industry/studio-founded-by-former-apex-legends-leaders-is-closing-without-releasing-a-game/</guid>
-      <pubDate>Tue, 24 Nov 2026 18:46:25 GMT</pubDate>
-      <description>Gravity Well 成立于 2020 年，是一家“反紧缩”游戏工作室，今年早些时候失去了资金，并且无法找到新的支持者。 | 来源: PC Gamer | 厂商: EA</description>
-    </item>
-    <item>
-      <title>热血配合！GR求生者精彩OB，四跑制胜——《第五人格》2026IVL秋季赛第八周赛报发布</title>
-      <link>https://news.17173.com/content/11242026/115931359.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11242026/115931359.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 11:59:31 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>第五人格IVL：ASC双阵营各下一城，快速终结拿下胜果！</title>
-      <link>https://news.17173.com/content/11242026/100539761.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11242026/100539761.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 10:05:39 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>第五人格IVL：无限牵制！成都Wolves_lemon多局首追拿下最佳演绎！</title>
-      <link>https://news.17173.com/content/11242026/095210916.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11242026/095210916.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 09:52:10 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>第五人格IVL： TE_ppei“台球手”精彩拉扯，运营四抓定胜局！ 2026年11月21日，第五</title>
-      <link>https://news.17173.com/content/11242026/095153514.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11242026/095153514.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 09:51:53 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>第五人格IVL： 强势追击！MRC_BaiLu“女王蜂”亮眼操作丝滑四抓！</title>
-      <link>https://news.17173.com/content/11242026/095143793.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11242026/095143793.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 09:51:43 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>第五人格IVL：双向奔赴！北京WBG战队共同发力取得胜利！</title>
-      <link>https://news.17173.com/content/11242026/094804257.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11242026/094804257.shtml</guid>
-      <pubDate>Tue, 24 Nov 2026 09:48:04 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>热点预告：DNF手游85级版本上线！米哈游《崩坏：因缘精灵》开启幸福测试 崩坏：因缘精灵</title>
-      <link>https://news.17173.com/content/11232026/083025771.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11232026/083025771.shtml</guid>
-      <pubDate>Mon, 23 Nov 2026 08:30:25 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>新的 Dota 2 补丁试图帮助游戏更快结束，添加了一个可以在每条车道上同时召唤超级小兵的物品</title>
-      <link>https://www.pcgamer.com/games/moba/new-dota-2-patch-tries-to-help-games-end-faster-adds-an-item-that-summons-super-creeps-in-every-lane-at-once/</link>
-      <guid isPermaLink="false">https://www.pcgamer.com/games/moba/new-dota-2-patch-tries-to-help-games-end-faster-adds-an-item-that-summons-super-creeps-in-every-lane-at-once/</guid>
-      <pubDate>Sun, 22 Nov 2026 20:09:13 GMT</pubDate>
-      <description>这非常让人想起其他快节奏 MOBA 游戏中的想法。 | 来源: PC Gamer | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>《GTA6》PC版移植已悄然推进：40款显卡参与测试，连Steam Deck都能跑?</title>
-      <link>https://www.3dmgame.com/news/202611/3960914.html</link>
-      <guid isPermaLink="false">https://www.3dmgame.com/news/202611/3960914.html</guid>
-      <pubDate>Sun, 22 Nov 2026 07:44:03 GMT</pubDate>
-      <description>来源: 3DM游戏网 | 厂商: Valve</description>
-    </item>
-    <item>
-      <title>腾讯《怪物猎人：旅人》PC版首次亮相！国内玩家还得等</title>
-      <link>https://www.gamersky.com/news/202611/2250819.shtml</link>
-      <guid isPermaLink="false">https://www.gamersky.com/news/202611/2250819.shtml</guid>
-      <pubDate>Sun, 22 Nov 2026 01:45:00 GMT</pubDate>
-      <description>来源: 游民星空 | 厂商: 腾讯游戏</description>
-    </item>
-    <item>
-      <title>重返赛场：FULL SENSE签下Crws担任《无畏契约》主教练</title>
-      <link>https://news.17173.com/content/11212026/235651377.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11212026/235651377.shtml</guid>
-      <pubDate>Sat, 21 Nov 2026 23:56:51 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 腾讯游戏</description>
-    </item>
-    <item>
-      <title>Fluxo与W7M签下qck，完成无畏契约阵容组建</title>
-      <link>https://news.17173.com/content/11212026/235641303.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11212026/235641303.shtml</guid>
-      <pubDate>Sat, 21 Nov 2026 23:56:41 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 腾讯游戏</description>
-    </item>
-    <item>
-      <title>精怪专线《第五人格》第四十六赛季·精华1今日上线！</title>
-      <link>https://news.17173.com/content/11202026/210326161.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11202026/210326161.shtml</guid>
-      <pubDate>Fri, 20 Nov 2026 21:03:26 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 网易游戏</description>
-    </item>
-    <item>
-      <title>Zenless Zone Zero 版本 3.4 更新“The Finality of the Day”将于 12 月 2 日发布</title>
-      <link>https://www.gematsu.com/2026/11/zenless-zone-zero-version-3-4-update-the-finality-of-the-day-launches-december-2</link>
-      <guid isPermaLink="false">https://www.gematsu.com/2026/11/zenless-zone-zero-version-3-4-update-the-finality-of-the-day-launches-december-2</guid>
-      <pubDate>Fri, 20 Nov 2026 13:05:15 GMT</pubDate>
-      <description>Zenless Zone Zero 的 3.4 版更新被称为“最终结局”，将…… | 来源: Gematsu | 厂商: 米哈游</description>
-    </item>
-    <item>
-      <title>WeGame要有《怪物猎人》了！《怪猎旅人》PC预告公开</title>
-      <link>https://www.gamersky.com/news/202611/2250399.shtml</link>
-      <guid isPermaLink="false">https://www.gamersky.com/news/202611/2250399.shtml</guid>
-      <pubDate>Fri, 20 Nov 2026 12:01:00 GMT</pubDate>
-      <description>来源: 游民星空 | 厂商: 腾讯游戏</description>
-    </item>
-    <item>
-      <title>《战地6》Steam限时降价67%创发售以来新低</title>
-      <link>https://www.3dmgame.com/news/202611/3960824.html</link>
-      <guid isPermaLink="false">https://www.3dmgame.com/news/202611/3960824.html</guid>
-      <pubDate>Fri, 20 Nov 2026 08:01:38 GMT</pubDate>
-      <description>来源: 3DM游戏网 | 厂商: EA</description>
-    </item>
-    <item>
-      <title>育碧成立名为 Motherbrain 的生成式 AI 游戏工作室</title>
-      <link>https://news.17173.com/content/11202026/070740007.shtml</link>
-      <guid isPermaLink="false">https://news.17173.com/content/11202026/070740007.shtml</guid>
-      <pubDate>Fri, 20 Nov 2026 07:07:40 GMT</pubDate>
-      <description>来源: 17173 | 厂商: 育碧</description>
-    </item>
-    <item>
-      <title>您现在无需预订即可购买蒸汽机 - 但供应有限</title>
-      <link>https://www.ign.com/articles/you-can-now-buy-the-steam-machine-without-a-reservation-but-supplies-are-limited</link>
-      <guid isPermaLink="false">https://www.ign.com/articles/you-can-now-buy-the-steam-machine-without-a-reservation-but-supplies-are-limited</guid>
-      <pubDate>Thu, 19 Nov 2026 22:34:28 GMT</pubDate>
-      <description>早在 6 月份 Steam Machine 首次推出时，由于 Valve 能够使用的硬件数量有限（感谢 RAM 危机），它的供应量非常有限。但现在，大约5个月后 | 来源: IGN | 厂商: Valve</description>
+      <title>如果你在游玩《神偷：重制版》时遇到导航困难，已有玩家制作了一款出色的生活质量提升指南针模组。</title>
+      <link>https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/</link>
+      <guid isPermaLink="false">https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/</guid>
+      <pubDate>Sun, 13 Dec 2026 18:41:21 GMT</pubDate>
+      <description>这是他们在《致命阴影》中提出的最佳创意之一。 | 来源: PC Gamer | 厂商: 其他厂商</description>
     </item>
   </channel>
 </rss>
