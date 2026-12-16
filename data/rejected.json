@@ -1,74 +1,6 @@
 {
-  "updatedAt": "2026-12-16T03:54:16.182Z",
+  "updatedAt": "2026-12-16T15:01:31.085Z",
   "links": {
-    "https://news.17173.com/content/11162026/080141975.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T07:37:06.989Z"
-    },
-    "https://news.17173.com/content/11162026/075412075.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T07:37:06.989Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/15/xbox-25th-anniversary-the-magazine/": {
-      "reason": "low-value",
-      "at": "2026-11-16T07:37:06.989Z"
-    },
-    "https://www.yystv.cn/p/14626": {
-      "reason": "low-value",
-      "at": "2026-11-16T07:37:06.989Z"
-    },
-    "https://www.3dmgame.com/news/202611/3960251.html": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/nintendo-store-app-receives-a-small-but-worthwhile-update-here-are-the-patch-notes": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247523.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/random-modder-transforms-ds-into-a-home-console-and-its-super-cool": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247499.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247481.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247440.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247372.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247359.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamersky.com/news/202611/2247357.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.gamespot.com/articles/all-hail-blood-gulch-halos-greatest-multiplayer-map/": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.pcgamer.com/games/halo/halo-campaign-evolved-is-getting-firefight-as-a-free-update-though-im-not-sure-itll-do-much-to-change-the-remakes-fortunes/": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/nintendos-on-the-hunt-for-a-digital-archivist-to-preserve-its-rich-history": {
-      "reason": "low-value",
-      "at": "2026-11-16T13:22:39.101Z"
-    },
     "https://news.17173.com/content/11172026/150358916.shtml": {
       "reason": "low-value",
       "at": "2026-11-17T08:47:21.703Z"
@@ -4160,6 +4092,378 @@
     "https://www.gamersky.com/news/202612/2268456.shtml": {
       "reason": "non-game",
       "at": "2026-12-16T03:54:16.182Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963443.html": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963442.html": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963439.html": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963436.html": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963452.html": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963450.html": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963446.html": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963445.html": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270447.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamespot.com/articles/a-giant-sphere-could-arrive-right-by-super-nintendo-world/": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/221717524.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/221322116.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamespot.com/articles/get-the-entire-tomb-raider-reboot-trilogy-for-less-than-8-right-now/": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/random-did-you-know-this-hyrule-castle-gate-secret-in-ocarina-of-time": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270342.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270267.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box/": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270255.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270288.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270254.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270252.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270249.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270248.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/i-loved-mewgenics-so-much-i-made-a-feline-family-tree-that-crashed-my-computer": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270240.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270235.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270233.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270231.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/190756047.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270224.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270234.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270212.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270207.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270193.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270152.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/181114777.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/181016804.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270024.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamespot.com/articles/how-to-drive-giorgios-granforma-zorrusso-in-gta-6-chapter-5/": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamespot.com/articles/gta-6-meteorites-immortality-secret/": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamespot.com/articles/gta-6-capri-cops-ritual-belpoint-island/": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269863.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269821.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269760.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gcores.com/articles/223590": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269720.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269725.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gcores.com/radios/223591": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269693.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269689.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269686.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269647.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269618.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269522.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269436.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269337.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269332.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269331.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269319.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269304.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269652.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269296.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269284.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269272.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269268.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gcores.com/articles/223528": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269179.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gcores.com/articles/223575": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2269119.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gcores.com/articles/223573": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2268945.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2268944.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gcores.com/radios/223572": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2265595.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/100830514.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/091116830.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/081013060.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://news.17173.com/content/12162026/080939675.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2268629.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2268610.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2267928.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.yystv.cn/p/14747": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.eurogamer.net/xbox-internal-signals-survey-belonging-leadership-confidence": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2265938.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/the-numbers-to-keep-arkheron-alive-are-achievable-after-bonfire-studios-announced-the-end-of-their-debut-game-theyre-making-one-last-shot-to-keep-it-going": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2264388.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtation-will-have-to-stay-contained-until-2027-as-building-relationships-has-just-been-delayed-again": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written": {
+      "reason": "low-value",
+      "at": "2026-12-16T15:01:31.085Z"
+    },
+    "https://www.gamersky.com/news/202612/2270257.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-16T15:01:31.085Z"
     }
   }
 }
