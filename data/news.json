@@ -1,6 +1,274 @@
 {
-  "updatedAt": "2026-12-17T15:49:12.493Z",
+  "updatedAt": "2026-12-17T20:13:57.615Z",
   "items": [
+    {
+      "title": "TGA:《给他爱6》登顶，《影之刃零》获最佳动作",
+      "link": "https://www.3dmgame.com/news/202612/3962935.html",
+      "date": "2026-12-17T20:12:51.628Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+      "link": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+      "date": "2026-12-17T19:49:19.000Z",
+      "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform. Speaking to Mizuho Securities analyst Y",
+      "source": "GameSpot",
+      "companies": [],
+      "titleZh": "索尼不急于推出PS6，称PS5表现“非常好”。",
+      "summaryZh": "据索尼首席执行官Hiroko Totoki表示，PlayStation 5的表现“非常好”，因此公司并未“积极”推进下一代平台的开发。她在接受Mizuho Securities分析师Y的采访时表示。",
+      "qualityScore": 5
+    },
+    {
+      "title": "Everholm coming to PS5, Xbox Series, and Switch on January 7, 2027",
+      "link": "https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027",
+      "date": "2026-12-17T18:57:36.000Z",
+      "summary": "Publisher indie.io and developer Chonky Loaf will release cozy life simulation game Everholm for PlayStation …",
+      "source": "Gematsu",
+      "companies": [],
+      "titleZh": "《Everholm》将于2027年1月7日登陆PS5、Xbox Series和Switch。",
+      "summaryZh": "发行商indie.io与开发商Chonky Loaf将于…为PlayStation平台推出温馨的生活模拟游戏《Everholm》。",
+      "qualityScore": 4
+    },
+    {
+      "title": "PS6什么时候出？索尼CEO回应了！",
+      "link": "https://www.gamersky.com/news/202612/2273202.shtml",
+      "date": "2026-12-17T18:55:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "sony"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "Steam大奖提名公布！《影之刃零》入围年度最佳",
+      "link": "https://www.gamersky.com/news/202612/2273200.shtml",
+      "date": "2026-12-17T18:50:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+      "link": "https://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-incoming-here-are-the-patch-notes",
+      "date": "2026-12-17T18:30:00.000Z",
+      "summary": "Adjustments, bug fixes, and more. Level-5 has released a new update for Professor Layton and The New World of Steam for PS5 and Steam, with Switch 1 and 2 expected to arrive at a later date thanks to ",
+      "source": "Nintendo Life",
+      "companies": [],
+      "titleZh": "《雷顿教授与蒸汽新世界》即将迎来更新，以下是补丁说明",
+      "summaryZh": "调整、错误修复等。Level-5已为PS5和Steam版的《雷顿教授与蒸汽新世界》发布了新更新，而Switch版预计将在稍后推出，因为…",
+      "qualityScore": 4
+    },
+    {
+      "title": "The Best Steam Winter Sale Games To Buy Right Now",
+      "link": "https://www.gamespot.com/articles/the-best-steam-winter-sale-games-to-buy-right-now/",
+      "date": "2026-12-17T18:19:37.000Z",
+      "summary": "Steam's 2026 Winter Sale is now live. We've written a great deal about how many games are now flooding Steam at all times, which makes the prospect of picking out good deals during a Steam sale all th",
+      "source": "GameSpot",
+      "companies": [],
+      "titleZh": "目前值得购买的最佳Steam冬季特卖游戏",
+      "summaryZh": "Steam 2026年冬季特卖现已开启。我们曾多次提到，如今Steam上不断涌入大量游戏，这让在Steam特卖期间挑选优质优惠变得更加困难。",
+      "qualityScore": 3
+    },
+    {
+      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "link": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
+      "date": "2026-12-17T18:14:30.000Z",
+      "summary": "Noita's furiously complex Eye cipher has apparently been broken with the aid of LLMs.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "一个臭名昭著的谜题困扰了这款Roguelike游戏的社区长达七年，最终借助AI得以破解：“就像跑了90%的马拉松，然后有人用高尔夫球车把你接走。”",
+      "summaryZh": "据说，《Noita》中极其复杂的Eye密码已在大型语言模型的帮助下被破解。",
+      "qualityScore": 5
+    },
+    {
+      "title": "First Person Fighter Jet Gameplay In GTA 6",
+      "link": "https://www.gamespot.com/videos/first-person-fighter-jet-gameplay-in-gta-6/",
+      "date": "2026-12-17T18:00:00.000Z",
+      "summary": "Recorded pre-patch, we got to capture some gameplay defending against incoming missiles, taking down enemy fighters, and flying through downtown Vice City.",
+      "source": "GameSpot",
+      "companies": [
+        "taketwo"
+      ],
+      "titleZh": "《GTA 6》中的第一人称战斗机玩法",
+      "summaryZh": "这段视频是在补丁发布前录制的，我们捕捉到了一些防御来袭导弹、击落敌方战机以及在罪恶都市市中心飞行的实机画面。",
+      "qualityScore": 5
+    },
+    {
+      "title": "Phantom Blade Zero made me feel like a martial arts badass in a way few other games have—a panacea for any boss-battered soul",
+      "link": "https://www.pcgamer.com/games/action/phantom-blade-zero-made-me-feel-like-a-martial-arts-badass-in-a-way-few-other-games-have-a-panacea-for-any-boss-battered-soul/",
+      "date": "2026-12-17T18:00:00.000Z",
+      "summary": "The rule of cool.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "《幻刃零》让我感觉自己像一个武侠高手，这是很少有游戏能做到的——对于任何被Boss打垮的灵魂来说，它都是一种良药。",
+      "summaryZh": "酷炫至上。",
+      "qualityScore": 3
+    },
+    {
+      "title": "Sword Hero is a grim open world RPG inspired by Gothic that's much more intriguing than its tepid title suggests",
+      "link": "https://www.rockpapershotgun.com/sword-hero-is-a-grim-open-world-rpg-inspired-by-gothic-thats-much-more-intriguing-than-its-tepid-title-suggests",
+      "date": "2026-12-17T17:45:00.000Z",
+      "summary": "Sword Hero is an open world fantasy RPG inspired by the crusty Gothic series, in which you explore a weather-beaten island contested by three factions. You'll visit hardscrabble medieval towns, roam a",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "《剑之英雄》是一款受《哥特》系列启发的黑暗开放世界RPG，其吸引力远超其平淡无奇的标题所暗示的水平。",
+      "summaryZh": "《剑之英雄》是一款受经典《哥特》系列启发的开放世界奇幻RPG，玩家将在一座饱经风霜、由三方势力争夺的岛屿上展开探索。你将造访贫瘠的中世纪城镇，漫游于…",
+      "qualityScore": 4
+    },
+    {
+      "title": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+      "link": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+      "date": "2026-12-17T17:45:00.000Z",
+      "summary": "Tilled to the bone. Nippon Ichi's Village in the Shade has been a hit for the Japanese developers, and the success will continue next year as the spooky farm sim will be getting some DLC. Announced du",
+      "source": "Nintendo Life",
+      "companies": [],
+      "titleZh": "2026年最佳农场模拟游戏将于明年春天推出包含新恐怖元素和角色的DLC。",
+      "summaryZh": "土地已被翻耕得见底。日本一软件公司的《阴影中的村庄》大获成功，而这份成功还将延续到明年，因为这款诡异的农场模拟游戏即将迎来DLC。官方宣布…",
+      "qualityScore": 4
+    },
+    {
+      "title": "Everything You Need to Know From the STRANGER THAN HEAVEN Special Show",
+      "link": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/",
+      "date": "2026-12-17T17:30:00.000Z",
+      "summary": "From Shinjuku to our screens, SEGA and RGG Studio brought viewers a ‘STRANGER THAN HEAVEN Special Show,’ hosted by actor, comedian, and impressionist Jay Pharoah in a late-night talk show format. The ",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "关于《异于天堂》特别节目你需要知道的一切",
+      "summaryZh": "从新宿到我们的屏幕，世嘉与RGG Studio为观众带来了一场由演员、喜剧演员兼模仿秀艺人杰伊·法罗主持的“异于天堂”特别节目，形式类似深夜脱口秀。该…",
+      "qualityScore": 3
+    },
+    {
+      "title": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "link": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "date": "2026-12-17T17:27:30.000Z",
+      "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at th",
+      "source": "Eurogamer",
+      "companies": [],
+      "titleZh": "在《不义联盟3》公布后，格斗游戏玩家们纷纷回忆起该系列中最精彩也最离奇的时刻。",
+      "summaryZh": "当然，在2026年TGA颁奖典礼上最大的惊喜之一就是《不义联盟3》，NetherRealm首席创意官埃德·布恩走上舞台，向全世界首次展示了这款游戏的官方画面。",
+      "qualityScore": 5
+    },
+    {
+      "title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch",
+      "link": "https://www.rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
+      "date": "2026-12-17T17:09:10.000Z",
+      "summary": "Stranger Than Heaven , that game which has Tupac Shakur's face in it for reasons and is also the Like A Dragon/Yakuza devs doing a jazz-heavy hop through different decades of 20th century Japanese his",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "sega"
+      ],
+      "titleZh": "《异于天堂》让那些想玩PC版的玩家不得不多等一段时间，因为它的试玩版要等到正式发售时才会登陆我们的游戏平台。",
+      "summaryZh": "《异于天堂》，这部游戏中出现了图帕克·夏库尔的脸，原因众说纷纭；同时这也是《如龙》/《黑道圣徒》的开发商们以爵士乐为主轴，穿越20世纪不同年代日本历史的作品。",
+      "qualityScore": 3
+    },
+    {
+      "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+      "link": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+      "date": "2026-12-17T17:00:00.000Z",
+      "summary": "This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Starting today, a collection of Bethesda DLC is coming to XBOX Game Pass as a gift to the community.",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "六款贝塞斯达DLC现已加入Xbox Game Pass",
+      "summaryZh": "这个假期季，Game Pass订阅用户将收到一份额外的小礼物。从今天起，一系列贝塞斯达DLC将作为献给社区的礼物加入Xbox Game Pass。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Clutch is a triple-threat: three racing games in one eccentric, story-led, open-world racing game - but is that enough to stand out from the pack?",
+      "link": "https://www.eurogamer.net/clutch-forza-horizon-devs-preview",
+      "date": "2026-12-17T17:00:00.000Z",
+      "summary": "Clutch is bringing story to racing games. I'd say it's bringing story back to racing games but I'm scratching my head to remember any racing games with stories in. The Need for Speed series, maybe? Th",
+      "source": "Eurogamer",
+      "companies": [
+        "ea"
+      ],
+      "titleZh": "Clutch是一款三合一的作品：一款融合了三种赛车玩法、以故事驱动的开放世界赛车游戏——但这足以让它在众多同类游戏中脱颖而出吗？",
+      "summaryZh": "Clutch正在为赛车游戏注入叙事元素。我甚至可以说它让叙事重新回归赛车游戏，不过我得好好想想过去有哪些带有剧情的赛车游戏。也许只有《极品飞车》系列吧？那",
+      "qualityScore": 4
+    },
+    {
+      "title": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "link": "https://www.nintendolife.com/news/2026/12/caves-of-qud-gets-a-surprise-free-upgrade-for-switch-2",
+      "date": "2026-12-17T17:00:00.000Z",
+      "summary": "Improved performance and mouse mode added. Kitfox Games has announced that a free update for Caves of Qud has been released for those in the Americas region, fully optimising the game for Switch 2. Th",
+      "source": "Nintendo Life",
+      "companies": [],
+      "titleZh": "《Qud的洞穴》为Switch 2推出意外免费升级",
+      "summaryZh": "性能提升并新增鼠标模式。Kitfox Games宣布，面向美洲地区的玩家，《Qud的洞穴》已推出免费更新，全面优化了Switch 2版本的游戏体验。这",
+      "qualityScore": 4
+    },
+    {
+      "title": "The Witcher 4 won't ignore the The Witcher 3's multiple endings: 'we have a solution to that'",
+      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-wont-ignore-the-the-witcher-3s-multiple-endings-we-have-a-solution-to-that/",
+      "date": "2026-12-17T16:40:06.000Z",
+      "summary": "CD Projekt isn't ready to talk about it just now, but the conjunction of the spheres may play a role.",
+      "source": "PC Gamer",
+      "companies": [
+        "cdprojekt"
+      ],
+      "titleZh": "《巫师4》不会忽视《巫师3》的多重结局：“我们对此已有解决方案”",
+      "summaryZh": "CD Projekt目前还不愿透露更多细节，但“球体交汇”可能会发挥一定作用。",
+      "qualityScore": 5
+    },
+    {
+      "title": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
+      "link": "https://www.nintendolife.com/news/2026/12/these-20plus-games-arrive-on-the-nintendo-eshop-this-week-17th-december",
+      "date": "2026-12-17T16:30:00.000Z",
+      "summary": "Dome Keeper! Dice Gambit! Demon Turf! It's time for North America's Nintendo Download update and our Switch eShop round-up for December 17th . Things are beginning to quieten down on the eShop before ",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "本周（12月17日）有超过20款游戏登陆任天堂eShop",
+      "summaryZh": "《Dome Keeper》！《Dice Gambit》！《Demon Turf》！北美任天堂下载更新以及12月17日的Switch eShop汇总来啦。在圣诞节前夕，eShop上的新作发布节奏开始放缓，",
+      "qualityScore": 3
+    },
+    {
+      "title": "Witcher 4 Dev “In Awe” Of GTA 6, Won’t Try To Replicate It",
+      "link": "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+      "date": "2026-12-17T16:19:16.000Z",
+      "summary": "The Witcher 4 's narrative director is \"in awe\" of what Rockstar Games achieved with Grand Theft Auto 6 , but don't expect CD Projekt Red to try to replicate the game's scope and scale completely. Web",
+      "source": "GameSpot",
+      "companies": [
+        "cdprojekt",
+        "taketwo"
+      ],
+      "titleZh": "《巫师4》开发团队对《GTA 6》“充满敬畏”，但不会试图完全复制其风格",
+      "summaryZh": "《巫师4》的叙事总监表示，他对Rockstar Games在《侠盗猎车手6》中取得的成就“深感敬佩”，但请不要期待CD Projekt Red会完全模仿该游戏的规模与广度。网络",
+      "qualityScore": 3
+    },
+    {
+      "title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
+      "link": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+      "date": "2026-12-17T16:00:00.000Z",
+      "summary": "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas & Friends: Wonders of Sodo",
+      "source": "Xbox Wire",
+      "companies": [
+        "xbox"
+      ],
+      "titleZh": "免费试玩日——《使命召唤：现代战争4》、《NBA 2K27》、《Palworld》、《洛克人经典合集2》等多款游戏",
+      "summaryZh": "准备好迎接一个超大型周末吧！免费试玩日活动包括：《NBA 2K27标准版》、《Palworld》、《方舟：生存进化》、《SLEEP AWAKE》、《Wildgate》、《群星：主机版》以及《托马斯小火车：索多岛奇迹》",
+      "qualityScore": 3
+    },
+    {
+      "title": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+      "link": "https://www.nintendolife.com/news/2026/12/reminder-theres-still-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
+      "date": "2026-12-17T16:00:00.000Z",
+      "summary": "G-O-T-Why? 'Cos I gotta. Just a reminder that you've still got time to rate any 2026 Switch game and influence our reader-ranked GOTY list coming next week. It's already looking very tasty, but be sur",
+      "source": "Nintendo Life",
+      "companies": [],
+      "titleZh": "提醒：今年仍有时间为你最喜欢的Switch 1和Switch 2游戏投票",
+      "summaryZh": "G-O-T-Why？因为我必须这么做。再次提醒大家，你还有时间给任何2026年的Switch游戏打分，从而影响下周发布的读者评选年度最佳游戏榜单。目前榜单已经非常精彩，但请确保",
+      "qualityScore": 3
+    },
     {
       "title": "《饿狼传说：群狼之城》×《铁拳8》联动DLC角色“丽奈”今日上线！",
       "link": "https://www.3dmgame.com/news/202612/3963524.html",
@@ -148,6 +416,15 @@
       "companies": [],
       "titleZh": "RuneScape现在推出了适用于Linux系统的官方启动器，Linux是最好、最酷的PC游戏操作系统。",
       "summaryZh": "好吧，各位操作系统家族成员，现在没人能再发表酸言酸语了。",
+      "qualityScore": 4
+    },
+    {
+      "title": "《地铁2039》IGN实机：武器机械真实感拉满",
+      "link": "https://www.gamersky.com/news/202612/2272970.shtml",
+      "date": "2026-12-17T15:14:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
       "qualityScore": 4
     },
     {
@@ -628,6 +905,15 @@
       "source": "游民星空",
       "companies": [],
       "qualityScore": 4
+    },
+    {
+      "title": "Steam冬促即将开启！“请暂时别买我们的游戏”",
+      "link": "https://www.gamersky.com/news/202612/2272661.shtml",
+      "date": "2026-12-17T11:42:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
     },
     {
       "title": "《末世神枪》游民评测7分：小众变态魂游",
@@ -2072,26 +2358,6 @@
       "qualityScore": 4
     },
     {
-      "title": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
-      "link": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
-      "date": "2026-12-16T17:30:00.000Z",
-      "summary": "Well, well, well would you look at that. Almost 15 years on after it was first announced, too many delays to count, and three years on after being confirmed feature complete , Star Citizen singleplaye",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "《星际公民》的衍生作品《Squadron 42》及其不断推高预算的明星阵容，终于在首次宣布近十五年后确定了发售日期。",
-      "summaryZh": "哎呀，看看这事儿。自首次公布以来已经过去了将近15年，经历了数不清的延期，并且在被确认功能完全开发完成后又过了三年，《星际公民》单人模式……",
-      "qualityScore": 5
-    },
-    {
-      "title": "《Stage Tour》评测",
-      "link": "https://news.17173.com/content/12172026/011002559.shtml",
-      "date": "2026-12-16T17:10:02.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
       "link": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
       "date": "2026-12-16T17:00:00.000Z",
@@ -2105,121 +2371,6 @@
       "qualityScore": 4
     },
     {
-      "title": "The Best RPGs Of 2026 According To Metacritic",
-      "link": "https://www.gamespot.com/articles/the-best-rpgs-of-2026-according-to-metacritic/",
-      "date": "2026-12-16T17:00:00.000Z",
-      "summary": "From swords-and-sorcery adventuring to espionage missions defined by Cold War-era paranoia, these were the best-reviewed RPGs of 2026. Last year's best-reviewed RPGs were dominated by remakes and rema",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "根据Metacritic评选的2026年最佳RPG游戏。",
-      "summaryZh": "从剑与魔法的冒险到以冷战时期 paranoia 为特征的间谍任务，这些都是2026年评价最高的RPG游戏。去年评价最高的RPG游戏主要由重制版和重置版主导。",
-      "qualityScore": 5
-    },
-    {
-      "title": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
-      "link": "https://www.nintendolife.com/news/2026/12/rollercoaster-tycoon-3-complete-edition-gets-surprise-switch-2-upgrade",
-      "date": "2026-12-16T17:00:00.000Z",
-      "summary": "Mouse Mode and 4K. Surprise! Atari has dropped a Switch 2 upgrade for RollerCoaster Tycoon 3: Complete Edition . The popular theme park builder and sim, brought to Switch in 2020 by Frontier Developme",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "《过山车大亨3：完全版》意外迎来Switch 2升级。",
-      "summaryZh": "支持鼠标操作和4K分辨率。惊喜！雅达利为《过山车大亨3：完全版》推出了Switch 2版本的升级。这款深受玩家喜爱的主题公园建造模拟游戏于2020年由Frontier Developments移植至Switch平台。",
-      "qualityScore": 5
-    },
-    {
-      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
-      "link": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
-      "date": "2026-12-16T16:56:40.000Z",
-      "summary": "Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade . The one with all the Hollywood actor",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "十一年后，《星际公民》的衍生作品《Squadron 42》终于有了发售日期，但它却难以掩盖其老旧感。",
-      "summaryZh": "《Squadron 42》终于有了发售日期。这就是我们期待已久的、星光熠熠的《星际公民》单人衍生作品，以某种形式已经等待了十多年。这部游戏中云集了众多好莱坞演员……",
-      "qualityScore": 5
-    },
-    {
-      "title": "I’ll Believe It When I See It: Star Citizen’s Squadron 42 Mode Is Officially Out Next Year",
-      "link": "https://www.gamespot.com/articles/ill-believe-it-when-i-see-it-star-citizen-squadron-42-mode-is-officially-out-next-year-june/",
-      "date": "2026-12-16T16:48:50.000Z",
-      "summary": "After more than a decade, Star Citizen 's single-player mode, Squadron 42, finally has a release date of June 30, 2027 on PC. The long-in-development sci-fi adventure from Cloud Imperium Games has bee",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "只有亲眼见到才会相信：《星际公民》的《Squadron 42》模式将于明年正式推出。",
-      "summaryZh": "经过十多年的发展，《星际公民》的单人模式《Squadron 42》终于确定了2027年6月30日在PC端的发售日期。这款由Cloud Imperium Games开发的科幻冒险游戏一直进展缓慢。",
-      "qualityScore": 5
-    },
-    {
-      "title": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
-      "link": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
-      "date": "2026-12-16T16:45:20.000Z",
-      "summary": "The Saudi Public Investment Fund acquired EA earlier this year for $55 billion, in a leveraged buyout alongside Silver Lake and Affinity Partners. The deal saddled EA with massive debt and meant their",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "在收购之后，沙特公共投资基金正在将EA整合到他们的Savvy Games Group中，组建合并后的Savvy Entertainment集团。",
-      "summaryZh": "沙特公共投资基金今年早些时候以550亿美元的价格通过杠杆收购的方式连同Silver Lake和Affinity Partners一起收购了EA。这笔交易让EA背负了巨额债务，并意味着他们的",
-      "qualityScore": 5
-    },
-    {
-      "title": "据传《Star Wars: Knights of the Old Republic Remake》预告片曾因泄密险些缺席 The Game Awards",
-      "link": "https://news.17173.com/content/12172026/002156584.shtml",
-      "date": "2026-12-16T16:21:56.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "Star Wars: KOTOR Remake Trailer Almost Got Pulled From The Game Awards, Report Says",
-      "link": "https://www.gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says/",
-      "date": "2026-12-16T16:07:22.000Z",
-      "summary": "The new trailer for the Star Wars: Knights of the Old Republic remake was a big hit at The Game Awards last week, but hardly a surprise for anyone online that day. The teaser had leaked hours ahead of",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "据报道，《星球大战：旧共和国武士》重制版预告片差点被从TGA颁奖典礼上撤下。",
-      "summaryZh": "上周在TGA颁奖典礼上，《星球大战：旧共和国武士》重制版的新预告片大受欢迎，但对于当天在线的玩家来说并不意外。因为该预告片早在活动开始前数小时就已经泄露了。",
-      "qualityScore": 4
-    },
-    {
-      "title": "时隔五年！开放世界新作《多可比》公开全新实机预告",
-      "link": "https://news.17173.com/content/12172026/000646615.shtml",
-      "date": "2026-12-16T16:06:46.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
-      "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
-      "date": "2026-12-16T16:06:15.000Z",
-      "summary": "An actual release date. Will it hold? We'll see.",
-      "source": "PC Gamer",
-      "companies": [],
-      "titleZh": "星际公民的单人战役《中队42》终于定于2027年6月上线——距离宣布开发已经过去了15年。",
-      "summaryZh": "终于有了确切的发售日期。它能如期推出吗？让我们拭目以待。",
-      "qualityScore": 5
-    },
-    {
-      "title": "Squadron 42 launches June 30, 2027",
-      "link": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
-      "date": "2026-12-16T16:04:56.000Z",
-      "summary": "Squadron 42, the cinematic single-player science-fiction adventure game set in the Star Citizen universe, will …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "中队42将于2027年6月30日上线。",
-      "summaryZh": "中队42，这款设定在星际公民宇宙中的电影化单人科幻冒险游戏，将……",
-      "qualityScore": 5
-    },
-    {
-      "title": "《泡泡堂》衍生新作公开预告网站 明年上半年开测",
-      "link": "https://news.17173.com/content/12172026/000439526.shtml",
-      "date": "2026-12-16T16:04:39.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
       "link": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
       "date": "2026-12-16T16:04:10.000Z",
@@ -2231,24 +2382,6 @@
       "titleZh": "《Demi and the Fractured Dream》将塞尔达与《杰克与达斯特》巧妙融合，使其2月的发售日期更加令人期待。",
       "summaryZh": "尽管该系列广受喜爱，但你会发现更多借鉴2D作品而非3D作品的塞尔达风格游戏。我相信这部分原因在于制作3D游戏需要……",
       "qualityScore": 4
-    },
-    {
-      "title": "900万销量的反战游戏开发者，现场教我「怎么拷打玩家良心」",
-      "link": "https://www.yystv.cn/p/14766",
-      "date": "2026-12-16T16:00:00.000Z",
-      "summary": "这一切真的值得吗？ “电车难题”，或许是中文互联网上流传最广的道德困境。 一辆失控的电车即将驶入一条绑有5个人的轨道，而你站在拉杆的一旁，只要你拉动拉杆，电车将会改道，这五个人就会得救，但是代价是另一条轨道上绑的那个人的生命。 相信很多人也看过它的一系列变体memes，比如「电车消失了，现在你的人生只剩下难题。」，又比如现代人处境.zip版。 作为伦理学中关注功利主义和义务论的经典思想实验，电车难",
-      "source": "游研社",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "最适合东亚宝宝体质的恐怖游戏，斩获了98%简中好评",
-      "link": "https://www.yystv.cn/p/14769",
-      "date": "2026-12-16T16:00:00.000Z",
-      "summary": "“天呐我和我妈就这样。” 前段时间，Steam上发售了一款聚焦心理恐怖的独立游戏《Am I Nima》。它给我上了一堂非常深刻的游戏设计课程：所谓心理恐怖，有时也不太需要游戏本身有多少惊悚元素—— 光是看玩家评论区就已经够惊悚的了。 《Am I Nima》的故事脉络十分简单：十三岁的女孩妮玛·李，被身为古生物学家的母亲安娜贝尔·李囚禁在地下室里，不断地做着奇怪的心理测试，想方设法向母亲证明“我是妮",
-      "source": "游研社",
-      "companies": [],
-      "qualityScore": 5
     },
     {
       "title": "EA与Pokémon GO母公司Savvy Games Group合并，组建沙特公共投资基金旗下巨头公司Savvy Entertainment",
@@ -6489,20 +6622,6 @@
       "qualityScore": 4
     },
     {
-      "title": "Someone Got Halo 1 Running on a Sega Dreamcast",
-      "link": "https://www.ign.com/articles/someone-got-halo-1-running-on-a-sega-dreamcast",
-      "date": "2026-11-10T19:47:58.000Z",
-      "summary": "A developer has successfully gotten the original Halo: Combat Evolved, a day-one launch title for the original Xbox in 2001, ported and running on the Sega Dreamcast – in both campaign and multiplayer",
-      "source": "IGN",
-      "companies": [
-        "xbox",
-        "sega"
-      ],
-      "titleZh": "有人在 Sega Dreamcast 上运行 Halo 1",
-      "summaryZh": "一位开发者成功获得了原版《光环：战斗进化》，这是 2001 年原版 Xbox 的第一天发布游戏，移植并在 Sega Dreamcast 上运行 - 包括战役和多人游戏",
-      "qualityScore": 5
-    },
-    {
       "title": "Valve Is Giving You More Ways To Know If A Game Runs Well On Steam Deck",
       "link": "https://www.gamespot.com/articles/valve-is-giving-you-more-ways-to-know-if-a-game-runs-well-on-steam-deck/",
       "date": "2026-11-10T19:07:47.000Z",
@@ -6527,32 +6646,6 @@
       "titleZh": "《魔兽世界》：《永远》刚刚迎来了发布后的第一个重大变化",
       "summaryZh": "《魔兽世界：永远》在周末收到了首次发布后的更新，这给了玩家一个充分的理由在即将到来的职业调整的同时多次运行每个地下城。 11月8日，开发",
       "qualityScore": 4
-    },
-    {
-      "title": "Marathon is becoming a whole new game next month with a roguelite PvE mode, a beta for a very Halo-esque team deathmatch mode, a vibey social space and more",
-      "link": "https://www.rockpapershotgun.com/marathon-is-becoming-a-whole-new-game-next-month-with-a-roguelite-pve-mode-a-beta-for-a-very-halo-esque-team-deathmatch-mode-a-vibey-social-space-and-more",
-      "date": "2026-11-10T18:30:00.000Z",
-      "summary": "Marathon is getting a lot bigger next month. In September, Bungie outlined their plans for the shooter making some big promises, namely the arrival of a PvE mode, and now they've shown off what you ca",
-      "source": "Rock Paper Shotgun",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "下个月，《马拉松》将成为一款全新游戏，其中包括 Roguelite PvE 模式、非常光环风格的团队死亡竞赛模式的测试版、充满活力的社交空间等等",
-      "summaryZh": "下个月的马拉松比赛规模将变得更大。 9 月份，Bungie 概述了他们对这款射击游戏的计划，做出了一些重大承诺，即 PvE 模式的到来，现在他们已经展示了你可以做的事情",
-      "qualityScore": 4
-    },
-    {
-      "title": "The Outer Worlds 2 DLC ‘Side Effects Guaranteed’ launches December 2",
-      "link": "https://www.gematsu.com/2026/11/the-outer-worlds-2-dlc-side-effects-guaranteed-launches-december-2",
-      "date": "2026-11-10T18:17:44.000Z",
-      "summary": "Publisher Xbox Game Studios and developer Obsidian Entertainment will release The Outer Worlds 2 downloadable …",
-      "source": "Gematsu",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "《天外世界 2》DLC“保证有副作用”将于 12 月 2 日推出",
-      "summaryZh": "发行商 Xbox 游戏工作室和开发商 Obsidian Entertainment 将发布《天外世界 2》下载版……",
-      "qualityScore": 5
     },
     {
       "title": "Nintendo Switch 与 Switch 2 更新支持 eShop 游戏赠送功能，正值圣诞前夕——但有个前提",
@@ -6738,19 +6831,6 @@
       "titleZh": "得益于《塞尔达传说》效应，Switch 2 美国销量再次飙升，创下今年迄今为止最好的一周",
       "summaryZh": "重制版《塞尔达传说：时之笛》是否足以刺激 Switch 2 硬件销售？这是一个大问题。早期的销售数据表明答案是肯定的，可以。阅读更多",
       "qualityScore": 3
-    },
-    {
-      "title": "Switch 2 and Switch consoles updated to version 23.5.0 as Nintendo quietly re-introduces eShop gifting",
-      "link": "https://www.eurogamer.net/switch-2-and-switch-consoles-updated-to-version-2350-as-nintendo-quietly-re-introduces-eshop-gifting",
-      "date": "2026-11-10T09:22:50.000Z",
-      "summary": "Nintendo has just pushed out a new update to all Switch and Switch 2 consoles, bringing the firmware on both up to version 23.5.0. The headline change with the new update is support and compatibility ",
-      "source": "Eurogamer",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "Switch 2 和 Switch 主机更新至版本 23.5.0，任天堂悄然重新推出 eShop 礼物",
-      "summaryZh": "任天堂刚刚向所有 Switch 和 Switch 2 游戏机推出了新的更新，将两者的固件更新至 23.5.0 版本。新更新的主要变化是支持和兼容性",
-      "qualityScore": 4
     },
     {
       "title": "Steam新增Steam Deck实测平均帧率与分布图！首批覆盖数千款游戏",
@@ -7277,19 +7357,6 @@
       "titleZh": "《战神 Ragnarok》位居 PS5 世代 PlayStation 工作室 10 款最卖座游戏榜首",
       "summaryZh": "根据 Alinea Analytics 的数据，索尼圣莫尼卡工作室的《战神诸神黄昏》位居 PS5 代 PlayStation Studios 票房最高游戏排行榜榜首。",
       "qualityScore": 4
-    },
-    {
-      "title": "Hozy brings calm, tactile home restoration to PS5 on November 9",
-      "link": "https://blog.playstation.com/2026/11/06/hozy-brings-calm-tactile-home-restoration-to-ps5-on-november-9/",
-      "date": "2026-11-06T17:00:12.000Z",
-      "summary": "Imagine actually enjoying cleaning your house or ripping out old tiles. Unhinged, isn’t it? You put on your favourite music and open the windows to let the fresh air in. The dust disappears, the floor",
-      "source": "PlayStation Blog",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "Hozy 将于 11 月 9 日在 PS5 上带来平静、有触觉的家居修复",
-      "summaryZh": "想象一下真正享受打扫房子或撕掉旧瓷砖的乐趣。精神错乱，不是吗？你放上你最喜欢的音乐，打开窗户让新鲜空气进来。灰尘消失了，地板",
-      "qualityScore": 3
     },
     {
       "title": "Marvel Rivals: The Story So Far",
@@ -8884,19 +8951,6 @@
       "companies": [
         "ea"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Battlefield 6 devs to fix \"Secuty\" skin typo, but five-pistol outfit was intentional",
-      "link": "https://www.eurogamer.net/battlefield-6-secuty-typo-five-pistol-skin-devs-respond",
-      "date": "2026-10-18T17:37:38.000Z",
-      "summary": "Battlefield Studios has responded after fans accused it of using AI to generate cosmetics after spotting a \"Secuty\" typo on a Battlefield 6 Season 5 skin. Read more",
-      "source": "Eurogamer",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "《战地 6》开发者修复“Secuty”皮肤拼写错误，但五手枪装是故意的",
-      "summaryZh": "《战地》工作室在《战地 6》第 5 季皮肤上发现“安全”拼写错误后，粉丝指责该工作室使用人工智能生成化妆品，对此做出了回应。阅读更多",
       "qualityScore": 4
     }
   ]
