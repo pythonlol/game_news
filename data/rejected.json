@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:13:57.615Z",
+  "updatedAt": "2026-12-17T23:39:49.277Z",
   "links": {
     "https://news.17173.com/content/11182026/095059140.shtml": {
       "reason": "low-value",
@@ -5312,6 +5312,58 @@
     "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja": {
       "reason": "low-value",
       "at": "2026-12-17T20:13:57.615Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963558.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963557.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963549.html": {
+      "reason": "low-value",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963547.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963284.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.gamersky.com/news/202612/2272766.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.gamersky.com/news/202612/2272759.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.gamersky.com/news/202612/2272757.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.gamersky.com/news/202612/2272653.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/": {
+      "reason": "low-value",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.yystv.cn/p/14761": {
+      "reason": "low-value",
+      "at": "2026-12-17T23:39:49.277Z"
+    },
+    "https://www.eurogamer.net/phasmophobia-42-edgefield-road-rework-winters-jest-2026": {
+      "reason": "non-game",
+      "at": "2026-12-17T23:39:49.277Z"
     }
   }
 }
