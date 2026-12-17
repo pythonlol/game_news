@@ -1,78 +1,6 @@
 {
-  "updatedAt": "2026-12-17T02:50:25.950Z",
+  "updatedAt": "2026-12-17T09:08:53.398Z",
   "links": {
-    "https://news.17173.com/content/11172026/150358916.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://news.17173.com/content/11172026/100639609.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.gamersky.com/news/202611/2248068.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.gamersky.com/news/202611/2248054.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.gamersky.com/news/202611/2247985.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.gamersky.com/news/202611/2247772.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.gamersky.com/news/202611/2247661.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.ign.com/articles/there-really-is-no-escape-from-the-duolingo-owl-who-will-soon-join-pokmon-go": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/zelda-ocarina-of-time-remake-crowned-2026s-best-selling-physical-video-game-in-the-us": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/16/xbox-black-friday-sale-2026/": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.ign.com/articles/amazon-is-discounting-the-legend-of-zelda-ocarina-of-time-t-shirts-for-black-friday-2026": {
-      "reason": "non-game",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.gamespot.com/articles/wow-forevers-dungeons-have-gotten-yet-another-big-change/": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/uk-charts-after-a-stellar-start-zelda-ocarina-of-time-slips-from-the-top-spot": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.nintendolife.com/reviews/mobapad-m12-pro-joy-con-for-switch-2-the-best-option-for-handheld": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-player-turns-their-paladin-into-a-near-unkillable-healbot-solos-a-level-60-monster-at-level-30-and-swims-into-the-ocean/": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/16/dr-xbox-its-time-to-take-the-day-off-and-play-xbox/": {
-      "reason": "non-game",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/zelda-notes-reveals-top-game-over-causes-and-more-global-play-data-in-ocarina-of-time-remake": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/12/tips-for-not-flying-too-close-to-the-sun/": {
-      "reason": "low-value",
-      "at": "2026-11-17T08:47:21.703Z"
-    },
     "https://news.17173.com/content/11172026/211009044.shtml": {
       "reason": "low-value",
       "at": "2026-11-17T14:08:03.248Z"
@@ -4864,6 +4792,246 @@
     "https://www.gamersky.com/news/202612/2271243.shtml": {
       "reason": "non-game",
       "at": "2026-12-17T02:50:25.950Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963503.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963512.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963511.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963508.html": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272241.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272221.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272162.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272117.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272107.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gcores.com/articles/223639": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272070.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271991.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271964.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271950.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271904.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271898.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271893.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271852.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271849.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/your-switch-year-in-review-for-2026-will-arrive-next-month": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271747.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271743.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271690.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271685.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271534.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271674.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271509.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271397.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271455.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271346.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gcores.com/radios/223629": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270966.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271326.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271311.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271193.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271181.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271096.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271087.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271011.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270992.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270910.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270856.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270507.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270343.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270232.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270143.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2269205.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2269207.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/vampire-survivors-biggus-discus-update-is-now-live-here-are-the-full-patch-notes": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.yystv.cn/p/14763": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2268616.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.pcgamer.com/hardware/handheld-gaming-pcs/report-says-lenovos-legion-go-gen-2-will-be-getting-intels-top-of-the-line-mobile-chip-but-theres-a-pricing-shaped-elephant-in-the-room/": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://news.17173.com/content/12152026/152005194.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://news.17173.com/content/12152026/100427023.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://news.17173.com/content/12152026/100034238.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2271449.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2270250.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
+    },
+    "https://www.gamersky.com/news/202612/2272178.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-17T09:08:53.398Z"
     }
   }
 }
