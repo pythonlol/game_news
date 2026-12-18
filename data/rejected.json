@@ -1,58 +1,6 @@
 {
-  "updatedAt": "2026-12-18T02:45:58.505Z",
+  "updatedAt": "2026-12-18T08:52:29.480Z",
   "links": {
-    "https://news.17173.com/content/11182026/095059140.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.gamersky.com/news/202611/2248761.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.gamersky.com/news/202611/2248723.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/avatar-fighting-games-new-update-improves-performance-on-switch-2": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.gamersky.com/news/202611/2248377.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/17/how-to-get-ready-for-november-19/": {
-      "reason": "non-game",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.ign.com/articles/baseus-20000mah-45w-power-bank-deal-november-2026": {
-      "reason": "non-game",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.ign.com/articles/gabe-newell-praised-by-fans-for-special-way-he-treats-the-crew-on-his-500-million-superyacht": {
-      "reason": "non-game",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/17/ice-cream-simulator/": {
-      "reason": "non-game",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/17/the-game-awards-2026-nominees-on-xbox/": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.gamespot.com/articles/what-does-it-take-for-world-of-warcraft-to-be-nominated-at-the-game-awards/": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.nintendolife.com/features/talking-point-as-a-parent-what-worries-you-most-about-gaming": {
-      "reason": "non-game",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
-    "https://www.eurogamer.net/legend-of-zelda-smaller-before-breath-of-the-wild": {
-      "reason": "low-value",
-      "at": "2026-11-18T08:11:16.889Z"
-    },
     "https://www.3dmgame.com/news/202611/3960546.html": {
       "reason": "low-value",
       "at": "2026-11-18T13:40:36.555Z"
@@ -5560,6 +5508,238 @@
     "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle": {
       "reason": "low-value",
       "at": "2026-12-18T02:45:58.505Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963616.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963614.html": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963611.html": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963609.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963606.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963600.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274217.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274210.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gcores.com/articles/223708": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274112.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274094.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274071.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274052.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.yystv.cn/p/14752": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274003.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273987.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273984.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273976.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273876.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273795.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273770.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gcores.com/articles/223699": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273724.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273662.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273657.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273656.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273654.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273525.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gcores.com/articles/223688": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273636.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273566.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273556.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273416.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273319.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273320.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273317.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273301.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273282.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273290.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273274.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273264.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273246.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273245.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273222.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273211.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273209.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273206.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273204.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2273826.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2272971.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2272580.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2271896.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.yystv.cn/p/14769": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2270025.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2269292.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2269103.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names": {
+      "reason": "low-value",
+      "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.gamersky.com/news/202612/2274016.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T08:52:29.480Z"
     }
   }
 }
