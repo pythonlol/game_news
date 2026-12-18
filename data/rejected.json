@@ -1,54 +1,6 @@
 {
-  "updatedAt": "2026-12-18T08:52:29.480Z",
+  "updatedAt": "2026-12-18T15:33:37.894Z",
   "links": {
-    "https://www.3dmgame.com/news/202611/3960546.html": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.3dmgame.com/news/202611/3960543.html": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.3dmgame.com/news/202611/3960535.html": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/gta-6-ties-with-zelda-ocarina-of-time-as-the-highest-rated-game-ever": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.gamersky.com/news/202611/2248946.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.gamersky.com/news/202611/2248725.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/pokemon-champions-is-getting-a-balance-patch-next-month": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/17/carenado-releases-a-microsoft-flight-simulator-marketplace-exclusive-the-do228-200/": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/17/world-of-fallout-expansion/": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/nintendos-switch-2-holiday-experience-might-be-coming-to-a-city-near-you-next-month-us": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://www.gamersky.com/news/202611/2248808.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/16/minecraft-dungeons-ii-the-humblers-awaken-arrives-on-december-1/": {
-      "reason": "low-value",
-      "at": "2026-11-18T13:40:36.555Z"
-    },
     "https://www.gamersky.com/news/202611/2249614.shtml": {
       "reason": "non-game",
       "at": "2026-11-19T08:22:26.929Z"
@@ -5740,6 +5692,326 @@
     "https://www.gamersky.com/news/202612/2274016.shtml": {
       "reason": "non-game",
       "at": "2026-12-18T08:52:29.480Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963653.html": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963654.html": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963650.html": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963649.html": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963647.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963643.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963641.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963639.html": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2271516.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/231457262.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/231301347.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/231209906.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamespot.com/articles/gta-6-10-of-the-best-lucia-outfits-and-where-to-find-them/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamespot.com/articles/dune-awakening-is-better-than-ever-and-you-can-now-get-the-entire-survival-experience-at-its-lowest-price/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gcores.com/radios/223430": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gcores.com/videos/223717": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamespot.com/articles/007-first-light-sequel-officially-confirmed/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamespot.com/articles/the-legend-of-zelda-movie-is-getting-its-own-nintendo-direct-next-week/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274721.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274716.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274713.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274710.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274700.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274707.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274704.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274705.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.rockpapershotgun.com/star-wars-galactic-racer-let-me-finally-live-my-dream-of-driving-intergalactic-junk-heaps": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274694.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2271799.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.rockpapershotgun.com/denshattacks-biggest-update-in-months-adds-rhythm-showdown-mode-a-musical-note-matcher-based-on-the-campaigns-guitar-hero-tribute-level": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gcores.com/articles/223727": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.pcgamer.com/hardware/handheld-gaming-pcs/a-redditor-is-building-a-browser-for-the-steam-deck-on-their-steam-deck-and-it-allows-for-picture-in-picture-while-you-play/": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274673.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274645.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274480.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274623.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274582.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.nintendolife.com/news/2026/12/dispatch-is-going-fully-uncensored-on-switch-1-and-2-in-an-upcoming-update": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/180704185.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274389.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274520.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274183.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274521.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274289.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gcores.com/radios/223697": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gcores.com/articles/223690": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274252.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274246.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274245.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274101.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274074.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274007.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2273999.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/150719142.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2273825.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2273726.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2273492.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2273295.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2273287.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/100729721.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/090714233.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/080836983.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/080714465.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://news.17173.com/content/12182026/070834843.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2272400.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2272295.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2272655.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2271946.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2270327.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.rockpapershotgun.com/craft-the-visage-of-your-victims-friend-by-stealing-bits-of-bystanders-faces-in-skinface-a-horror-thriller-hitman-game-thats-due-out-next-month": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards": {
+      "reason": "low-value",
+      "at": "2026-12-18T15:33:37.894Z"
+    },
+    "https://www.gamersky.com/news/202612/2274382.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-18T15:33:37.894Z"
     }
   }
 }
