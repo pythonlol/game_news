@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-19T14:40:03.373Z",
+  "updatedAt": "2026-12-19T18:51:03.611Z",
   "items": [
+    {
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "date": "2026-12-19T18:00:00.000Z",
+      "summary": "A tale of two Dwangos.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "全球最早的互联网游戏服务之一是如何成为日本最知名开发商的拥有者的。",
+      "summaryZh": "两个Dwangos的故事。",
+      "qualityScore": 3
+    },
+    {
+      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+      "link": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+      "date": "2026-12-19T17:55:10.000Z",
+      "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went… on a log",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "《Raft》首个扩展包《The Deep》看起来像是一个海洋恐惧症患者的噩梦，也非常适合那些对沉没城市情有独钟的人。",
+      "summaryZh": "小时候，我和朋友曾被父母带去乐高乐园游玩。我拿到了驾照，看着朋友和爸爸坐过山车（自己却怯场了），而我则……坐了趟木筏漂流。",
+      "qualityScore": 3
+    },
+    {
+      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+      "link": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "date": "2026-12-19T16:52:00.000Z",
+      "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in ",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "valve"
+      ],
+      "titleZh": "Valve拒绝开发者举办类似Steam Next Fest的活动，理由是他们目前仍有大量积压项目，但并未明确指出这些积压可能与AI有关。",
+      "summaryZh": "上个月，Valve宣布取消原定于二月举行的Steam Next Fest活动。这项活动曾经是获取游戏试玩版的一个相当有用的方式。",
+      "qualityScore": 4
+    },
+    {
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "date": "2026-12-19T16:31:10.000Z",
+      "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards . Read more",
+      "source": "Eurogamer",
+      "companies": [],
+      "titleZh": "《生化奇兵》重制版在TGA公布后不到一周内愿望单突破100万。",
+      "summaryZh": "《生化奇兵》的全新重制版在TGA公布后不到一周内愿望单已超过100万。了解更多。",
+      "qualityScore": 5
+    },
+    {
+      "title": "Epic神秘游戏喜加一！《1000xRESIST》免费领",
+      "link": "https://www.gamersky.com/news/202612/2274952.shtml",
+      "date": "2026-12-19T16:21:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《生化奇兵 2》创作者 Ken Levine 未参与重制版：你很难只在“半小时级别”上参与其中",
+      "link": "https://news.17173.com/content/12202026/000744398.shtml",
+      "date": "2026-12-19T16:07:44.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "DNF 嘉年华惊喜！将联动TV 动画《境·界：千年血战篇》",
+      "link": "https://news.17173.com/content/12202026/000213859.shtml",
+      "date": "2026-12-19T16:02:13.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《潜水员戴夫》官方模组、最后一部DLC 与两款新作情报放出",
+      "link": "https://news.17173.com/content/12202026/000101959.shtml",
+      "date": "2026-12-19T16:01:01.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "date": "2026-12-19T15:20:50.000Z",
+      "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more",
+      "source": "Eurogamer",
+      "companies": [
+        "activision"
+      ],
+      "titleZh": "《使命召唤：现代战争4》本周末免费游玩，包含完整的DMZ模式。",
+      "summaryZh": "《使命召唤：现代战争4》从现在起至12月21日均可免费游玩。了解更多详情。",
+      "qualityScore": 4
+    },
+    {
+      "title": "《直到黎明 2》：索尼选择驱动型恐怖游戏续作初体验 | IGN 前瞻",
+      "link": "https://news.17173.com/content/12192026/230850631.shtml",
+      "date": "2026-12-19T15:08:50.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "sony"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "黑不提白不提，核周报 12.19",
+      "link": "https://www.gcores.com/radios/223431",
+      "date": "2026-12-19T15:00:00.000Z",
+      "summary": "本期时间轴制作：西楼 本期要闻：2026 年度中国游戏产业年会上海举行；《流放之路2》1.0 正式版上线；《雷顿教授与蒸汽新世界》首日全球破 50 万份；任天堂更新eShop开发者门户《内容规范》；拉瑞安将在PAX East公布《神界》首个实机演示；Falcom 正式公布《英雄传说：界之轨迹2》及《英雄传说 空之轨迹 the 3rd》、《英雄传说 零之轨迹》重制版等。",
+      "source": "机核",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "《忍者龙剑传4》中国官方新视频：宣传主角之一隼龙 半价史低中",
+      "link": "https://www.gamersky.com/news/202612/2275076.shtml",
+      "date": "2026-12-19T14:50:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
     {
       "title": "《毁灭战士4》总监称系列仍有多种战斗风格可探索",
       "link": "https://www.3dmgame.com/news/202612/3963690.html",
@@ -47,6 +173,26 @@
       "source": "3DM游戏网",
       "companies": [],
       "qualityScore": 4
+    },
+    {
+      "title": "《艾尔登法环》杀入全球畅销榜第2！发售4年依旧能打",
+      "link": "https://www.gamersky.com/news/202612/2275074.shtml",
+      "date": "2026-12-19T14:37:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "bandai"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Epic神秘喜加一官宣！《1000xRESIST》免费领",
+      "link": "https://www.gamersky.com/news/202612/2275067.shtml",
+      "date": "2026-12-19T14:23:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
     },
     {
       "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
@@ -2079,24 +2225,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《钓了个诡》荣获 2026 年 GameMaker Awards「最受期待游戏」奖！",
-      "link": "https://www.3dmgame.com/news/202612/3963599.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "《流放之路2》1.0正式版上线 Steam同时在线峰值破68万",
-      "link": "https://www.3dmgame.com/news/202612/3963182.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
       "title": "《异于天堂》画面遭批：如龙组历史最烂！莫名发绿发黑",
       "link": "https://www.gamersky.com/news/202612/2274211.shtml",
       "date": "2026-12-18T08:44:00.000Z",
@@ -2106,15 +2234,6 @@
         "sega"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "TheShy留队！iG官宣续约 再战新赛季",
-      "link": "https://www.gamersky.com/news/202612/2274178.shtml",
-      "date": "2026-12-18T08:34:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "索尼第一方重要系列新作开发！制作人筹备全新创意",
@@ -2137,53 +2256,6 @@
         "sony"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "《影之刃零》上官斩模型曝光！霸气侧漏 被删太可惜",
-      "link": "https://www.gamersky.com/news/202612/2274136.shtml",
-      "date": "2026-12-18T08:20:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "曝《黑暗之魂》新版本要来了！三部曲携手登陆新平台",
-      "link": "https://www.gamersky.com/news/202612/2274128.shtml",
-      "date": "2026-12-18T08:17:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "国产《八方旅人》！HD-2D《星火燎原》正式版定档",
-      "link": "https://www.gamersky.com/news/202612/2274109.shtml",
-      "date": "2026-12-18T08:10:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《洛奇英雄传》新作预告：公测定档了",
-      "link": "https://www.gamersky.com/news/202612/2274092.shtml",
-      "date": "2026-12-18T08:05:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month",
-      "link": "https://www.rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
-      "date": "2026-12-18T08:01:00.000Z",
-      "summary": "Dave the Diver is no stranger to outside influences, what with DLCs based on Dredge , Like a Dragon , Godzilla , and even an upcoming crossover with fellow seabound adventure Subnautica 2 . Starting n",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "《潜水员戴夫》将于2027年正式支持MOD，不过更引人注目的是，《如龙》和《哥斯拉》的DLC将在本月下架。",
-      "summaryZh": "《潜水员戴夫》并不陌生于外部影响，它已经推出了基于《Dredge》、《如龙》、《哥斯拉》，甚至即将与另一款海底冒险游戏《深海迷航2》联动的DLC。从n开始",
-      "qualityScore": 5
     },
     {
       "title": "JRPG官宣400万销量！《女神异闻录3R》冬促仅80元",
@@ -2217,15 +2289,6 @@
         "tencent"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "Team Liquid 签下 Kachoww 和 Kicks，完成 2027 赛季阵容组建",
-      "link": "https://news.17173.com/content/12182026/154143623.shtml",
-      "date": "2026-12-18T07:41:43.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "Team Heretics 引入 hiro、chloric 和 Jamelinho213 完成《无畏契约》阵容重组",
@@ -7537,17 +7600,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《塞尔达传说：时之笛 重制版》主线通关仅需17小时 比原版少了10h",
-      "link": "https://www.gamersky.com/news/202611/2244660.shtml",
-      "date": "2026-11-11T07:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "索尼中止“搜打撤”游戏《Fairgame$》开发",
       "link": "https://www.gcores.com/articles/222196",
       "date": "2026-11-11T04:39:25.000Z",
@@ -7622,19 +7674,6 @@
       "titleZh": "《Outer Worlds 2》首个 DLC 将于 12 月 2 日发布",
       "summaryZh": "是时候扩展《天外世界 2》的体验了，由两部分组成的故事扩展包的第一部分《副作用保证》将于 12 月 2 日推出。",
       "qualityScore": 5
-    },
-    {
-      "title": "PlayStation Plus Game Catalog and Classics Catalog lineup for November 2026 announced",
-      "link": "https://www.gematsu.com/2026/11/playstation-plus-game-catalog-and-classics-catalog-lineup-for-november-2026-announced",
-      "date": "2026-11-10T16:40:46.000Z",
-      "summary": "Sony Interactive Entertainment has announced the November 2026 Game Catalog lineup for PlayStation Plus Extra …",
-      "source": "Gematsu",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "2026 年 11 月 PlayStation Plus 游戏目录和经典目录阵容公布",
-      "summaryZh": "索尼互动娱乐公司宣布了 PlayStation Plus Extra 2026 年 11 月游戏目录阵容……",
-      "qualityScore": 3
     },
     {
       "title": "Steam now shows average Steam Deck framerates when browsing games, but Valve says it's considering expanding the feature to other hardware",
@@ -8936,17 +8975,6 @@
       "qualityScore": 4
     },
     {
-      "title": "V社更新审核要求，开发者必须游玩送审游戏5分钟",
-      "link": "https://www.gcores.com/articles/221584",
-      "date": "2026-10-28T09:31:12.000Z",
-      "summary": "据 Automaton 报道，Valve在 Steam 游戏的审核中新增了一项条件，要求开发者对自己的游戏至少游玩5分钟。根据 4gamers 发布的后台截图，开发者申请审核前必须使用开发者账号在 Steam 上启动游戏，且运行时间须达到5分钟。据悉，试玩必须在过去7天内完成，或者在最新版本上传至默认分支之后进行。如果开发者近期没有测试过提交的版本，将无法送审。 本周早些时候，多名开发者在Redd",
-      "source": "机核",
-      "companies": [
-        "valve"
-      ],
-      "qualityScore": 5
-    },
-    {
       "title": "米哈游泄密人员被判赔100万元！非法获取解包测试版",
       "link": "https://www.gamersky.com/news/202610/2236335.shtml",
       "date": "2026-10-28T06:23:00.000Z",
@@ -9395,19 +9423,6 @@
       "titleZh": "EA 深受喜爱但长期休眠的拳击模拟系列《Fight Night》即将回归",
       "summaryZh": "艺电为其长期休眠的拳击模拟游戏《格斗之夜》创建了社交媒体帐户，第一篇帖子正是粉丝们想听到的：《格斗之夜》即将回归。",
       "qualityScore": 5
-    },
-    {
-      "title": "EA Sports Fight Night teases return",
-      "link": "https://www.gematsu.com/2026/10/ea-sports-fight-night-teases-return",
-      "date": "2026-10-20T18:15:58.000Z",
-      "summary": "A new EA Sports Fight Night is in development, Electronic Arts has teased. The company …",
-      "source": "Gematsu",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "EA Sports Fight Night 预告回归",
-      "summaryZh": "据艺电透露，新的 EA 体育格斗之夜正在开发中。公司 …",
-      "qualityScore": 4
     }
   ]
 }
