@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-19T18:51:03.611Z",
+  "updatedAt": "2026-12-19T21:49:52.517Z",
   "items": [
+    {
+      "title": "《流放之路2》1.0正式版上线 Steam同时在线峰值破68万",
+      "link": "https://www.3dmgame.com/news/202612/3963182.html",
+      "date": "2026-12-19T21:49:03.306Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "link": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "date": "2026-12-19T21:33:00.000Z",
+      "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict,",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "在《Coinflict》中，你的生命实际上就是你的金钱，这是一款受宝可梦影响的竞技类Roguelite RPG，玩家需要把钱包里的所有东西都押上。",
+      "summaryZh": "不幸的是，金钱就是生命。没有它，你就无法生活；有了它，它却会主宰你的生活！不过我相信你已经讨厌资本主义了，所以我不用再向你解释这一点。在《Coinflict》中，",
+      "qualityScore": 4
+    },
+    {
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "date": "2026-12-19T20:09:16.000Z",
+      "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "《激战3》公布了最后一个可玩种族：拥有“悲伤”历史、且这段历史早在《激战1》和《激战2》时代之前就已结束的发光精灵。",
+      "summaryZh": "“对于这个新物种来说，美丽应该是最不值得关注的事情。”",
+      "qualityScore": 5
+    },
+    {
+      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+      "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "date": "2026-12-19T18:54:00.000Z",
+      "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is",
+      "source": "Rock Paper Shotgun",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "《月刃：深渊女神》是一款带有3DS风格的银河战士恶魔城类游戏，背景设定在一个被隐藏在一道关闭了两万年的门后的空心地球中。",
+      "summaryZh": "我要跟大家分享一个观点，请大家保持平常心，好吗？好的，谢谢。我认为，在PS2之外，图形表现最好的时代属于任天堂3DS。这就是",
+      "qualityScore": 4
+    },
     {
       "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
       "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
@@ -2176,24 +2220,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《1666：阿姆斯特丹》推出首个大型更新 可探索面积增至原先两倍以上",
-      "link": "https://www.3dmgame.com/news/202612/3963605.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《乡野奇运》Steam最近评测升至“特别好评”！迄今最大规模更新第二弹现已上线！",
-      "link": "https://www.3dmgame.com/news/202612/3963604.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "ATLUS宣布《女神异闻录3：Reload》全球出货量与数字销量合计突破400万份",
       "link": "https://www.3dmgame.com/news/202612/3963603.html",
       "date": "2026-12-18T08:51:06.888Z",
@@ -2203,15 +2229,6 @@
         "sega"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "《梅尔沃放置2：符文世界之旅》中文版本12月18日正式上线，踏入符文世界开启放置冒险",
-      "link": "https://www.3dmgame.com/news/202612/3963602.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "《幻兽帕鲁》将于12月15日登陆Epic游戏商城，购买即可在《堡垒之夜》获取联动外观！",
@@ -5840,17 +5857,6 @@
       "qualityScore": 4
     },
     {
-      "title": "任天堂《银河战士》大量情报!地图能重组 引入3D战斗",
-      "link": "https://www.gamersky.com/news/202612/2263367.shtml",
-      "date": "2026-12-09T01:47:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
       "link": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
       "date": "2026-12-08T22:55:00.000Z",
@@ -9410,19 +9416,6 @@
       "titleZh": "EA Sports FC 27 因战利品盒在欧洲获得 PEGI 16 评级",
       "summaryZh": "不过，ESRB 仍将其评为 E 级（适合所有​​人）。",
       "qualityScore": 4
-    },
-    {
-      "title": "Fight Night, EA's Beloved but Long-Dormant Boxing Sim Franchise, Is Coming Back",
-      "link": "https://www.ign.com/articles/fight-night-eas-beloved-but-long-dormant-boxing-sim-franchise-is-coming-back",
-      "date": "2026-10-20T20:17:37.000Z",
-      "summary": "Electronic Arts created social media accounts for its long-dormant boxing sim franchise Fight Night and the first post was exactly what fans wanted to hear: Fight Night is coming back.",
-      "source": "IGN",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "EA 深受喜爱但长期休眠的拳击模拟系列《Fight Night》即将回归",
-      "summaryZh": "艺电为其长期休眠的拳击模拟游戏《格斗之夜》创建了社交媒体帐户，第一篇帖子正是粉丝们想听到的：《格斗之夜》即将回归。",
-      "qualityScore": 5
     }
   ]
 }

@@ -1,20 +1,10 @@
 {
-  "updatedAt": "2026-12-19T18:51:03.611Z",
+  "updatedAt": "2026-12-19T21:49:52.517Z",
   "sources": [
     {
-      "name": "PlayStation Blog",
+      "name": "Steam 官方新闻",
       "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "Eurogamer",
-      "status": "ok",
-      "count": 100
-    },
-    {
-      "name": "GameSpot",
-      "status": "ok",
-      "count": 15
+      "count": 20
     },
     {
       "name": "Xbox Wire",
@@ -22,7 +12,22 @@
       "count": 10
     },
     {
-      "name": "Steam 官方新闻",
+      "name": "PlayStation Blog",
+      "status": "ok",
+      "count": 10
+    },
+    {
+      "name": "GameSpot",
+      "status": "ok",
+      "count": 15
+    },
+    {
+      "name": "Eurogamer",
+      "status": "ok",
+      "count": 100
+    },
+    {
+      "name": "Gematsu",
       "status": "ok",
       "count": 20
     },
@@ -37,12 +42,12 @@
       "count": 100
     },
     {
-      "name": "Gematsu",
+      "name": "Nintendo Life",
       "status": "ok",
       "count": 20
     },
     {
-      "name": "Nintendo Life",
+      "name": "机核",
       "status": "ok",
       "count": 20
     },
@@ -52,14 +57,14 @@
       "count": 102
     },
     {
-      "name": "17173",
-      "status": "ok",
-      "count": 25
-    },
-    {
       "name": "IGN",
       "status": "fail",
       "error": "HTTP 403"
+    },
+    {
+      "name": "3DM游戏网",
+      "status": "ok",
+      "count": 35
     },
     {
       "name": "游研社",
@@ -67,14 +72,9 @@
       "count": 12
     },
     {
-      "name": "机核",
+      "name": "17173",
       "status": "ok",
-      "count": 20
-    },
-    {
-      "name": "3DM游戏网",
-      "status": "ok",
-      "count": 35
+      "count": 25
     }
   ]
 }

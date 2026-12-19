@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:51:03.611Z",
+  "updatedAt": "2026-12-19T21:49:52.517Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3960837.html": {
       "reason": "low-value",
@@ -6636,6 +6636,30 @@
     "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/": {
       "reason": "non-game",
       "at": "2026-12-19T18:51:03.611Z"
+    },
+    "https://news.17173.com/content/12202026/040649608.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-19T21:49:52.517Z"
+    },
+    "https://news.17173.com/content/12202026/030926560.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-19T21:49:52.517Z"
+    },
+    "https://news.17173.com/content/12202026/030844170.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-19T21:49:52.517Z"
+    },
+    "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/": {
+      "reason": "low-value",
+      "at": "2026-12-19T21:49:52.517Z"
+    },
+    "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/": {
+      "reason": "low-value",
+      "at": "2026-12-19T21:49:52.517Z"
+    },
+    "https://www.eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027": {
+      "reason": "low-value",
+      "at": "2026-12-19T21:49:52.517Z"
     }
   }
 }
