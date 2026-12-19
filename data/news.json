@@ -1,6 +1,272 @@
 {
-  "updatedAt": "2026-12-19T08:36:40.765Z",
+  "updatedAt": "2026-12-19T14:40:03.373Z",
   "items": [
+    {
+      "title": "《毁灭战士4》总监称系列仍有多种战斗风格可探索",
+      "link": "https://www.3dmgame.com/news/202612/3963690.html",
+      "date": "2026-12-19T14:38:54.037Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "SteamOS 3.10.3预览版发布 提升AMD APU的GPU性能包括联想Legion Go 2",
+      "link": "https://www.3dmgame.com/news/202612/3963685.html",
+      "date": "2026-12-19T14:38:54.037Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《魔兽》真人剧由《西部世界》《辐射》主创打造 粉丝想要巫妖王的故事",
+      "link": "https://www.3dmgame.com/news/202612/3963686.html",
+      "date": "2026-12-19T14:38:54.037Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "blizzard"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《原子之心：The Cube》Steam页面公开 25分钟深度实机",
+      "link": "https://www.3dmgame.com/news/202612/3963684.html",
+      "date": "2026-12-19T14:38:54.037Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "生化奇兵主创列文：AI可省开发繁务 创意作用有限",
+      "link": "https://www.3dmgame.com/news/202612/3963683.html",
+      "date": "2026-12-19T14:38:54.037Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+      "link": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+      "date": "2026-12-19T14:00:00.000Z",
+      "summary": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wan",
+      "source": "Nintendo Life",
+      "companies": [],
+      "titleZh": "RuneScape: Dragonwilds Switch 2性能更新即将推出",
+      "summaryZh": "1.1.1版本更新将于下月上线。RuneScape开发商Jagex于9月在Switch 2上推出了其全新的开放世界生存游戏《RuneScape: Dragonwilds》，尽管它并未完全达到团队的预期。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "date": "2026-12-19T13:52:23.000Z",
+      "summary": "\"We have something in mind in particular.\"",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "《毁灭战士》的游戏总监认为该系列当前的设计理念仍有潜力：“肯定还有一款，甚至可能是两到六款。”",
+      "summaryZh": "“我们确实有具体的计划。”",
+      "qualityScore": 5
+    },
+    {
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "date": "2026-12-19T13:02:40.000Z",
+      "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
+      "source": "Eurogamer",
+      "companies": [
+        "xbox",
+        "blizzard"
+      ],
+      "titleZh": "《光环》终于要拍电影了，《辐射》的制片人正在制作《魔兽争霸》电视剧，Xbox正扩大与Skydance的合作协议。",
+      "summaryZh": "作为Xbox与Skydance合作扩展的一部分，《光环》将迎来首部真人电影，《魔兽争霸》将被改编成电视剧。了解更多详情。",
+      "qualityScore": 5
+    },
+    {
+      "title": "《咒术回战》新游新预告来了！大熊猫还能变",
+      "link": "https://www.gamersky.com/news/202612/2275041.shtml",
+      "date": "2026-12-19T12:51:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《给他爱6》仍独占全球超半数游戏时长！已发售30天",
+      "link": "https://www.gamersky.com/news/202612/2275038.shtml",
+      "date": "2026-12-19T12:38:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《毁灭战士》还没做够！游戏总监：还有大把东西可玩",
+      "link": "https://www.gamersky.com/news/202612/2275037.shtml",
+      "date": "2026-12-19T12:38:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "仅输《给他爱6》！两人做独游卖2000万份 超一众3A",
+      "link": "https://www.gamersky.com/news/202612/2275036.shtml",
+      "date": "2026-12-19T12:38:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "没了奎爷照样卖爆？《战神》新作领跑明年PS5预购榜",
+      "link": "https://www.gamersky.com/news/202612/2275035.shtml",
+      "date": "2026-12-19T12:38:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "sony"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《洛奇英雄传：反抗命运》新测试实机看呆日媒",
+      "link": "https://www.gamersky.com/news/202612/2275031.shtml",
+      "date": "2026-12-19T12:36:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "国产游戏《燕云十六声》喜迎画面大升级！但低配玩家吃亏了",
+      "link": "https://www.gamersky.com/news/202612/2275030.shtml",
+      "date": "2026-12-19T12:35:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "netease"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "date": "2026-12-19T12:16:41.000Z",
+      "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "自从退出抢先体验四年后，热门生存模拟游戏《Raft》迎来了首个大型扩展内容。",
+      "summaryZh": "Redbeet Interactive邀请玩家在明年年初探索“The Deep”。",
+      "qualityScore": 4
+    },
+    {
+      "title": "《鬼武者：剑之道》官方谈续作：保留核心特色 打造新体验",
+      "link": "https://www.gamersky.com/news/202612/2275025.shtml",
+      "date": "2026-12-19T11:44:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+      "link": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+      "date": "2026-12-19T11:33:50.000Z",
+      "summary": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
+      "source": "Eurogamer",
+      "companies": [],
+      "titleZh": "RGG Studio负责人表示，如果《如龙》日益增长的女性粉丝群体消失也“没关系”。",
+      "summaryZh": "RGG Studio负责人横山昌义表示，他不会为了迎合不断增加的女性粉丝而改变《如龙》系列，并称即使所有女性粉丝都离开也“无妨”。了解更多详情。",
+      "qualityScore": 4
+    },
+    {
+      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+      "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+      "date": "2026-12-19T11:28:15.000Z",
+      "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and",
+      "source": "GameSpot",
+      "companies": [
+        "xbox",
+        "blizzard",
+        "activision"
+      ],
+      "titleZh": "Skydance宣布开发全新《光环》电影及《魔兽争霸》电视剧。",
+      "summaryZh": "Skydance与Xbox于周五宣布了一项协议，通过一部新的《光环》电影和一部《魔兽争霸》电视剧来扩展双方现有合作关系。此前，Skydance已与Xbox合作制作《使命召唤》电影。",
+      "qualityScore": 5
+    },
+    {
+      "title": "2026星图游戏嘉年华第二日：主舞台热度不减，各展区人气爆棚",
+      "link": "https://www.yystv.cn/p/14788",
+      "date": "2026-12-19T11:20:00.000Z",
+      "summary": "今天（12月19日），2026星图游戏嘉年华在上海西岸国际会展中心迎来开展第二天。从主舞台上的《猿公剑》Boss挑战赛，到干货满满的制作人分享；从热门游戏展台前的试玩长队，到高颜值Coser的沉浸式互动，300余款游戏作品正在这里持续点燃全场热情。 昨天，Opening Show、《一盏秋声：锦衣卫》Boss Rush赛、《黄金矿工》PK赛、《影之刃零》挑战赛、桌游新品发布、游戏公益基金分享、20",
+      "source": "游研社",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "R星出手了！叫停给他爱6 PC盗版移植：多人退出",
+      "link": "https://www.gamersky.com/news/202612/2274998.shtml",
+      "date": "2026-12-19T11:11:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "taketwo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+      "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+      "date": "2026-12-19T11:00:27.000Z",
+      "summary": "Toss your friends in Vampire Party.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "《吸血鬼幸存者》开发者突然推出一款派对游戏，玩家互相投掷石块，且该游戏将在周日前免费提供。",
+      "summaryZh": "在《吸血鬼派对》中把你的朋友们扔出去吧。",
+      "qualityScore": 4
+    },
+    {
+      "title": "心理恐怖神作《心灵杀手》将迎续作？神秘彩蛋被解读",
+      "link": "https://www.gamersky.com/news/202612/2274993.shtml",
+      "date": "2026-12-19T10:58:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《古墓丽影：亚特兰蒂斯遗迹》劳拉现代造型公开 玩家绘制同人图还原新穿搭",
+      "link": "https://www.gamersky.com/news/202612/2274991.shtml",
+      "date": "2026-12-19T10:50:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《魔兽争霸》影视剧及《光环》电影正式官宣",
+      "link": "https://www.gcores.com/articles/223750",
+      "date": "2026-12-19T09:45:29.000Z",
+      "summary": "Xbox 和 Skydance 于今日宣布了全新的《魔兽争霸》影视剧及《光环》电影企划。据悉，《魔兽争霸》剧集将同时取材于该系列的即时战略游戏和网络角色扮演游戏，而《光环》电影会在 Skydance 由双方团队合作构思。 Kilter Films的乔纳森·诺兰、丽莎·乔伊和 Athena Wickham 将担任《魔兽争霸》剧集的执行制片人，这三人此前也曾出任《辐射》电视改编剧的同一职务。两个项目的",
+      "source": "机核",
+      "companies": [
+        "xbox",
+        "blizzard"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "《原子之心》的“共享世界RPG射击”新作，野心真的很大",
+      "link": "https://www.yystv.cn/p/14787",
+      "date": "2026-12-19T09:10:00.000Z",
+      "summary": "去年夏日游戏节上，《原子之心》的开发商Mundfish首次公开了该系列的两部新作。一是《原子之心2》，还有一款同样基于《原子之心》世界观的多人在线RPG射击游戏《The CUBE》。 《原子之心2》预告片段 当时《The CUBE》的宣传片比《原子之心2》的简短不少，又是Mundfish这样一家新晋开发商同时做两款游戏，所以坦诚地说：我一度把《The CUBE》想成了那种单机厂商用来试水网游、顺便",
+      "source": "游研社",
+      "companies": [],
+      "qualityScore": 4
+    },
     {
       "title": "《杀手》工作室称创作有灵魂 正探索AI提效工作流",
       "link": "https://www.3dmgame.com/news/202612/3963681.html",
@@ -128,6 +394,35 @@
       "date": "2026-12-19T08:35:31.189Z",
       "summary": "",
       "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "IOI《007》新作官宣！和罗伯特帕丁森电影无关",
+      "link": "https://www.gamersky.com/news/202612/2274945.shtml",
+      "date": "2026-12-19T08:35:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《魔兽》电视剧官宣！诺兰弟弟操刀 剧情引期待",
+      "link": "https://www.gamersky.com/news/202612/2274866.shtml",
+      "date": "2026-12-19T08:12:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "blizzard"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "LOL明年史上最大改动！前职业：很多人会受不了",
+      "link": "https://www.gamersky.com/news/202612/2274917.shtml",
+      "date": "2026-12-19T08:01:00.000Z",
+      "summary": "",
+      "source": "游民星空",
       "companies": [],
       "qualityScore": 4
     },
@@ -1944,51 +2239,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《神鬼寓言》宣传玩法 几乎每栋建筑都能进 能买房",
-      "link": "https://www.gamersky.com/news/202612/2273988.shtml",
-      "date": "2026-12-18T07:36:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "UGA 2026 游戏大赏线上投票正式开启！投票即抽PS5等近千份好礼",
-      "link": "https://www.gcores.com/articles/223705",
-      "date": "2026-12-18T07:34:37.000Z",
-      "summary": "由多家中国游戏媒体联合主办、面向中国玩家的游戏大奖——UGA游戏大赏2026（Ultra Game Awards 2026），线上投票今日正式开启。 一、三大赛道 21 个奖项，年度归属由玩家定夺 本届 UGA 2026 线上投票共设立 21 个奖项，覆盖年度游戏赛道、独立游戏赛道与玩家之声三大赛道，汇聚海内外知名厂商、开发者、行业伙伴与 20 余家核心游戏媒体，共同见证属于中国玩家的年度评选。 ",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "《异于天堂》按键操作太别扭！玩家吐槽：又是类魂",
-      "link": "https://www.gamersky.com/news/202612/2273977.shtml",
-      "date": "2026-12-18T07:32:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "《异于天堂》PS5Pro一小时实机！PC版玩不了Demo",
-      "link": "https://www.gamersky.com/news/202612/2273965.shtml",
-      "date": "2026-12-18T07:28:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《影之刃零》官方拉票！冲Steam年度最佳 手残仍爱",
-      "link": "https://www.gamersky.com/news/202612/2273948.shtml",
-      "date": "2026-12-18T07:21:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "如龙工作室新作时长曝光！光主线最长就要100小时",
       "link": "https://www.gamersky.com/news/202612/2273931.shtml",
       "date": "2026-12-18T07:16:00.000Z",
@@ -1997,15 +2247,6 @@
       "companies": [
         "sega"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "《异于天堂》PS5试玩翻车!画面烂 滤镜糟 优化也差",
-      "link": "https://www.gamersky.com/news/202612/2273912.shtml",
-      "date": "2026-12-18T07:10:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
       "qualityScore": 4
     },
     {
@@ -2031,33 +2272,6 @@
       "qualityScore": 3
     },
     {
-      "title": "《零秒：时光的归途》全新终局模式“ZERO次元”正式上线",
-      "link": "https://www.gcores.com/articles/223700",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "Flyway Games今日宣布，旗下时间操控动作Roguelike游戏《零秒：时光的归途》推出全新免费更新，新增终局模式“ZERO次元”。在该模式中，玩家将从零开始重新打造装备配置，深入不断动荡的时间线展开探索，并在30分钟倒计时结束前完成挑战。游戏现已登陆PC（Steam）平台，冬季特卖同步开启，现享新史低7折优惠，折后仅售33.6元。 完成主线剧情后，玩家即可解锁全新终局模式“ZERO次元”",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《魔女：终末旅途》25%新史低，开启人格解体联动",
-      "link": "https://www.gcores.com/articles/223701",
-      "date": "2026-12-18T06:54:38.000Z",
-      "summary": "多人联机卡牌 Roguelite《魔女：终末旅途》已在 Steam 上线一段时间，商店页目前保持「特别好评」。北京时间 12 月 18 日，游戏将随 Steam 冬季特卖推出一次重大内容更新：四位新魔女、三套新卡包，以及界面换新、对话方式改变以及各种卡包补充新物品，并开启最新史低25%折扣！ 新版本更新内容： 四位新魔女 魔王 · 罪业原体 ：围绕罪业层数作战的魔王，层数与伤害成正比，判定成功会让",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《怪猎荒野》NS2版日本实体销量出炉！两周突破10万",
-      "link": "https://www.gamersky.com/news/202612/2273810.shtml",
-      "date": "2026-12-18T06:47:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "《魔界战记DISGAEA 7》全新DLC、《Nintendo Switch 2 Edition》、Steam版免费更新及DLC开始发布公告",
       "link": "https://www.gcores.com/articles/223693",
       "date": "2026-12-18T06:38:00.000Z",
@@ -2069,24 +2283,6 @@
       "qualityScore": 5
     },
     {
-      "title": "像素冒险 RPG《爱氏物语》大型战斗更新伴随冬促折扣现已上线",
-      "link": "https://www.gcores.com/articles/223694",
-      "date": "2026-12-18T06:33:00.000Z",
-      "summary": "由马来西亚独立开发者 Mas 打造的手绘像素冒险 RPG《爱氏物语》（Artis Impact）今日正式推出大型更新第 1 弹，并将同步参与 2026 年 Steam 冬季特卖（北京时间 2026 年 12 月 18 日凌晨 2:00 至 2027 年 1 月 5 日凌晨 2:00，活动期间享8折优惠，折后价54.4元）。 本次更新聚焦战斗策略深度与日常养成体验，带来全新的战斗槽位与属性机制、能量",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "《人类守护者》实装「穿越计划」8.0更新",
-      "link": "https://www.gcores.com/articles/223695",
-      "date": "2026-12-18T06:32:00.000Z",
-      "summary": "芬兰独立游戏工作室 Channel37 今日宣布，旗下单人生存建造冒险游戏《人类守护者》正式推出 8.0 版本更新「穿越计划」。算上此前惊喜推出的 3.5 和 5.5 版本，这已是游戏进入抢先体验以来的第十次大型内容更新。自 2025 年 11 月上线以来，Steam 玩家累计游玩时长估计已达 2500 万小时，人均超过 55 小时。 在被海水淹没的地球上，你是最后一台仍在运转的守护者机器人。你要",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "《人类 2》发布最新加长版实机预告片",
       "link": "https://www.gcores.com/articles/223696",
       "date": "2026-12-18T06:31:00.000Z",
@@ -2096,28 +2292,6 @@
         "taketwo"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "Rabi x Laby: The Forgotten Story launches April 22, 2027 in Japan for Switch 2",
-      "link": "https://www.gematsu.com/2026/12/rabi-x-laby-the-forgotten-story-launches-april-22-2027-in-japan-for-switch-2",
-      "date": "2026-12-18T06:28:22.000Z",
-      "summary": "Rabi x Laby: The Forgotten Story, the full-scale remake of all four games in the …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "《Rabi x Laby：被遗忘的故事》将于2027年4月22日在日本面向Switch 2平台发售。",
-      "summaryZh": "《Rabi x Laby：被遗忘的故事》是该系列四部作品的全面重制版……",
-      "qualityScore": 4
-    },
-    {
-      "title": "Injustice 3 \"First Broadcast\" Teased For January 2027",
-      "link": "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027",
-      "date": "2026-12-18T06:00:00.000Z",
-      "summary": "The resistance needs you! The next entry in NetherRealm's DC Comic book fighter series got announced at The Game Awards last week, locking in a release for Switch 2 and other platforms on 27th April 2",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "《不义联盟3》“首次直播”预告定档2027年1月。",
-      "summaryZh": "抵抗军需要你！NetherRealm在上周的TGA上宣布了DC漫画格斗系列的最新作，并确定将于2027年4月27日在Switch 2及其他平台推出。",
-      "qualityScore": 5
     },
     {
       "title": "Persona 3 Reload shipments and digital sales top four million",
@@ -2169,35 +2343,6 @@
       "qualityScore": 3
     },
     {
-      "title": "芬兰选手 Tommi Hallman 勇夺 FIA 电竞全球拉力巡回赛总决赛冠军",
-      "link": "https://www.gcores.com/articles/223686",
-      "date": "2026-12-18T04:03:40.000Z",
-      "summary": "505 Games 与 Supernova Games Studios 携手国际汽车联合会（Fédération Internationale de l'Automobile，简称 FIA），共同庆祝来自芬兰的 Tommi Hallman 荣膺 FIA 电竞全球拉力巡回赛（FIA Esports Global Rally Tour）冠军 。 本届赛事总决赛于 2026 年 12 月 10 日至 1",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《赤痕：绯红誓约》公布最新开发者日志，背景故事与角色设定大公开",
-      "link": "https://www.gcores.com/articles/223669",
-      "date": "2026-12-18T04:02:07.000Z",
-      "summary": "今天，505 Games 与 ArtPlay 正式公布了全新开发者日志系列视频 「ArtPlay Presents」 ，该系列将聚焦于即将推出的哥特风格动作角色扮演游戏《赤痕：绯红誓约（Bloodstained: The Scarlet Engagement）》。 <内嵌内容，请前往机核查看> 本系列邀请知名游戏制作人五十岚孝司（Koji Igarashi）出镜，带领玩家深入了解《赤痕：绯红誓约》",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved Town! launches February 28, 2027 in Japan",
-      "link": "https://www.gematsu.com/2026/12/konosuba-gods-blessing-on-this-wonderful-world-prosperity-to-this-beloved-town-launches-february-28-2027-in-japan",
-      "date": "2026-12-18T03:48:53.000Z",
-      "summary": "Free-to-play “trouble-life RPG” KONOSUBA – God’s Blessing on This Wonderful World! Prosperity to This Beloved …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "《为美好的世界献上祝福！——繁荣属于这心爱的城镇！》将于2027年2月28日在日本发售。",
-      "summaryZh": "免费游玩的“麻烦生活RPG”《为美好的世界献上祝福！——繁荣属于这心爱的……》",
-      "qualityScore": 5
-    },
-    {
       "title": "如龙组新作《异于天堂》试玩主机独占！没PC 玩家很愤怒：不买了",
       "link": "https://www.gamersky.com/news/202612/2273386.shtml",
       "date": "2026-12-18T03:34:00.000Z",
@@ -2247,33 +2392,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《异于天堂》试玩版&主题曲均已上线 晒愿望单送CDK",
-      "link": "https://www.gamersky.com/news/202612/2273283.shtml",
-      "date": "2026-12-18T02:45:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "《孤寂：血脉回响》Steam免费试玩上线，包含审讯和生存小游戏",
-      "link": "https://www.3dmgame.com/news/202612/3963564.html",
-      "date": "2026-12-18T02:44:42.399Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "Epic喜加一 现可免费领取模拟经营RPG《沙石镇时光》",
-      "link": "https://www.3dmgame.com/news/202612/3963562.html",
-      "date": "2026-12-18T02:44:42.399Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "《反恐精英2》以逾3380万美元登顶2026年电竞赛事奖金榜",
       "link": "https://www.3dmgame.com/news/202612/3963580.html",
       "date": "2026-12-18T02:44:42.398Z",
@@ -2295,24 +2413,6 @@
         "sega"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "《节日特快列车》Steam首次限时免费 领取后永久入库",
-      "link": "https://www.3dmgame.com/news/202612/3963576.html",
-      "date": "2026-12-18T02:44:42.398Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《ATMOSFAR-异星遗航》首个大型更新今日上线！",
-      "link": "https://www.3dmgame.com/news/202612/3963578.html",
-      "date": "2026-12-18T02:44:42.398Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "《Fate/EXTRA Record》 今日推出试玩Demo",
@@ -7243,45 +7343,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Candy Crush Saga Gives Halo, Fallout, Forza and More a Sweet Makeover for XBOX’s 25th",
-      "link": "https://news.xbox.com/en-us/2026/11/12/candy-crush-saga-game-on-halo-fallout-sea-of-thieves-xbox-25/",
-      "date": "2026-11-12T22:00:00.000Z",
-      "summary": "XBOX’s 25th anniversary has arrived in Candy Crush Saga. Out now, the Game On! Season brings together Halo, Fallout, Sea of Thieves, Forza, DOOM, Banjo-Kazooie, Crash Bandicoot and Spyro for four week",
-      "source": "Xbox Wire",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "《糖果粉碎传奇》为 XBOX 25 周年带来光环、辐射、极限竞速等游戏的甜蜜改头换面",
-      "summaryZh": "《糖果粉碎传奇》的 XBOX 25 周年纪念日已经到来。现在出来，游戏开始！本季汇集了《光环》、《辐射》、《盗贼之海》、《极限竞速》、《DOOM》、《班卓熊大熊》、《古惑狼》和《小龙斯派罗》，为期四个星期",
-      "qualityScore": 3
-    },
-    {
-      "title": "Candy Crush Is Celebrating Xbox’s 25th Anniversary With Halo, Fallout, And Doom Crossovers, Including Remixed Music",
-      "link": "https://www.gamespot.com/articles/candy-crush-is-celebrating-xboxs-25th-anniversary-with-halo-fallout-and-doom-crossovers-including-remixed-music/",
-      "date": "2026-11-12T22:00:00.000Z",
-      "summary": "2026 is the 25th anniversary of Xbox, and it's been a tough year for the brand with mass layoffs, studio closures/divestitures, and game cancellations. But the celebrations are still going ahead, incl",
-      "source": "GameSpot",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "《Candy Crush》以《光环》、《辐射》和《末日》联动作品（包括混音音乐）庆祝 Xbox 25 周年",
-      "summaryZh": "2026 年是 Xbox 成立 25 周年，对于该品牌来说这是艰难的一年，出现了大规模裁员、工作室关闭/剥离以及游戏取消。但庆祝活动仍在继续，包括",
-      "qualityScore": 3
-    },
-    {
-      "title": "25 Original XBOX Games Available Today on PC via XBOX Backward Compatibility",
-      "link": "https://news.xbox.com/en-us/2026/11/12/25-original-xbox-games-now-available-on-pc/",
-      "date": "2026-11-12T21:02:29.000Z",
-      "summary": "Today, 21 more original XBOX games are coming to PC, bringing the XBOX Backward Compatibility on PC library to 25 games as we celebrate 25 years of XBOX. We’re also introducing achievements for four o",
-      "source": "Xbox Wire",
-      "companies": [
-        "xbox"
-      ],
-      "titleZh": "25 款原创 XBOX 游戏现已在 PC 上推出（通过 XBOX 向后兼容性）",
-      "summaryZh": "今天，又有 21 款原创 XBOX 游戏即将登陆 PC，使 PC 库中的 XBOX 向后兼容性游戏达到 25 款，同时庆祝 XBOX 诞生 25 周年。我们还介绍了四项成就",
-      "qualityScore": 4
-    },
-    {
       "title": "WoW: Forever Is For Everyone, And Launch Just Proved It",
       "link": "https://www.gamespot.com/articles/wow-forever-is-for-everyone-and-launch-just-proved-it/",
       "date": "2026-11-12T16:40:24.000Z",
@@ -7574,19 +7635,6 @@
       "titleZh": "2026 年 11 月 PlayStation Plus 游戏目录和经典目录阵容公布",
       "summaryZh": "索尼互动娱乐公司宣布了 PlayStation Plus Extra 2026 年 11 月游戏目录阵容……",
       "qualityScore": 3
-    },
-    {
-      "title": "PlayStation Plus Game Catalog for November: Death Stranding 2: On the Beach, Like a Dragon: Pirate Yakuza in Hawaii, Atomfall, Dragon Quest III HD-2D Remake and more",
-      "link": "https://blog.playstation.com/2026/11/10/playstation-plus-game-catalog-for-november-death-stranding-2-on-the-beach-like-a-dragon-pirate-yakuza-in-hawaii-atomfall-dragon-quest-iii-hd-2d-remake-and-more/",
-      "date": "2026-11-10T16:30:03.000Z",
-      "summary": "This month, embark on an inspiring mission of human connection in Death Stranding 2: On the Beach, assemble a one-of-a-kind crew as you explore the open sea in Like a Dragon: Pirate Yakuza in Hawaii, ",
-      "source": "PlayStation Blog",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "11 月 PlayStation Plus 游戏目录：《死亡搁浅 2：在海滩上，如龙：夏威夷的海盗如龙》、《原子坠落》、《勇者斗恶龙 III HD-2D 重制版》等",
-      "summaryZh": "本月，在《死亡搁浅 2：海滩》中开始一项鼓舞人心的人际关系任务，在夏威夷的《如龙：海盗如龙》中组建一支独一无二的船员，探索公海，",
-      "qualityScore": 4
     },
     {
       "title": "Steam now shows average Steam Deck framerates when browsing games, but Valve says it's considering expanding the feature to other hardware",
@@ -8395,19 +8443,6 @@
       "qualityScore": 4
     },
     {
-      "title": "The Overwatch devs hear your complaints about skin distribution but concede that some cosmetics need to 'support the actual bottom-line business'",
-      "link": "https://www.pcgamer.com/games/fps/the-overwatch-devs-hear-your-complaints-about-skin-distribution-but-concede-that-some-cosmetics-need-to-support-the-actual-bottom-line-business/",
-      "date": "2026-11-03T13:44:01.000Z",
-      "summary": "It's rough out here for Zarya fans.",
-      "source": "PC Gamer",
-      "companies": [
-        "blizzard"
-      ],
-      "titleZh": "《守望先锋》开发者听到了你们对皮肤分配的抱怨，但承认一些化妆品需要“支持实际的盈利业务”",
-      "summaryZh": "对于查莉娅粉丝来说，这里的情况很艰难。",
-      "qualityScore": 4
-    },
-    {
       "title": "《全境封锁2》部署Y8S3.3更新 跨平台联机11月17日开放",
       "link": "https://www.3dmgame.com/news/202611/3958769.html",
       "date": "2026-11-03T12:37:48.118Z",
@@ -8472,17 +8507,6 @@
         "netease"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "《小小魔兽: Forever》——手柄支持如何重塑艾泽拉斯的游玩体验",
-      "link": "https://news.17173.com/content/11032026/024157559.shtml",
-      "date": "2026-11-03T02:41:57.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "blizzard"
-      ],
-      "qualityScore": 3
     },
     {
       "title": "Yakuza creator's new studio and its debut game Gang of Dragon are no more after losing funding from NetEase",
@@ -9384,30 +9408,6 @@
       "titleZh": "EA Sports Fight Night 预告回归",
       "summaryZh": "据艺电透露，新的 EA 体育格斗之夜正在开发中。公司 …",
       "qualityScore": 4
-    },
-    {
-      "title": "European age-ratings body PEGI begins raising age-limit of loot box games, like EA Sports FC, to 16",
-      "link": "https://www.eurogamer.net/pegi-age-ratings-16-loot-boxes-digital-only",
-      "date": "2026-10-20T11:43:36.000Z",
-      "summary": "PEGI, the European video game age rating agency, has started raising the age ratings of digital games that feature loot boxes to 16. The rollout of this new, stricter approach, is expected to occur th",
-      "source": "Eurogamer",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "欧洲年龄评级机构 PEGI 开始将 EA Sports FC 等战利品盒游戏的年龄限制提高至 16 岁",
-      "summaryZh": "欧洲视频游戏年龄评级机构 PEGI 已开始将带有战利品盒的数字游戏的年龄评级提高至 16 岁。这种新的、更严格的方法预计将于 2019 年推出。",
-      "qualityScore": 3
-    },
-    {
-      "title": "第五人格IVL：MRC_BaiLu强势回归，两局四抓带领战队取胜！",
-      "link": "https://news.17173.com/content/10202026/094821692.shtml",
-      "date": "2026-10-20T09:48:21.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "netease"
-      ],
-      "qualityScore": 3
     }
   ]
 }
