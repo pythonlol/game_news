@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-20T05:28:39.113Z",
+  "updatedAt": "2026-12-20T11:02:25.716Z",
   "sources": [
+    {
+      "name": "PlayStation Blog",
+      "status": "ok",
+      "count": 10
+    },
     {
       "name": "Xbox Wire",
       "status": "ok",
@@ -27,14 +32,14 @@
       "count": 20
     },
     {
-      "name": "PC Gamer",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "name": "Rock Paper Shotgun",
       "status": "ok",
       "count": 100
+    },
+    {
+      "name": "PC Gamer",
+      "status": "ok",
+      "count": 50
     },
     {
       "name": "Nintendo Life",
@@ -47,14 +52,19 @@
       "count": 20
     },
     {
+      "name": "游研社",
+      "status": "ok",
+      "count": 12
+    },
+    {
       "name": "IGN",
       "status": "fail",
       "error": "HTTP 403"
     },
     {
-      "name": "游研社",
+      "name": "17173",
       "status": "ok",
-      "count": 12
+      "count": 25
     },
     {
       "name": "3DM游戏网",
@@ -64,17 +74,7 @@
     {
       "name": "游民星空",
       "status": "ok",
-      "count": 98
-    },
-    {
-      "name": "PlayStation Blog",
-      "status": "ok",
-      "count": 10
-    },
-    {
-      "name": "17173",
-      "status": "ok",
-      "count": 25
+      "count": 102
     }
   ]
 }
