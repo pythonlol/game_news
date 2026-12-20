@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-19T21:49:52.517Z",
+  "updatedAt": "2026-12-20T00:20:45.433Z",
   "items": [
+    {
+      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "link": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+      "date": "2026-12-19T22:55:00.000Z",
+      "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart ra",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "吸血鬼派对是最新推出的《吸血鬼生存者》衍生作品，而它竟然是向一款你可能从未听说过的科乐美的PS1派对游戏致敬。",
+      "summaryZh": "我不禁怀疑，《吸血鬼生存者》开发商poncle的使命宣言是不是就是：“如果我们做点什么奇怪的事情，会不会很有趣呢？”比如卡丁车之类的。",
+      "qualityScore": 4
+    },
+    {
+      "title": "“将其视作一季电视剧”，松野泰己谈 失落秩序 为何是一款实时服务型 RPG | IGN 专访",
+      "link": "https://news.17173.com/content/12202026/060741712.shtml",
+      "date": "2026-12-19T22:07:41.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 4
+    },
     {
       "title": "《流放之路2》1.0正式版上线 Steam同时在线峰值破68万",
       "link": "https://www.3dmgame.com/news/202612/3963182.html",
@@ -2180,15 +2200,6 @@
       "qualityScore": 3
     },
     {
-      "title": "《零秒：时光的归途》全新终局模式“ZERO次元”正式上线",
-      "link": "https://www.3dmgame.com/news/202612/3963612.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "卡普空为《洛克人：双重超载》Switch 2预购包装图补上游戏钥匙卡标识",
       "link": "https://www.3dmgame.com/news/202612/3963610.html",
       "date": "2026-12-18T08:51:06.888Z",
@@ -2208,15 +2219,6 @@
       "companies": [
         "squareenix"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "《魔界战记DISGAEA 7》推出4篇原创剧情DLC Switch 2版同步发行",
-      "link": "https://www.3dmgame.com/news/202612/3963607.html",
-      "date": "2026-12-18T08:51:06.888Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
       "qualityScore": 4
     },
     {
@@ -9402,19 +9404,6 @@
       "companies": [
         "ea"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "EA Sports FC 27 gets a PEGI 16 rating in Europe because of loot boxes",
-      "link": "https://www.pcgamer.com/gaming-industry/ea-sports-fc-27-gets-a-pegi-16-rating-in-europe-because-of-loot-boxes/",
-      "date": "2026-10-20T21:56:37.000Z",
-      "summary": "Still rated E for Everyone by the ESRB, though.",
-      "source": "PC Gamer",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "EA Sports FC 27 因战利品盒在欧洲获得 PEGI 16 评级",
-      "summaryZh": "不过，ESRB 仍将其评为 E 级（适合所有​​人）。",
       "qualityScore": 4
     }
   ]
