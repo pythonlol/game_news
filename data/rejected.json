@@ -1,30 +1,6 @@
 {
-  "updatedAt": "2026-12-21T09:23:10.054Z",
+  "updatedAt": "2026-12-21T19:19:14.424Z",
   "links": {
-    "https://www.gamersky.com/news/202611/2250709.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-21T13:14:57.787Z"
-    },
-    "https://www.gamersky.com/news/202611/2250708.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-21T13:14:57.787Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/zelda-playable-and-electric-ocarinas-will-initially-be-sold-on-an-invite-only-basis-europe": {
-      "reason": "low-value",
-      "at": "2026-11-21T13:14:57.787Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/20/next-week-on-xbox-new-games-for-november-23-to-27/": {
-      "reason": "low-value",
-      "at": "2026-11-21T13:14:57.787Z"
-    },
-    "https://www.yystv.cn/p/14657": {
-      "reason": "low-value",
-      "at": "2026-11-21T13:14:57.787Z"
-    },
-    "https://www.gamersky.com/news/202611/2249737.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-21T13:14:57.787Z"
-    },
     "https://www.3dmgame.com/news/202611/3960924.html": {
       "reason": "low-value",
       "at": "2026-11-22T07:44:30.467Z"
@@ -7652,6 +7628,334 @@
     "https://www.yystv.cn/p/14783": {
       "reason": "low-value",
       "at": "2026-12-21T09:23:10.054Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963839.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963838.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963836.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963833.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963823.html": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963821.html": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963820.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963819.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12222026/024204733.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12222026/020839543.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12222026/020805470.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12222026/010705883.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12222026/001235401.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12222026/001139202.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276805.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamespot.com/articles/bubsy-4d-made-gamings-biggest-punching-bag-cool-for-the-first-time/": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12212026/232644571.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12212026/232549742.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12212026/232206542.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275128.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276797.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276795.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276793.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276787.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276790.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.rockpapershotgun.com/christmas-is-days-away-but-its-time-to-play-skeal-right-now": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamespot.com/articles/highguard-is-the-most-2026-game-of-the-year/": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276785.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276784.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamespot.com/articles/fortnite-characters-are-dominating-the-box-office-thanks-to-avengers-doomsday-and-dune/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276779.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276767.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gcores.com/radios/221866": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276762.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276760.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://news.17173.com/content/12212026/200731760.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276749.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276748.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276737.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276732.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275256.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276674.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.eurogamer.net/big-walk-best-of-2026": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276527.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276477.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276406.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276386.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276342.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276324.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276247.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276237.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276487.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276203.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276193.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276191.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276489.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276020.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276005.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275986.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275982.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275979.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276727.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2276417.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275515.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2275171.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2274348.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.gamersky.com/news/202612/2268370.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
+    },
+    "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge": {
+      "reason": "low-value",
+      "at": "2026-12-21T19:19:14.424Z"
     }
   }
 }
