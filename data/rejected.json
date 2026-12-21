@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:18:39.473Z",
+  "updatedAt": "2026-12-21T02:27:00.090Z",
   "links": {
     "https://www.3dmgame.com/news/202611/3960904.html": {
       "reason": "low-value",
@@ -7296,6 +7296,142 @@
     "https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027": {
       "reason": "low-value",
       "at": "2026-12-20T23:18:39.473Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963761.html": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963757.html": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963754.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963755.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.3dmgame.com/news/202612/3963752.html": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275404.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275403.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275390.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275406.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275380.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275370.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275364.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gcores.com/articles/223775": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275360.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275359.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275357.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275356.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275354.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275345.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275314.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275312.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275343.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275294.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275329.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275328.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275338.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275339.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275254.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.gamersky.com/news/202612/2275368.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
+    },
+    "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/": {
+      "reason": "low-value",
+      "at": "2026-12-21T02:27:00.090Z"
     }
   }
 }
