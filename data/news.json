@@ -1,6 +1,294 @@
 {
-  "updatedAt": "2026-12-22T15:37:48.048Z",
+  "updatedAt": "2026-12-22T21:02:42.550Z",
   "items": [
+    {
+      "title": "宫本茂谈《塞尔达传说》真人电影：团队为游戏元素取舍讨论许久",
+      "link": "https://www.3dmgame.com/news/202612/3963968.html",
+      "date": "2026-12-22T21:01:47.320Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《永恒之塔》北美全服将于2027年1月4日停运 运营已达17年",
+      "link": "https://www.3dmgame.com/news/202612/3963967.html",
+      "date": "2026-12-22T21:01:47.320Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《以撒的结合》迎来发售15周年 开发者估计今年售出近500万份",
+      "link": "https://www.3dmgame.com/news/202612/3963965.html",
+      "date": "2026-12-22T21:01:47.320Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《最终幻想7：重制版》制作组谈三部曲如何逐步扩大探索范围",
+      "link": "https://www.3dmgame.com/news/202612/3963964.html",
+      "date": "2026-12-22T21:01:47.320Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "squareenix"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《消逝的光芒：困兽》原计划由艾登救出凯尔 后改由凯尔全程担任主角",
+      "link": "https://www.3dmgame.com/news/202612/3963963.html",
+      "date": "2026-12-22T21:01:47.320Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《塞尔达传说》真人电影首张官方海报 明年4月30日上映",
+      "link": "https://www.3dmgame.com/news/202612/3963961.html",
+      "date": "2026-12-22T21:01:47.320Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "CD Projekt Red 将以多重宇宙的方式承接《The Witcher 3》的结局",
+      "link": "https://news.17173.com/content/12232026/040808616.shtml",
+      "date": "2026-12-22T20:08:08.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "cdprojekt"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "FTC sues Roblox over 'empty promises' about child safety",
+      "link": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+      "date": "2026-12-22T19:57:44.000Z",
+      "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "美国联邦贸易委员会起诉Roblox，称其在儿童安全方面“空口许诺”。",
+      "summaryZh": "Roblox及其首席执行官David Baszucki面临的最新麻烦是，尽管该公司曾作出承诺，但平台却“故意选择了一些设计，将用户互动和收入置于儿童安全之上”。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
+      "link": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
+      "date": "2026-12-22T18:45:00.000Z",
+      "summary": "About time this little game got some recognition. Japanese publication Famitsu has revealed its Game of the Year, as decided by a total of 186 industry developers, producers, and voice actors (thanks,",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "日本业界大佬投票选出《塞尔达传说：时之笛》为年度最佳游戏。",
+      "summaryZh": "这款小游戏终于得到了应有的认可。日本杂志《Famitsu》公布了由186位行业开发者、制作人和配音演员共同评选出的年度最佳游戏（感谢……）。",
+      "qualityScore": 3
+    },
+    {
+      "title": "《Cast n Chill》是一款无需赶时间的钓鱼游戏——现已登陆 Xbox Series X|S",
+      "link": "https://news.17173.com/content/12232026/024213999.shtml",
+      "date": "2026-12-22T18:42:13.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+      "link": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+      "date": "2026-12-22T18:40:04.000Z",
+      "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "xQc直播用AI克隆他人游戏，揭示了为何一些独立游戏不再发布试玩版的原因。",
+      "summaryZh": "同样使用AI的独立开发者表示，看到这位主播试图用AI复制自己的游戏令人“沮丧”。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+      "link": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+      "date": "2026-12-22T18:39:50.000Z",
+      "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock ho",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "《星际公民》Alpha 5.0更新现已上线，正赶上占用你本该与亲友共度的假期时光。",
+      "summaryZh": "看来12月对Cloud Imperium Games来说真是忙碌！至少对他们的预告片编辑团队而言如此。上周，他们宣布《星际公民》衍生作品《中队42》已经有了正式发售日期。震惊……",
+      "qualityScore": 4
+    },
+    {
+      "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+      "link": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+      "date": "2026-12-22T17:32:35.000Z",
+      "summary": "It all seems to have worked out for the best.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "在因担心被AI克隆而取消原定试玩版后，《Drunken Goddess Reflux》仅两周内便售出超过300万份。",
+      "summaryZh": "一切似乎都朝着最好的方向发展了。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+      "link": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+      "date": "2026-12-22T17:24:08.000Z",
+      "summary": "\"Both arcs are adding to each other in a very important way.\"",
+      "source": "PC Gamer",
+      "companies": [
+        "cdprojekt"
+      ],
+      "titleZh": "非线性叙事是《巫师4》科维尔与辛特拉两条主线的重要目标：“大多数事情都不需要按照特别严格的顺序完成。”",
+      "summaryZh": "“这两条主线以一种非常重要的方式相互补充。”",
+      "qualityScore": 5
+    },
+    {
+      "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+      "link": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+      "date": "2026-12-22T17:14:20.000Z",
+      "summary": "There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. T",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "一次任务失败后，你必须在一个逐渐燃烧的魔法森林中逃生——这是一款充满趣味的硬核Roguelike游戏《Dez Mil (10,000)》。",
+      "summaryZh": "我一直担心，自己偶尔给某些游戏下的定义可能会显得贬低，因为我常把它们比作一些被普遍认为丑陋、俗气或其他负面评价的东西。T",
+      "qualityScore": 4
+    },
+    {
+      "title": "宫本茂确认山姆·尼尔出演 The Legend of Zelda 罗姆国王一角，向这位已故影星致敬",
+      "link": "https://news.17173.com/content/12232026/010820552.shtml",
+      "date": "2026-12-22T17:08:20.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "nintendo",
+        "squareenix"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "EDward Gaming 携手 Rossy、iamgrq 与 yosemite 开启《无畏契约》新纪元",
+      "link": "https://news.17173.com/content/12232026/004552537.shtml",
+      "date": "2026-12-22T16:45:52.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "tencent"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "GAM教练组迎来Platoon和Aimix Strange加盟",
+      "link": "https://news.17173.com/content/12232026/004153263.shtml",
+      "date": "2026-12-22T16:41:53.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "Feature: 25 Details You Might Have Missed In The Zelda Movie Trailer",
+      "link": "https://www.nintendolife.com/features/25-details-you-might-have-missed-in-the-zelda-movie-trailer",
+      "date": "2026-12-22T16:40:00.000Z",
+      "summary": "It's dangerous to watch alone. Well folks, Nintendo has given us our first look at The Legend of Zelda movie, and it's all...very much as we'd expect, honestly! The two-minute trailer was absolutely j",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "特写：《塞尔达传说》电影预告片中你可能错过的25个细节",
+      "summaryZh": "单独观看很危险。各位观众，任天堂已经为我们带来了《塞尔达传说》电影的首个预告，老实说，一切都……非常符合我们的预期！这段两分钟的预告片绝对充满了",
+      "qualityScore": 4
+    },
+    {
+      "title": "“从未计划更新 以撒的结合：忏悔”，但 15 年后它依然是游戏界最庞大、最重要的 Roguelike 游戏之一。",
+      "link": "https://news.17173.com/content/12232026/001030978.shtml",
+      "date": "2026-12-22T16:10:30.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "Dragon Quest RPG: The Cursed Tree and the Chosen Isle 就是手机上的 Dragon Quest，即便它带有抽卡机制",
+      "link": "https://news.17173.com/content/12232026/000847698.shtml",
+      "date": "2026-12-22T16:08:47.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "squareenix"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "Long-running MMORPG Aion is shutting down in North America next year",
+      "link": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+      "date": "2026-12-22T16:04:34.000Z",
+      "summary": "The MMO first debuted in the States way back in 2009.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "长期运营的MMORPG《永恒之塔》将于明年在北美地区停服",
+      "summaryZh": "这款MMO最早于2009年在美国正式上线。",
+      "qualityScore": 4
+    },
+    {
+      "title": "韩国MMORPG手游《EOS Black》27 日开启攻城战测试",
+      "link": "https://news.17173.com/content/12232026/000204393.shtml",
+      "date": "2026-12-22T16:02:04.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+      "link": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+      "date": "2026-12-22T16:00:12.000Z",
+      "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of th",
+      "source": "PlayStation Blog",
+      "companies": [
+        "sony"
+      ],
+      "titleZh": "2026年新增的10款值得重温的PlayStation PS Plus经典游戏",
+      "summaryZh": "PlayStation Plus经典游戏库中汇聚了众多知名大作、隐藏佳作与不朽经典——而2026年的新增内容更是进一步扩充了这一阵容。随着我们逐渐迈向年底，",
+      "qualityScore": 3
+    },
+    {
+      "title": "Epic神秘游戏喜加一！《抓抓地牢》免费领",
+      "link": "https://www.gamersky.com/news/202612/2277950.shtml",
+      "date": "2026-12-22T16:00:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "Epic神秘游戏喜加一！《抓抓地牢》免费领",
+      "link": "https://www.gamersky.com/news/202612/2277951.shtml",
+      "date": "2026-12-22T16:00:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+      "link": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+      "date": "2026-12-22T15:43:30.000Z",
+      "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elden Kings 2, have announced they w",
+      "source": "Rock Paper Shotgun",
+      "companies": [],
+      "titleZh": "制作《十字军之王3》《上古卷轴》完全模组的MOD制作者宣布因抗议Paradox使用生成式AI而与该系列分道扬镳",
+      "summaryZh": "在Paradox承认在其多款游戏开发中使用了生成式AI工具后，《十字军之王3》的《上古卷轴》完全模组Elden Kings 2的团队宣布他们将",
+      "qualityScore": 5
+    },
     {
       "title": "《蝙蝠侠：阿卡姆骑士》新MOD发布 玩家可驾驶蝙蝠翼参与空战",
       "link": "https://www.3dmgame.com/news/202612/3963942.html",
@@ -126,6 +414,15 @@
       "source": "3DM游戏网",
       "companies": [],
       "qualityScore": 5
+    },
+    {
+      "title": "《Jumanji: Open World》评测",
+      "link": "https://news.17173.com/content/12222026/231050797.shtml",
+      "date": "2026-12-22T15:10:50.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
     },
     {
       "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
@@ -902,6 +1199,15 @@
       "source": "机核",
       "companies": [],
       "qualityScore": 3
+    },
+    {
+      "title": "游戏与注意力 02｜为什么玩家的注意力越来越稀缺？",
+      "link": "https://www.gcores.com/articles/223788",
+      "date": "2026-12-22T03:00:00.000Z",
+      "summary": "一、从通行证疲劳谈起 在上一篇文章中，我们讨论了不同商业模式下，游戏对于玩家注意力的不同需求，以及每日任务、通行证等设计是如何帮助游戏持续获取玩家的注意力，并逐渐改变玩家的娱乐习惯的。 但随着时间的推移，这些我们早已习以为常的设计，似乎也开始面临一些新的问题。 麦肯锡在2026年3月5日发布的文章《Gaming’s next growth era: Unlocking the value of a",
+      "source": "机核",
+      "companies": [],
+      "qualityScore": 4
     },
     {
       "title": "寂静岭2重制不到80元！Steam冬促十款史低快买",
@@ -1873,17 +2179,6 @@
       "qualityScore": 3
     },
     {
-      "title": "Indie dev 'will be thinking very hard about my future' after an AI slop clone of their racing game rattled them",
-      "link": "https://www.pcgamer.com/gaming-industry/game-development/indie-dev-will-be-thinking-very-hard-about-my-future-after-an-ai-slop-clone-of-their-racing-game-rattled-them/",
-      "date": "2026-12-21T14:19:41.000Z",
-      "summary": "It's a destruction derby out there.",
-      "source": "PC Gamer",
-      "companies": [],
-      "titleZh": "独立开发者在他们的赛车游戏被AI粗制滥造地克隆后表示：“我会认真考虑我的未来。”",
-      "summaryZh": "外面简直是一场破坏大赛。",
-      "qualityScore": 5
-    },
-    {
       "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
       "link": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
       "date": "2026-12-21T14:17:21.000Z",
@@ -1905,26 +2200,6 @@
       "companies": [
         "nintendo"
       ],
-      "qualityScore": 5
-    },
-    {
-      "title": "新游多到玩不过来：Steam一年上架3.4万款游戏创纪录",
-      "link": "https://www.gamersky.com/news/202612/2276786.shtml",
-      "date": "2026-12-21T14:12:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
-      "link": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/",
-      "date": "2026-12-21T14:03:22.000Z",
-      "summary": "One of PlayStation's social media channels deleted a post about physical games recently after getting heavily ratioed due to the very real reality that Sony is set to kill off physical games. The Play",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "PlayStation因遭到大量负面评论而删除了关于实体游戏的推文。",
-      "summaryZh": "PlayStation的一个社交媒体账号最近删除了一条关于实体游戏的帖子，原因是索尼即将取消实体游戏业务这一现实引发了用户的强烈不满和大量批评。",
       "qualityScore": 5
     },
     {
@@ -1952,15 +2227,6 @@
       "titleZh": "卡普空希望推出更多《鬼武者》作品，并且如果真的制作《鬼武者：剑之道》的续作，也希望不会再等上六年才发布。",
       "summaryZh": "《鬼武者：剑之道》与其最新正统续作《鬼武者：梦之黎明》之间相隔了20年。这段漫长的空白让该系列一度被认为已沉寂，直到……",
       "qualityScore": 4
-    },
-    {
-      "title": "微博电子竞技俱乐部宣布签约BABYBAY和Razziss",
-      "link": "https://news.17173.com/content/12212026/213828627.shtml",
-      "date": "2026-12-21T13:38:28.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
     },
     {
       "title": "生化危机新动画剧情公布：会讲“回眸”丧尸的故事",
@@ -1996,17 +2262,6 @@
         "epic"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-      "link": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-      "date": "2026-12-21T13:04:00.000Z",
-      "summary": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died. He was 86 years old. Read more",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "以《异形2》中“毕肖普”一角闻名，并出演过《质量效应》的演员兰斯·亨里克森去世了。",
-      "summaryZh": "以在电影《异形2》中饰演“毕肖普”、在电视剧《千禧年》中饰演“弗兰克·布莱克”而闻名，并参演过多部电子游戏的演员兰斯·亨里克森去世，享年86岁。了解更多内容。",
-      "qualityScore": 4
     },
     {
       "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
@@ -2061,33 +2316,6 @@
       "qualityScore": 5
     },
     {
-      "title": "《生化奇兵：无限》Xbox 360/PS3版评测",
-      "link": "https://news.17173.com/content/12212026/200931593.shtml",
-      "date": "2026-12-21T12:09:31.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "Switch2年末旺季却卖不动！销量暴跌 涨价又缺大作",
-      "link": "https://www.gamersky.com/news/202612/2276756.shtml",
-      "date": "2026-12-21T12:08:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "劳拉魅力依旧！《古墓丽影》新预告狂揽1400万播放",
-      "link": "https://www.gamersky.com/news/202612/2276759.shtml",
-      "date": "2026-12-21T12:08:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "影响了塞尔达寂静岭等无数游戏！终于有官方游戏了",
       "link": "https://www.gamersky.com/news/202612/2276771.shtml",
       "date": "2026-12-21T12:06:00.000Z",
@@ -2096,28 +2324,6 @@
       "companies": [
         "nintendo"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
-      "link": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-      "date": "2026-12-21T12:01:50.000Z",
-      "summary": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and slides ",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "IOI表示，新的《007：第一道光》游戏不会与罗伯特·帕丁森主演的新邦德电影相关联。",
-      "summaryZh": "IO Interactive负责人哈坎·阿布拉克强调，詹姆斯·邦德的电影和游戏仍然是“完全不同的事物”，随着好莱坞演员罗伯特·帕丁森成为下一位银幕邦德并逐渐进入角色。",
-      "qualityScore": 5
-    },
-    {
-      "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
-      "link": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
-      "date": "2026-12-21T11:52:37.000Z",
-      "summary": "Henriksen was 86.",
-      "source": "PC Gamer",
-      "companies": [],
-      "titleZh": "演员兰斯·亨利克森，《异形》、《终结者》和《质量效应》的参演者，已去世。",
-      "summaryZh": "享年86岁。",
       "qualityScore": 4
     },
     {
@@ -2134,15 +2340,6 @@
       "qualityScore": 5
     },
     {
-      "title": "《Animal Crossing Calculator》评测",
-      "link": "https://news.17173.com/content/12212026/193036359.shtml",
-      "date": "2026-12-21T11:30:36.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "主机平台“世嘉冬季促销”现已隆重开幕",
       "link": "https://www.gcores.com/articles/223813",
       "date": "2026-12-21T11:16:29.000Z",
@@ -2152,37 +2349,6 @@
         "nintendo",
         "sega"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect’s Admiral Hackett, Dies At 86",
-      "link": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
-      "date": "2026-12-21T10:36:38.000Z",
-      "summary": "Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page . \"Family and frie",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "《异形》主演、《质量效应》哈克特上将的配音演员兰斯·亨里克森去世，享年86岁。",
-      "summaryZh": "演员兰斯·亨里克森是多位经典流行文化角色的面孔与声音，已于86岁高龄去世。其官方Facebook页面发布了他的讣告：“家人和朋",
-      "qualityScore": 4
-    },
-    {
-      "title": "此生必驾318！上班摸鱼 赛博公路旅行 跑完2264KM！公路旅行放置《在路上》上线Steam",
-      "link": "https://www.gamersky.com/news/202612/2276733.shtml",
-      "date": "2026-12-21T10:33:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
-      "link": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-      "date": "2026-12-21T10:31:50.000Z",
-      "summary": "Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all h",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "策略游戏《恐怖：无尽之夜》提出了一个古老的航海问题：什么时候开始吃掉你的船员才算合适？",
-      "summaryZh": "请为那位在海上迷失的船上首次提出食人建议的水手默哀。你能想象向同伴开口说出“听着，伙计们，我们都快撑不住了……”是多么艰难吗？",
       "qualityScore": 4
     },
     {
@@ -2197,17 +2363,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Navinosuke: The Yo-kai Buster demo for PC launches January 7, 2027",
-      "link": "https://www.gematsu.com/2026/12/navinosuke-the-yo-kai-buster-demo-for-pc-launches-january-7-2027",
-      "date": "2026-12-21T10:00:06.000Z",
-      "summary": "Publisher Happinet and developer Kohachi Studio will release a demo for pixel art yo-kai collection …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "《妖怪猎人纳维之助》PC版试玩版将于2027年1月7日上线。",
-      "summaryZh": "发行商Happinet与开发商Kohachi Studio将推出一款像素风妖怪收集游戏的试玩版……",
-      "qualityScore": 4
-    },
-    {
       "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
       "link": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
       "date": "2026-12-21T10:00:00.000Z",
@@ -2219,15 +2374,6 @@
       "titleZh": "原来“带文字的星际争霸”竟然如此好玩，我在一个月内就玩了109个小时。",
       "summaryZh": "我用诸如“拥抱（11点）”和“共和化（32点）”等充满杀伤力的词汇痛击成群的敌人。",
       "qualityScore": 4
-    },
-    {
-      "title": "通知：全员无薪加班21天！肉鸽卡组构建游戏《神力有限公司》完整流程测试限时开启",
-      "link": "https://www.gcores.com/articles/223804",
-      "date": "2026-12-21T10:00:00.000Z",
-      "summary": "2026 年 12 月 21 日至 2027 年 1 月 10 日，由一寺游戏开发、机核发行的神明职场肉鸽卡牌游戏《神力有限公司》在 Steam 开启限时公开测试（Playtest）。你将从神界基层做起，体验一个完整的工作周期。试用期约 2 小时，工作量管够！ <内嵌内容，请前往机核查看> <内嵌内容，请前往机核查看> (前往 Steam ，点击【加入游戏测试】即可免费入职) 在凡间的棋盘打着牌就",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 5
     },
     {
       "title": "《赛博朋克2077》更新毁了游戏！秒杀敌人有乐趣吗？",
@@ -2262,24 +2408,6 @@
         "sega"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "KARDS x 闪魂 官方集换式收藏卡牌正式公布！第一弹预计于 2027 年春季发售",
-      "link": "https://www.3dmgame.com/news/202612/3963811.html",
-      "date": "2026-12-21T09:21:48.359Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《孤岛危机》路径追踪模组公布新截图 色彩和饱和度更接近原作",
-      "link": "https://www.3dmgame.com/news/202612/3963810.html",
-      "date": "2026-12-21T09:21:48.359Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "索尼拟于2028年1月停止发行PS5新游戏光盘 反对请愿已获超39万签名",
@@ -4877,19 +5005,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
-      "link": "https://www.nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes",
-      "date": "2026-12-17T01:15:00.000Z",
-      "summary": "Includes some handy fixes. Following the release of the Switch 2 Edition of Pikmin 4 last month, Nintendo has now released a new game update for the title. This bumps it up to Version 2.0.1 . While it",
-      "source": "Nintendo Life",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "《皮克敏 4》已更新至 2.0.1 版本，以下是完整补丁说明。",
-      "summaryZh": "包含一些实用修复。继上月发布《皮克敏 4》Switch 2 版后，任天堂现又为该游戏推出了全新更新，将其升级至 2.0.1 版。虽然它…",
-      "qualityScore": 4
-    },
-    {
       "title": "沙特宣布将EA整合至Savvy Entertainment",
       "link": "https://www.gcores.com/articles/223610",
       "date": "2026-12-17T01:05:00.000Z",
@@ -5116,19 +5231,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
-      "link": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
-      "date": "2026-12-16T18:00:00.000Z",
-      "summary": "Dual functionality. After Nintendo released its official wireless GameCube pad for NSO, it seemed only a matter of time until third parties started to launch their own. 8BitDo, known for its work in r",
-      "source": "Nintendo Life",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "评测：8BitDo GC蓝牙手柄（适用于Switch 1和2）——忠实还原但存在一些令人烦恼的小问题。",
-      "summaryZh": "双重功能。在任天堂为NSO推出官方无线GameCube手柄之后，第三方厂商推出类似产品似乎只是时间问题。以复古风格外设闻名的8BitDo……",
-      "qualityScore": 3
-    },
-    {
       "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
       "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment/",
       "date": "2026-12-16T17:33:09.000Z",
@@ -5152,30 +5254,6 @@
       ],
       "titleZh": "这是《盗贼之海》第22季中最适合掠夺的时刻。",
       "summaryZh": "无论你的假期计划是否井然有序，还是还在忙着整理节日装饰，本周都别忘了把《盗贼之海》安排进你的节日日程，因为它的年度“感恩节”活动正在进行中。",
-      "qualityScore": 4
-    },
-    {
-      "title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
-      "link": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
-      "date": "2026-12-16T16:04:10.000Z",
-      "summary": "Despite the widespread love for the series, you'll find a lot more Zelda-inspired games that borrow from the 2D entries as opposed to the 3D ones. I'm sure that's in part because making a 3D game has ",
-      "source": "Rock Paper Shotgun",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "《Demi and the Fractured Dream》将塞尔达与《杰克与达斯特》巧妙融合，使其2月的发售日期更加令人期待。",
-      "summaryZh": "尽管该系列广受喜爱，但你会发现更多借鉴2D作品而非3D作品的塞尔达风格游戏。我相信这部分原因在于制作3D游戏需要……",
-      "qualityScore": 4
-    },
-    {
-      "title": "EA与Pokémon GO母公司Savvy Games Group合并，组建沙特公共投资基金旗下巨头公司Savvy Entertainment",
-      "link": "https://news.17173.com/content/12162026/231146015.shtml",
-      "date": "2026-12-16T15:11:46.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "nintendo"
-      ],
       "qualityScore": 4
     },
     {
@@ -5293,19 +5371,6 @@
       "titleZh": "在沙特阿拉伯控股下，EA将转型为Savvy Entertainment，彻底改变其运营模式。",
       "summaryZh": "继沙特阿拉伯公共投资基金（PIF）以创纪录的550亿美元收购之后，游戏巨头艺电（EA）的未来正逐步清晰。据报道……",
       "qualityScore": 5
-    },
-    {
-      "title": "Play It Now: This Pizza-Themed Platformer Is Giving Me Super Mario Sunshine Flashbacks",
-      "link": "https://www.gamespot.com/articles/play-it-now-this-pizza-themed-platformer-is-giving-me-super-mario-sunshine-flashbacks/",
-      "date": "2026-12-16T13:00:00.000Z",
-      "summary": "The strongest 3D platformers make movement feel like its own reward. You don't necessarily need a destination or a collectible waiting at the end of a long jump. Sometimes it's enough to run around, e",
-      "source": "GameSpot",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "立即游玩：这款披萨主题平台跳跃游戏让我想起了《超级马里奥阳光》。",
-      "summaryZh": "最优秀的3D平台跳跃游戏让移动本身成为一种乐趣。你并不一定需要一个目的地，也不必在长跳尽头等待某个收集品。有时候，四处奔跑就已经足够令人满足。",
-      "qualityScore": 3
     },
     {
       "title": "《异于天堂 STRANGER THAN HEAVEN》第一期演员访谈视频现已公开",
@@ -5948,17 +6013,6 @@
       "qualityScore": 5
     },
     {
-      "title": "《巫师4》新预告采用游戏内资产 总监预计实机画质可达同等水准",
-      "link": "https://www.3dmgame.com/news/202612/3963295.html",
-      "date": "2026-12-15T08:26:30.437Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "cdprojekt"
-      ],
-      "qualityScore": 5
-    },
-    {
       "title": "《艾尔登法环》终于支持Xbox实体转数字版！但别急着卖盘",
       "link": "https://www.gamersky.com/news/202612/2268098.shtml",
       "date": "2026-12-15T07:23:00.000Z",
@@ -5979,18 +6033,6 @@
         "squareenix"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "《巫师4》飞跃堪比GTA从5到6！CDPR再谈：最具野心一作",
-      "link": "https://www.gamersky.com/news/202612/2268067.shtml",
-      "date": "2026-12-15T07:12:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "cdprojekt",
-        "taketwo"
-      ],
-      "qualityScore": 5
     },
     {
       "title": "索尼第一方新作官宣锁30帧！PS5 Pro也锁 榨干机能",
@@ -6068,17 +6110,6 @@
       "source": "机核",
       "companies": [
         "xbox"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "索尼不想再做大3A了！未来要做更短小的作品",
-      "link": "https://www.gamersky.com/news/202612/2267482.shtml",
-      "date": "2026-12-15T00:35:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "sony"
       ],
       "qualityScore": 4
     },
@@ -8943,18 +8974,6 @@
       "qualityScore": 5
     },
     {
-      "title": "2026 游戏金狮・案例征集与创新成果交流活动在沪圆满举行",
-      "link": "https://www.yystv.cn/p/14590",
-      "date": "2026-11-05T09:45:00.000Z",
-      "summary": "11月5日，2026游戏金狮・案例征集与创新成果交流活动（以下简称 \"金狮\"）在上海圆满举行。本次活动由上海市网络游戏行业协会主办，易玩（上海）网络科技有限公司承办，徐汇区及鹰角网络、拳头游戏、莉莉丝、游族网络、叠纸科技、钛核网络、育碧等企业协办。 “金狮”是上海市网络游戏行业协会主办的重要品牌活动，已连续举办多届，深得行业认可。今年，活动实现了两个重要突破：一是评选范围扩围，“金狮”从会员单位扩",
-      "source": "游研社",
-      "companies": [
-        "tencent",
-        "ubisoft"
-      ],
-      "qualityScore": 3
-    },
-    {
       "title": "Valve explains why it's running behind on Steam game approvals, asks developers to perform basic release checks to prevent re-reviews",
       "link": "https://www.eurogamer.net/steam-games-approvals-delayed-valve-response",
       "date": "2026-11-05T09:22:40.000Z",
@@ -9669,30 +9688,6 @@
       "source": "3DM游戏网",
       "companies": [
         "ea"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Mass Effect crossover items have seemingly been removed from Battlefield 6 following EA's sudden closure of BioWare",
-      "link": "https://www.eurogamer.net/mass-effect-battlefield-6-crossover-bioware-closure",
-      "date": "2026-10-23T17:19:50.000Z",
-      "summary": "After EA's sudden shutdown of developer BioWare , upcoming crossover items themed around Mass Effect appear to have been removed from Battlefield 6 . Read more",
-      "source": "Eurogamer",
-      "companies": [
-        "ea"
-      ],
-      "titleZh": "在 EA 突然关闭 BioWare 后，《质量效应》联动项目似乎已从《战地 6》中删除",
-      "summaryZh": "在 EA 突然关闭开发商 BioWare 后，即将推出的以质量效应为主题的联动项目似乎已从《战地 6》中删除。阅读更多",
-      "qualityScore": 4
-    },
-    {
-      "title": "《原神》千星奇域的第一年：10万创作者聚集，生态逐步成型",
-      "link": "https://news.17173.com/content/10232026/155514075.shtml",
-      "date": "2026-10-23T15:55:14.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "mihoyo"
       ],
       "qualityScore": 4
     }
