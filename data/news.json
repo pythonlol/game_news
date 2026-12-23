@@ -1,6 +1,399 @@
 {
-  "updatedAt": "2026-12-23T01:21:42.309Z",
+  "updatedAt": "2026-12-23T07:33:55.708Z",
   "items": [
+    {
+      "title": "《幻兽帕鲁手机版》正根据试玩反馈优化 骑乘时连续加载最难",
+      "link": "https://www.3dmgame.com/news/202612/3964027.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "Cygames母公司重申目前无意在作品中使用人工智能 研发侧重提高开发效率",
+      "link": "https://www.3dmgame.com/news/202612/3964026.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "世嘉街机游戏《战斧》迎来37周年，专属魔法设计影响后世作品",
+      "link": "https://www.3dmgame.com/news/202612/3964021.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "sega"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《战锤40K：战争黎明4》首发玩家数远超预期 开发商正商讨延长支持",
+      "link": "https://www.3dmgame.com/news/202612/3964023.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "从头到脚大换血！肉鸽卡牌《黄金星漩》免费资料片重做 60% 核心内容，冬促直降 40%",
+      "link": "https://www.3dmgame.com/news/202612/3964022.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "白金工作室确认《G.G.计划》已暂停开发 社长稻叶敦志解释原因",
+      "link": "https://www.3dmgame.com/news/202612/3964019.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《空洞骑士：丝之歌》第二个DLC《Steelslayer》公布 2027年免费上线",
+      "link": "https://www.3dmgame.com/news/202612/3964015.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《巫师4》导演介绍剧情设计 存在两条剧情线相互影响",
+      "link": "https://www.3dmgame.com/news/202612/3964012.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "cdprojekt"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《方舟：生存飞升》「冬季仙境」圣诞活动开启，《龙之国度》DLC人气火爆",
+      "link": "https://www.3dmgame.com/news/202612/3964011.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "IOI负责人称《007：初露锋芒》续作将沿用游戏原创邦德",
+      "link": "https://www.3dmgame.com/news/202612/3964010.html",
+      "date": "2026-12-23T07:32:37.433Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《洛奇英雄传：反抗命运》公布新英雄诺缇亚预告 展示巨镰战斗",
+      "link": "https://www.3dmgame.com/news/202612/3964030.html",
+      "date": "2026-12-23T07:32:37.432Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "宫崎英高新作限定新机预购开启！约2605元 颜值惊艳",
+      "link": "https://www.gamersky.com/news/202612/2278439.shtml",
+      "date": "2026-12-23T07:16:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "bandai"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "数毛社评选年度十大画面最佳游戏！《给他爱6》登顶",
+      "link": "https://www.gamersky.com/news/202612/2278434.shtml",
+      "date": "2026-12-23T07:09:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "法老控:《轨迹》新作成系列最大!《伊苏》新作确认",
+      "link": "https://www.gamersky.com/news/202612/2278431.shtml",
+      "date": "2026-12-23T07:03:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《生化危机9》DLC预购开启！Steam国区仅50元",
+      "link": "https://www.gamersky.com/news/202612/2278429.shtml",
+      "date": "2026-12-23T07:02:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "capcom"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《洛奇英雄传》曝光新预告",
+      "link": "https://www.gamersky.com/news/202612/2278395.shtml",
+      "date": "2026-12-23T06:39:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "白金工作室《Project G.G.》暂停开发!公布六年后停摆",
+      "link": "https://www.gamersky.com/news/202612/2278377.shtml",
+      "date": "2026-12-23T06:21:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "从头到脚大换血!肉鸽卡牌《黄金星漩》免费资料片重做60%核心内容，内容量翻倍，冬促直降40%",
+      "link": "https://www.gamersky.com/news/202612/2278369.shtml",
+      "date": "2026-12-23T06:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "类魂大作《堕落之主》销量破300万！这下不止回本了",
+      "link": "https://www.gamersky.com/news/202612/2278366.shtml",
+      "date": "2026-12-23T06:12:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "PlatinumGames suspends development on Project G.G.",
+      "link": "https://www.gematsu.com/2026/12/platinumgames-pauses-development-on-project-gg",
+      "date": "2026-12-23T06:09:53.000Z",
+      "summary": "PlatinumGames has suspended development on Project G.G., its February 2020-announced hero game originally directed by …",
+      "source": "Gematsu",
+      "companies": [],
+      "titleZh": "白金工作室暂停了Project G.G.的开发。",
+      "summaryZh": "白金工作室已暂停其于2020年2月宣布的英雄游戏Project G.G.的开发，该游戏最初由……执导。",
+      "qualityScore": 5
+    },
+    {
+      "title": "《空洞骑士：丝之歌》第二个DLC官宣！2027年免费推出",
+      "link": "https://www.gamersky.com/news/202612/2278361.shtml",
+      "date": "2026-12-23T05:55:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+      "link": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027",
+      "date": "2026-12-23T05:30:00.000Z",
+      "summary": "\"The sleeping blades have woken!\". Team Cherry might have only just released the Sea of Sorrow DLC for Hollow Knight: Silksong , but it's not done just yet. It's today teased the game's second expansi",
+      "source": "Nintendo Life",
+      "companies": [],
+      "titleZh": "《空洞骑士：丝之歌》第二部免费扩展包预告，将于2027年推出。",
+      "summaryZh": "“沉睡的利刃已经苏醒！”Team Cherry可能刚刚发布了《空洞骑士：丝之歌》的“悲伤之海”DLC，但并未就此止步。他们今日预告了游戏的第二个扩展包。",
+      "qualityScore": 4
+    },
+    {
+      "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+      "link": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+      "date": "2026-12-23T05:19:19.000Z",
+      "summary": "Team Cherry has announced Hollow Knight: Silksong free expansion “Steelslayer.” It will launch in 2027. …",
+      "source": "Gematsu",
+      "companies": [],
+      "titleZh": "《空洞骑士：丝之歌》免费扩展包“钢铁杀手”公布。",
+      "summaryZh": "Team Cherry公布了《空洞骑士：丝之歌》的免费扩展包“钢铁杀手”。它将于2027年上线。",
+      "qualityScore": 5
+    },
+    {
+      "title": "《堕落之主2》战斗机制详解：28种武器模组连招破万",
+      "link": "https://www.gamersky.com/news/202612/2278353.shtml",
+      "date": "2026-12-23T04:28:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《塞尔达》电影是完全的新故事！大胆还是偷懒？",
+      "link": "https://www.gamersky.com/news/202612/2278314.shtml",
+      "date": "2026-12-23T03:56:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month",
+      "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
+      "date": "2026-12-23T03:45:00.000Z",
+      "summary": "\"Drift through Tokyo-III\". Sonic Racing: CrossWorlds is already looking ahead to the new year with the announcement it will be releasing the \" Evangelion Pack \" on 12th January 2027 . Sega also shared",
+      "source": "Nintendo Life",
+      "companies": [
+        "sega"
+      ],
+      "titleZh": "《索尼克赛车：跨世界X新世纪福音战士》第二年DLC将于下月推出。",
+      "summaryZh": "“在第三东京漂移而过”。《索尼克赛车：跨世界》已在展望新的一年，并宣布将于2027年1月12日推出“新世纪福音战士包”。世嘉还分享了……",
+      "qualityScore": 5
+    },
+    {
+      "title": "《生化危机：安魂曲》联动官宣！格蕾丝新皮肤来了",
+      "link": "https://www.gamersky.com/news/202612/2278303.shtml",
+      "date": "2026-12-23T03:39:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "capcom"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪 Vlog 上线",
+      "link": "https://www.gcores.com/articles/223885",
+      "date": "2026-12-23T03:27:24.000Z",
+      "summary": "12 月 23 日，米哈游与 HoYoverse 联合开发的 UE5 都市开放世界预研产品《雨之城》（《Varsapura》）发布角色纱雪的Vlog 视频。此前 12 月 22 日前后，《Varsapura》境内各平台官方认证账号陆续更名为《雨之城》，宣告官方中文名正式确认。 本次发布的 Vlog 以角色纱雪为主角，并采用了中文配音。视频中，纱雪计划开设专栏记录自己在城中的生活，她探访了一家甜品店",
+      "source": "机核",
+      "companies": [
+        "mihoyo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
+      "link": "https://www.gcores.com/articles/223884",
+      "date": "2026-12-23T03:25:36.000Z",
+      "summary": "游戏公司 GungHo Online Entertainment 今日宣布，《智龙迷城》系列最新作、Steam 平台桌面常驻型放置类防御游戏《TASK BAR & DRAGONS》已于2026年12月23日（周三）开启抢先体验。本作基本游玩免费，另有游戏内付费。 游戏介绍 《智龙迷城》系列最新作《TASK BAR & DRAGONS》是一款不干扰 PC 工作、可在桌面一角游玩的常驻型放置类防御游戏",
+      "source": "机核",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "米哈游新游《雨之城》新片来了!虚幻5技术力超高",
+      "link": "https://www.gamersky.com/news/202612/2278271.shtml",
+      "date": "2026-12-23T03:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "mihoyo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《神鬼寓言》可同时与多人结婚 生孩子有数量上限",
+      "link": "https://www.gamersky.com/news/202612/2278244.shtml",
+      "date": "2026-12-23T02:47:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "塞尔达新电影或是系列历史起始！宫本茂：一切的开始",
+      "link": "https://www.gamersky.com/news/202612/2278122.shtml",
+      "date": "2026-12-23T02:13:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "国产UE5动作新游首曝实机！熊猫杀穿机械军团",
+      "link": "https://www.gamersky.com/news/202612/2278106.shtml",
+      "date": "2026-12-23T02:12:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "Danganronpa 2×2 ‘Characters’ trailer",
+      "link": "https://www.gematsu.com/2026/12/danganronpa-2x2-characters-trailer",
+      "date": "2026-12-23T02:08:29.000Z",
+      "summary": "Publisher Spike Chunsoft and developer Gemdrops have released a new trailer for Danganronpa 2×2 introducing …",
+      "source": "Gematsu",
+      "companies": [],
+      "titleZh": "《弹丸论破2×2》“角色”预告片。",
+      "summaryZh": "发行商Spike Chunsoft与开发商Gemdrops发布了《弹丸论破2×2》的新预告，介绍了……",
+      "qualityScore": 4
+    },
+    {
+      "title": "Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)",
+      "link": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+      "date": "2026-12-23T02:05:00.000Z",
+      "summary": "Multiple issues have been resolved. Nintendo Switch Sports Resort splashed onto the Switch 2 in October, and as ahead of the holiday celebrations, Nintendo has released a new game update. This bumps t",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "任天堂Switch运动度假村更新现已面向Switch 2发布（版本1.1.1）。",
+      "summaryZh": "多个问题已得到修复。任天堂Switch运动度假村于十月登陆Switch 2，而在假日季来临之际，任天堂发布了新的游戏更新，将版本提升至……",
+      "qualityScore": 3
+    },
+    {
+      "title": "国产《白银之城》剧情太强了！获赞同类作品最顶级",
+      "link": "https://www.gamersky.com/news/202612/2278023.shtml",
+      "date": "2026-12-23T01:44:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "索尼被曝正开发多款神秘新作！第一方悄悄憋大招",
+      "link": "https://www.gamersky.com/news/202612/2277995.shtml",
+      "date": "2026-12-23T01:36:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "sony"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "还在爆卖！《塞尔达传说》全球销量破1.63亿",
+      "link": "https://www.gamersky.com/news/202612/2277993.shtml",
+      "date": "2026-12-23T01:36:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 5
+    },
+    {
+      "title": "Pokémon Pokopia Updated To Version 3.0.1, Here Are The Full Patch Notes",
+      "link": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
+      "date": "2026-12-23T01:25:00.000Z",
+      "summary": "It follows a major update earlier this month. Just weeks after the major game update for Pokémon Pokopia , a new patch has now been released for the Switch 2 exclusive, bumping the title up to Version",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "《宝可梦Pokopia》更新至3.0.1版本，以下是完整补丁说明。",
+      "summaryZh": "这是在本月早些时候一次重大更新之后的又一更新。距离《宝可梦Pokopia》的重大游戏更新仅数周后，Switch 2独占游戏又迎来了一个新的补丁，将其版本提升至……",
+      "qualityScore": 4
+    },
     {
       "title": "Xbox登录故障持续约6个半小时 部分玩家无法启动已购单机游戏",
       "link": "https://www.3dmgame.com/news/202612/3963992.html",
@@ -1005,6 +1398,17 @@
       "qualityScore": 5
     },
     {
+      "title": "R星官方谈《GTA4》主角回归！解释通关后游玩内容",
+      "link": "https://www.gamersky.com/news/202612/2277895.shtml",
+      "date": "2026-12-22T11:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "taketwo"
+      ],
+      "qualityScore": 4
+    },
+    {
       "title": "FS社官方致歉！《只狼》电影翻车 本来是电视剧",
       "link": "https://www.gamersky.com/news/202612/2277894.shtml",
       "date": "2026-12-22T11:09:00.000Z",
@@ -1784,64 +2188,6 @@
       "qualityScore": 4
     },
     {
-      "title": "类魂佳作《致命躯壳2》销量破100万！官方开心 感谢玩家",
-      "link": "https://www.gamersky.com/news/202612/2276836.shtml",
-      "date": "2026-12-22T01:34:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
-      "link": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0",
-      "date": "2026-12-22T01:30:00.000Z",
-      "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 . This will include the ",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "《阿凡达传奇：格斗游戏》在5.0版本更新中加入了Switch 2跨平台联机等多项新内容。",
-      "summaryZh": "《Tagah》将在12月27日前免费下载。继上个月Switch 2版性能优化之后，《阿凡达传奇：格斗游戏》现已公布了5.0版本的详细内容，其中包括……",
-      "qualityScore": 4
-    },
-    {
-      "title": "双人联机卡牌游戏《友尽大冒险》免费更新「冬日闹翻天」即将上线",
-      "link": "https://www.gcores.com/articles/223817",
-      "date": "2026-12-22T01:30:00.000Z",
-      "summary": "双人联机卡牌肉鸽游戏 《友尽大冒险》 是一款将默契问答融入合作闯关的休闲 Roguelite 卡组构筑游戏。全新内容更新 「冬日闹翻天」现已上线 ， 所有已拥有游戏的玩家均可免费游玩 。游戏在 Steam 冬季特卖期间提供8折优惠，折后36.8元。游戏支持线上联机和本地联机，也可使用远程同乐功能。 <内嵌内容，请前往机核查看> Steam商店页面： https://store.steampower",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay, New DLC Character And Much More In Patch 5.0",
-      "link": "https://www.nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-new-dlc-character-and-much-more-in-patch-5-0",
-      "date": "2026-12-22T01:30:00.000Z",
-      "summary": "Tagah is free to download until 27th December. Following a performance update on the Switch 2 last month, Avatar Legends: The Fighting Game has now lifted the lid on Patch 5.0 . This will include the ",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "《Avatar Legends：格斗游戏》在5.0补丁中迎来Switch 2跨平台联机、全新DLC角色等更新。",
-      "summaryZh": "Tagah将在12月27日前免费下载。继上个月为Switch 2推出性能优化后，《Avatar Legends：格斗游戏》现已公布了5.0版本补丁的内容。该版本将包含……",
-      "qualityScore": 4
-    },
-    {
-      "title": "FS社打造史上最大《装甲核心》！数百零件、还能合作",
-      "link": "https://www.gamersky.com/news/202612/2276819.shtml",
-      "date": "2026-12-22T01:26:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "PS第一方遭移植PC！新版本升级 超60帧运行流畅",
-      "link": "https://www.gamersky.com/news/202612/2276817.shtml",
-      "date": "2026-12-22T01:24:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "CDPR四款《巫师》开发中！赛博朋克新游或2030出",
       "link": "https://www.gamersky.com/news/202612/2276815.shtml",
       "date": "2026-12-22T01:21:00.000Z",
@@ -1853,24 +2199,6 @@
       "qualityScore": 5
     },
     {
-      "title": "《拉莱耶的重生》将于27年1月14日发售",
-      "link": "https://www.gcores.com/articles/223816",
-      "date": "2026-12-22T01:15:00.000Z",
-      "summary": "Darktree Game工作室宣布，《拉莱耶的重生》将于2027年1月14日发售。本作是一款第一人称生存恐怖游戏，玩家将从沉没的废墟和印斯茅斯的街道，坠入深渊中的蒸汽朋克都市深渊城，直至 R'lyeh 本身。 游戏中，玩家将用钩爪枪在沉没的建筑之间穿梭，在水下抵御海中的恐怖怪物，然后将战斗带到陆地上。使用灵感源自洛夫克拉夫特与蒸汽朋克的武器武装自己，用触手能力撕裂敌人，迎战把守前路的怪物首领。形",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《007》游戏续作细节曝光！邦德日子更难过了",
-      "link": "https://www.gamersky.com/news/202612/2276814.shtml",
-      "date": "2026-12-22T01:05:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "《命运：群星》国服将于27年2月22日停服",
       "link": "https://www.gcores.com/articles/223815",
       "date": "2026-12-22T01:00:00.000Z",
@@ -1879,139 +2207,6 @@
       "companies": [
         "netease"
       ],
-      "qualityScore": 5
-    },
-    {
-      "title": "Divinity: Original Sin 2 Adds Cross-Gen Multiplayer In Surprise Game Update",
-      "link": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
-      "date": "2026-12-22T00:55:00.000Z",
-      "summary": "Switch 1 & 2 players can now adventure together. Last December, Larian Studios released a Switch 2 version of its critically acclaimed RPG Divinity: Original Sin 2 - Definitive Edition . Now, in a \"sm",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "《神界：原罪2》在意外更新中新增了跨世代多人模式。",
-      "summaryZh": "Switch 1和Switch 2玩家现在可以一起冒险了。去年12月，Larian Studios发布了其备受好评的RPG《神界：原罪2——终极版》的Switch 2版本。如今，在一次“小”",
-      "qualityScore": 4
-    },
-    {
-      "title": "【《我在地府打麻将》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-      "link": "https://www.gcores.com/articles/223780",
-      "date": "2026-12-22T00:45:00.000Z",
-      "summary": "为庆祝2026年的结束以及2027年的到来, Epic 游戏商城为玩家带来了最新的福利喜加一活动。12月11日起，官方将每天送出一款“神秘游戏”。每个游戏有24小时的时间可以领取，感兴趣的玩家务必不要错过这个大好机会。以下是每日更新的领取地址： 【12月22日】 <《我在地府打麻将》免费领> 【12月21日】 <《守墓人》免费领> 【12月20日】 <《千年抵抗》> 【12月19日】 <《速速上菜",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "名越稔洋官宣直播！工作室解散后首次 还有神谷英树等",
-      "link": "https://www.gamersky.com/news/202612/2276812.shtml",
-      "date": "2026-12-22T00:44:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《漫威金刚狼》惊喜更新！玩着更原始更狂野了",
-      "link": "https://www.gamersky.com/news/202612/2276810.shtml",
-      "date": "2026-12-22T00:17:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "游戏这一年：假装开发六年，临上线提桶跑路？盘点今年首发翻车的离谱游戏",
-      "link": "https://news.17173.com/content/12222026/070032092.shtml",
-      "date": "2026-12-21T23:00:32.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "link": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "date": "2026-12-21T22:16:23.000Z",
-      "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
-      "source": "PC Gamer",
-      "companies": [],
-      "titleZh": "“明年将开启把《命运》的未来变为现实的旅程。”Bungie产品负责人表示，并对《马拉松》也持相当乐观的态度。",
-      "summaryZh": "Josh Deane本月早些时候曾表示，《命运》粉丝的不满“完全可以理解”，但他在年末却以更积极的态度收尾。",
-      "qualityScore": 4
-    },
-    {
-      "title": "Pokemon Go January 2027 Events: Raid Schedule, Spotlight Hours, Pokemon Debuts, And More",
-      "link": "https://www.gamespot.com/articles/pokemon-go-january-2027-events-raid-schedule-spotlight-hours-pokemon-debuts-and-more/",
-      "date": "2026-12-21T21:44:01.000Z",
-      "summary": "Pokemon Go 's Daydream Destinations season rolls on in January with a new lineup of events to look forward to. The mobile game has a slew of big activities lined up over the month, including two Commu",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "《精灵宝可梦GO》2027年1月活动：道馆战安排、聚光时刻、新宝可梦登场等。",
-      "summaryZh": "《精灵宝可梦GO》的“梦境目的地”季节将于1月继续，一系列新活动值得期待。这款手游在本月安排了多项大型活动，包括两次社群",
-      "qualityScore": 4
-    },
-    {
-      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-      "link": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-      "date": "2026-12-21T20:37:14.000Z",
-      "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
-      "source": "PC Gamer",
-      "companies": [],
-      "titleZh": "索尼胜诉，驳回要求退还PlayStation涨价关税的诉讼。",
-      "summaryZh": "法官完全驳回了该起诉讼，不过他给予原告45天时间修改并重新提交起诉书。",
-      "qualityScore": 3
-    },
-    {
-      "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-      "link": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-      "date": "2026-12-21T20:04:30.000Z",
-      "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios . There's been a lot of speculation about where the Doomslayer's makers go ",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "《毁灭战士》工作室负责人否认了关于《辐射》FPS的传闻，但证实id Software曾考虑过开发一款新的《完美黑暗》游戏。",
-      "summaryZh": "备受喜爱的《毁灭战士》和《雷神之锤》开发商id Software受到了近期针对多家微软旗下工作室的大规模裁员的严重影响。围绕这位“毁灭者”创造者的去向",
-      "qualityScore": 5
-    },
-    {
-      "title": "BioShock Creator Was Asked About Things He’d Fix In Remake, But He’s Not Very Involved",
-      "link": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-      "date": "2026-12-21T19:52:50.000Z",
-      "summary": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "《生化奇兵》创作者被问及重制版中会改进的内容，但他并未深度参与。",
-      "summaryZh": "《生化奇兵》重制版已在TGA上宣布，许多人关心的问题之一是该系列的创始人肯·莱文是否参与其中。他对IGN表示自己并未参与，尽管有人曾向他征求意见。",
-      "qualityScore": 3
-    },
-    {
-      "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
-      "link": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
-      "date": "2026-12-21T19:30:08.000Z",
-      "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "周六早安：战斗漫画新增PS5版本，将于2027年发售",
-      "summaryZh": "双人对战格斗游戏《周六早安：战斗漫画》将登陆PlayStation 5和PC平台……",
-      "qualityScore": 4
-    },
-    {
-      "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-      "link": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
-      "date": "2026-12-21T19:18:01.000Z",
-      "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the gam",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "为了使《鬼武者：剑之道》的音效如此出色，制作团队付出了巨大努力",
-      "summaryZh": "《鬼武者：剑之道》是一款非常出色的游戏，在GameSpot的2026年度十佳榜单中占有一席之地，并在业界广受好评。其中许多赞誉都集中在游戏的……",
-      "qualityScore": 3
-    },
-    {
-      "title": "Switch 2成功运行PS4独占游戏《声名狼藉：次子》 最高可达40FPS",
-      "link": "https://www.3dmgame.com/news/202612/3963837.html",
-      "date": "2026-12-21T19:17:35.307Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
       "qualityScore": 5
     },
     {
@@ -2037,15 +2232,6 @@
       "qualityScore": 4
     },
     {
-      "title": "2026年手游新品收入榜公布 中国工作室包揽前五名",
-      "link": "https://www.3dmgame.com/news/202612/3963831.html",
-      "date": "2026-12-21T19:17:35.307Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "《巫师4》总监称已找到衔接前作三种结局的方案 将尊重玩家选择",
       "link": "https://www.3dmgame.com/news/202612/3963830.html",
       "date": "2026-12-21T19:17:35.307Z",
@@ -2066,33 +2252,6 @@
         "cdprojekt"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "《漫威暗夜之子》和《星球大战：战机中队》均已移除Denuvo加密",
-      "link": "https://www.3dmgame.com/news/202612/3963828.html",
-      "date": "2026-12-21T19:17:35.307Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《追寻者联盟：英雄之旅》推出免费更新“迷雾之王” 新英雄登场",
-      "link": "https://www.3dmgame.com/news/202612/3963827.html",
-      "date": "2026-12-21T19:17:35.307Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《原子之心：The CUBE》试玩见闻：最多60人参与PvE，整片地形可旋转",
-      "link": "https://www.3dmgame.com/news/202612/3963822.html",
-      "date": "2026-12-21T19:17:35.307Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 5
     },
     {
       "title": "网易宣布《命运：群星》将于2027年2月停服 游戏现已下架",
@@ -4982,28 +5141,6 @@
       "qualityScore": 4
     },
     {
-      "title": "任天堂新实体版曝光！全新卡带设计 新专利",
-      "link": "https://www.gamersky.com/news/202612/2271503.shtml",
-      "date": "2026-12-17T03:51:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "任天堂多款老作品有望登陆NS2！商标信息曝光",
-      "link": "https://www.gamersky.com/news/202612/2271465.shtml",
-      "date": "2026-12-17T03:40:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "2027又是大作云集！FF7RV 战神 生化 巫师3DLC等",
       "link": "https://www.gamersky.com/news/202612/2271454.shtml",
       "date": "2026-12-17T03:36:00.000Z",
@@ -5014,17 +5151,6 @@
         "cdprojekt"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "《塞尔达传说》真人电影首支预告据传将随片放映 另有记者预计直面会首发",
-      "link": "https://www.3dmgame.com/news/202612/3963491.html",
-      "date": "2026-12-17T02:49:14.850Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 3
     },
     {
       "title": "动视宣布CJ·考恩出任叙事设计总监 将参与下一部《光环》",
@@ -5059,28 +5185,6 @@
         "tencent"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "任天堂应用喜迎进化！多项新功能 体验更实用",
-      "link": "https://www.gamersky.com/news/202612/2271084.shtml",
-      "date": "2026-12-17T01:56:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 3
-    },
-    {
-      "title": "曝任天堂还有一场发布会！专为《塞尔达传说》",
-      "link": "https://www.gamersky.com/news/202612/2271058.shtml",
-      "date": "2026-12-17T01:46:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 5
     },
     {
       "title": "沙特宣布将EA整合至Savvy Entertainment",
@@ -6067,19 +6171,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him",
-      "link": "https://www.eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
-      "date": "2026-12-15T09:28:20.000Z",
-      "summary": "The Witcher 4 is very much Ciri's game, and the start of a new Ciri-led trilogy. While Geralt of Rivia - the protagonist of all other games in the series - does return, we won't actually be able to co",
-      "source": "Eurogamer",
-      "companies": [
-        "cdprojekt"
-      ],
-      "titleZh": "杰洛特可能会回归《巫师4》，但这并不意味着你能扮演他",
-      "summaryZh": "《巫师4》本质上是希里的故事，也是以希里为主角的新三部曲的开端。虽然里维亚的杰洛特——系列其他所有作品的主角——确实会回归，但我们实际上并不能操控他",
-      "qualityScore": 5
-    },
-    {
       "title": "《战神劳菲》最新爆料！无缝大世界 下部主角是奎爷",
       "link": "https://www.gamersky.com/news/202612/2268250.shtml",
       "date": "2026-12-15T08:33:00.000Z",
@@ -6155,17 +6246,6 @@
       "source": "游民星空",
       "companies": [
         "xbox"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "索尼王牌工作室规划曝光！《神海》《美末3》全都有",
-      "link": "https://www.gamersky.com/news/202612/2267489.shtml",
-      "date": "2026-12-15T01:19:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "sony"
       ],
       "qualityScore": 4
     },
@@ -6685,19 +6765,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-      "link": "https://www.eurogamer.net/persona-6-game-awards-2026",
-      "date": "2026-12-11T03:54:10.000Z",
-      "summary": "Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6. During the show, we saw the in-house musicians for the event perform some of the first music from the game a",
-      "source": "Eurogamer",
-      "companies": [
-        "sega"
-      ],
-      "titleZh": "《女神异闻录6》在2026年TGA颁奖典礼上亮相，但更多是听觉上的惊喜而非视觉享受",
-      "summaryZh": "今天，在2026年TGA颁奖典礼上，Atlus透露了关于《女神异闻录6》的一点新信息。 在活动期间，我们看到了该系列的内部音乐团队演奏了游戏中首批音乐片段……",
-      "qualityScore": 3
-    },
-    {
       "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
       "link": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
       "date": "2026-12-11T03:45:30.000Z",
@@ -6721,19 +6788,6 @@
       ],
       "titleZh": "《生化危机：维罗妮卡》将于2027年秋季发售。",
       "summaryZh": "《生化危机：代号维罗妮卡》重制版《生化危机：维罗妮卡》将登陆PlayStation 5、Xbox Series……",
-      "qualityScore": 5
-    },
-    {
-      "title": "Persona 6 protagonist appearance teased",
-      "link": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
-      "date": "2026-12-11T03:33:54.000Z",
-      "summary": "ATLUS teased the appearance of the Persona 6 protagonist during a The Game Awards 2026 …",
-      "source": "Gematsu",
-      "companies": [
-        "sega"
-      ],
-      "titleZh": "《女神异闻录6》主角形象首次曝光。",
-      "summaryZh": "ATLUS在2026年TGA期间首次展示了《女神异闻录6》主角的形象……",
       "qualityScore": 5
     },
     {
@@ -6943,17 +6997,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《怪物猎人：荒野》NS2版发售！不买也能免费试玩",
-      "link": "https://www.gamersky.com/news/202612/2261556.shtml",
-      "date": "2026-12-07T01:18:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "capcom"
-      ],
-      "qualityScore": 3
-    },
-    {
       "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
       "link": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
       "date": "2026-12-06T12:14:50.000Z",
@@ -6978,19 +7021,6 @@
       "titleZh": "原神 7.3 版更新“她爱的世界”将于 12 月 16 日推出",
       "summaryZh": "原神 7.3 版更新被称为“她爱的世界”，将于…",
       "qualityScore": 5
-    },
-    {
-      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-      "link": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-      "date": "2026-12-04T13:07:40.000Z",
-      "summary": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive , the brilliant fighting game that launched in 2021 and has been consistently and thoughtfully updated ever since. These new cont",
-      "source": "Eurogamer",
-      "companies": [
-        "capcom"
-      ],
-      "titleZh": "《Guilty Gear Strive》借鉴了《街头霸王6》的做法，重新引入了卡普空备受争议的“现代操作”系统。",
-      "summaryZh": "Arc System Works宣布为《Guilty Gear Strive》推出“Nexus Controls”，这款出色的格斗游戏于2021年发布，此后一直得到持续而精心的更新。这些新控……",
-      "qualityScore": 4
     },
     {
       "title": "米哈游新作《星布谷地》官宣今日上线！全新视频公布",
