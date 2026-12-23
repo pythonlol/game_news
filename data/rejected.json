@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-23T07:33:55.708Z",
+  "updatedAt": "2026-12-23T15:14:08.115Z",
   "links": {
-    "https://www.3dmgame.com/news/202611/3961028.html": {
-      "reason": "low-value",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://news.17173.com/content/11232026/083127047.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.gamersky.com/news/202611/2251299.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.gamersky.com/news/202611/2251254.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.gamersky.com/news/202611/2251162.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-cards-are-on-sale-for-black-friday": {
-      "reason": "non-game",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.nintendolife.com/features/a-lost-box-restored-my-faith-in-zeldas-staying-power": {
-      "reason": "non-game",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/mailbox-ocarina-intruders-pikmin-day-too-many-humans-nintendo-life-letters": {
-      "reason": "non-game",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
-    "https://www.gamersky.com/news/202611/2251424.shtml": {
-      "reason": "non-game",
-      "at": "2026-11-23T08:33:10.426Z"
-    },
     "https://news.17173.com/content/11232026/213127817.shtml": {
       "reason": "low-value",
       "at": "2026-11-23T15:41:34.327Z"
@@ -9088,6 +9052,334 @@
     "https://www.eurogamer.net/megabonk-developer-vedinad-danidev-reveal": {
       "reason": "low-value",
       "at": "2026-12-23T07:33:55.708Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964077.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964075.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964073.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964069.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964067.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964065.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964058.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964064.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964057.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964062.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964059.html": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278775.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278769.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278766.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278756.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278754.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/221127505.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/220942076.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278748.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.nintendolife.com/features/opinion-20-years-after-the-best-christmas-ever-i-need-a-different-zelda-remake": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278722.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278721.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278718.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278717.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/200758327.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278711.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278701.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278697.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278696.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278693.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278700.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.eurogamer.net/village-in-the-shade-best-of-2026": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278646.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278604.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278565.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278551.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278547.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gcores.com/radios/223900": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/164729555.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/163558215.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/163453202.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/163444020.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/163428048.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278526.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278523.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278512.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278506.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278490.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278487.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278483.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278496.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278454.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278449.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278444.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278442.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278440.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278438.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/150732448.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278382.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278363.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278355.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278318.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278296.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://news.17173.com/content/12232026/110643124.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gcores.com/radios/223887": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278240.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278081.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2277970.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2278703.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamersky.com/news/202612/2277782.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime": {
+      "reason": "low-value",
+      "at": "2026-12-23T15:14:08.115Z"
     }
   }
 }
