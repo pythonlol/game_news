@@ -1,22 +1,6 @@
 {
-  "updatedAt": "2026-12-23T15:14:08.115Z",
+  "updatedAt": "2026-12-23T20:41:59.508Z",
   "links": {
-    "https://news.17173.com/content/11232026/213127817.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-23T15:41:34.327Z"
-    },
-    "https://www.3dmgame.com/news/202611/3961044.html": {
-      "reason": "low-value",
-      "at": "2026-11-23T15:41:34.327Z"
-    },
-    "https://www.gamersky.com/news/202611/2251623.shtml": {
-      "reason": "low-value",
-      "at": "2026-11-23T15:41:34.327Z"
-    },
-    "https://www.ign.com/articles/walmart-drops-a-whole-bunch-ps5-and-switch-2-games-to-just-30-for-a-limited-time-black-friday-2026": {
-      "reason": "low-value",
-      "at": "2026-11-23T15:41:34.327Z"
-    },
     "https://www.nintendolife.com/news/2026/11/uk-charts-no-disc-no-problem-gta-6-shoves-zelda-further-down-the-ranking": {
       "reason": "non-game",
       "at": "2026-11-24T10:40:08.872Z"
@@ -9380,6 +9364,150 @@
     "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime": {
       "reason": "low-value",
       "at": "2026-12-23T15:14:08.115Z"
+    },
+    "https://store.steampowered.com/news/300785/": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/040614965.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/031058931.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/031022656.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/030956437.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/030707282.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/030633232.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/020656438.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/010707121.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamespot.com/articles/horsey-game-is-the-most-human-game-of-2026/": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12242026/000959171.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.yystv.cn/p/14801": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.yystv.cn/p/14807": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.yystv.cn/p/14806": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.yystv.cn/p/14805": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.yystv.cn/p/14803": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278762.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278778.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/12232026/230926981.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278747.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278684.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278682.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278662.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.gamersky.com/news/202612/2278279.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://www.rockpapershotgun.com/ciri-is-replacing-geralt-in-the-witcher-4-but-the-white-wolf-isnt-quite-out-of-the-picture-just-yet-we-want-to-say-that-his-story-has-ended-in-a-way": {
+      "reason": "low-value",
+      "at": "2026-12-23T20:41:59.508Z"
+    },
+    "https://news.17173.com/content/11232026/083127047.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-23T20:41:59.508Z"
     }
   }
 }
