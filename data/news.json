@@ -1,6 +1,139 @@
 {
-  "updatedAt": "2026-12-23T20:41:59.508Z",
+  "updatedAt": "2026-12-24T00:50:51.756Z",
   "items": [
+    {
+      "title": "动视称《使命召唤：现代战争4》带动系列同比显著增长",
+      "link": "https://www.3dmgame.com/news/202612/3964106.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "activision"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "Epic喜加一第八弹：古董经营游戏《Fortune Seller》",
+      "link": "https://www.3dmgame.com/news/202612/3964104.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《黑神话：悟空》多人模组更新至0.4.1版 默认开启游戏内聊天",
+      "link": "https://www.3dmgame.com/news/202612/3964089.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《灰烬之城》全球α测试结束 开发团队将优先优化PC性能",
+      "link": "https://www.3dmgame.com/news/202612/3964088.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《十字军之王3》模组《上古之王2》将停止适配后续更新及DLC",
+      "link": "https://www.3dmgame.com/news/202612/3964085.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《古墓丽影：亚特兰蒂斯遗迹》公布10分钟实机演示 展示希腊关卡",
+      "link": "https://www.3dmgame.com/news/202612/3964086.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "Xbox高管确认主机固件将保持高频更新 至少持续至2027年2月",
+      "link": "https://www.3dmgame.com/news/202612/3964083.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《最终幻想7：启示》试玩：希德与文森特表现出彩 支线提示打断主线",
+      "link": "https://www.3dmgame.com/news/202612/3964082.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "squareenix"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "滨口直树称《最终幻想7》重制分三部曾引争议 如今获众人认可",
+      "link": "https://www.3dmgame.com/news/202612/3964078.html",
+      "date": "2026-12-24T00:50:03.414Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "squareenix"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "人气爆棚！《女神异闻录4RE》愿望单破200万",
+      "link": "https://www.gamersky.com/news/202612/2278789.shtml",
+      "date": "2026-12-24T00:38:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "sega"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "Persona 4 Revival ‘Costume Change Vol. 2’ trailer",
+      "link": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer",
+      "date": "2026-12-24T00:14:33.000Z",
+      "summary": "ATLUS has released a new trailer for Persona 4 Revival introducing the second set of …",
+      "source": "Gematsu",
+      "companies": [
+        "sega"
+      ],
+      "titleZh": "《女神异闻录4》复活版“服装变更Vol.2”预告片",
+      "summaryZh": "ATLUS发布了《女神异闻录4》复活版的全新预告片，介绍了第二套……",
+      "qualityScore": 4
+    },
+    {
+      "title": "Team Liquid 团本指挥详述如何利用 AI 备战下一场 WoW 团本世界首杀争夺战",
+      "link": "https://news.17173.com/content/12242026/060629840.shtml",
+      "date": "2026-12-23T22:06:29.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "link": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "date": "2026-12-23T20:58:00.000Z",
+      "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolutely sucks - Final Fantasy 7 Revelation is finally ",
+      "source": "Eurogamer",
+      "companies": [
+        "squareenix"
+      ],
+      "titleZh": "在经历了两部RPG中无处不在的查德利之后，《最终幻想7：启示录》终于让玩家可以选择“接受指导的频率”",
+      "summaryZh": "为了弥补那些不得不忍受长达两部游戏中查德利——《最终幻想7：重制版》三部曲中的安卓实习生，一个绝对糟糕的角色——的玩家，《最终幻想7：启示录》终于……",
+      "qualityScore": 4
+    },
     {
       "title": "《星际公民：42中队》PC发售日公布 2027年6月30日推出",
       "link": "https://www.3dmgame.com/news/202612/3963454.html",
@@ -502,6 +635,15 @@
       "qualityScore": 4
     },
     {
+      "title": "科乐美经典《黄金鹰之剑》官宣回归！登陆PS5等主机",
+      "link": "https://www.gamersky.com/news/202612/2278704.shtml",
+      "date": "2026-12-23T11:56:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
       "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
       "link": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
       "date": "2026-12-23T11:36:40.000Z",
@@ -615,6 +757,15 @@
       "qualityScore": 3
     },
     {
+      "title": "一打三！《影之刃零》Steam峰值超其余年度提名之和",
+      "link": "https://www.gamersky.com/news/202612/2278652.shtml",
+      "date": "2026-12-23T10:02:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
       "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
       "link": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
       "date": "2026-12-23T09:57:10.000Z",
@@ -674,6 +825,17 @@
       "companies": [],
       "titleZh": "街机档案系列《Gaiapolis》将于12月24日发售。",
       "summaryZh": "街机档案系列第二作《Gaiapolis》将登陆PlayStation 5、Xbox Series以及Switch 2平台，同时……",
+      "qualityScore": 4
+    },
+    {
+      "title": "ARIA BLUE I. Natsuoto delayed to February 25, 2027 in Japan",
+      "link": "https://www.gematsu.com/2026/12/aria-blue-i-natsuoto-delayed-to-february-25-2027-in-japan",
+      "date": "2026-12-23T09:00:48.000Z",
+      "summary": "Entergram and RICOL delayed coming-of-age fantasy visual novel ARIA BLUE I. Natsuoto from its preivously …",
+      "source": "Gematsu",
+      "companies": [],
+      "titleZh": "日本版《ARIA BLUE I. Natsuoto》延期至2027年2月25日",
+      "summaryZh": "Entergram和RICOL将成长题材奇幻视觉小说《ARIA BLUE I. Natsuoto》的发售日期从原计划……",
       "qualityScore": 4
     },
     {
@@ -771,6 +933,15 @@
         "nintendo"
       ],
       "qualityScore": 4
+    },
+    {
+      "title": "IGN 9分《007 初露锋芒》官方承认：给他爱6跳票帮大忙了",
+      "link": "https://www.gamersky.com/news/202612/2278455.shtml",
+      "date": "2026-12-23T07:34:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
     },
     {
       "title": "《幻兽帕鲁手机版》正根据试玩反馈优化 骑乘时连续加载最难",
@@ -2054,82 +2225,6 @@
       "qualityScore": 3
     },
     {
-      "title": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
-      "link": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
-      "date": "2026-12-22T13:19:40.000Z",
-      "summary": "The ore seller has laid out five rocks for me to inspect, but I've only enough money to buy one. I'm hoping that they contain valuable gemstones I'll be able to polish down and sell on to a jewellery ",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "放松的宝石切割游戏《Abyssal Lapidary》让我想起了《Hardspace Shipbreaker》，另一款让你在现实生活中永远用不上的技能上变得精通的游戏。",
-      "summaryZh": "矿石商人摆出了五块石头供我检查，但我只够钱买一块。我希望这些石头里含有珍贵的宝石，我可以把它们打磨后卖给珠宝商。",
-      "qualityScore": 4
-    },
-    {
-      "title": "XBOX又崩了！大规模故障 单机都玩不了",
-      "link": "https://www.gamersky.com/news/202612/2277922.shtml",
-      "date": "2026-12-22T12:56:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "《给他爱6》首日六成PS5玩家游玩 平均8小时！",
-      "link": "https://www.gamersky.com/news/202612/2277921.shtml",
-      "date": "2026-12-22T12:52:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "开发者吐槽开发PS5游戏太繁琐！Steam流程简单多了",
-      "link": "https://www.gamersky.com/news/202612/2277920.shtml",
-      "date": "2026-12-22T12:52:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "曝《天国：拯救3》正在开发！新主角 百人同屏攻城",
-      "link": "https://www.gamersky.com/news/202612/2277919.shtml",
-      "date": "2026-12-22T12:39:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "兔女郎特种部队队长！动漫FPS新作亮相",
-      "link": "https://www.gamersky.com/news/202612/2277917.shtml",
-      "date": "2026-12-22T12:39:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "《时空之轮》民间重制版来了！经典神作焕新",
-      "link": "https://www.gamersky.com/news/202612/2277913.shtml",
-      "date": "2026-12-22T12:30:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "link": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "date": "2026-12-22T12:25:40.000Z",
-      "summary": "BioShock lead creator Ken Levine was apparently very briefly consulted about the BioShock Remake, he's revealed, despite no longer working on the franchise and making a spiritual successor to it, call",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "《生化奇兵》的创作者肯·莱文曾短暂参与了新作重制版的咨询工作，但他表示：“总是存在‘它会成功吗？’的风险。”",
-      "summaryZh": "据透露，《生化奇兵》的主要创作者肯·莱文曾非常短暂地被咨询过关于《生化奇兵》重制版的事宜，尽管他已不再参与该系列开发，并且正在制作一款精神续作。",
-      "qualityScore": 5
-    },
-    {
       "title": "任天堂《银河战士》新作新片公布！明年独占登陆NS2",
       "link": "https://www.gamersky.com/news/202612/2277909.shtml",
       "date": "2026-12-22T12:21:00.000Z",
@@ -2139,15 +2234,6 @@
         "nintendo"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "2027开年首作！东方仙诡MMO《七界梦谭》定档1月8日公测",
-      "link": "https://www.yystv.cn/p/14799",
-      "date": "2026-12-22T12:20:00.000Z",
-      "summary": "今天，由飞光阁工作室研发、紫龙游戏联合发行的东方仙诡MMO《七界梦谭》（曾用名《代号界》）释出全新公测定档CG，并宣布游戏将于2027年1月8日同步上线PC、iOS、安卓及鸿蒙平台。 自首曝以来，《七界梦谭》就凭借独特的题材与美术风格积累了大量关注，期间历经数次测试，全平台预约量已突破两千万。MMO品类拥有稳定优质的核心受众，而仙诡题材与仍在生长的志怪文化土壤，则给出了更多向上的想象空间，这也让《",
-      "source": "游研社",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "World of Warcraft: Forever review",
@@ -2185,28 +2271,6 @@
       "titleZh": "开发者表示，《魔兽世界：经典永恒》快速调整平衡的做法“今后不会成为常态”。",
       "summaryZh": "补丁不断推出，而且停不下来。",
       "qualityScore": 4
-    },
-    {
-      "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
-      "link": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-      "date": "2026-12-22T11:37:00.000Z",
-      "summary": "\"We do that kind of stuff all the time.\"",
-      "source": "PC Gamer",
-      "companies": [],
-      "titleZh": "《毁灭战士》开发商证实曾考虑过重启《完美黑暗》：“当时确实有过一些探索。”",
-      "summaryZh": "“我们平时就经常做这种事。”",
-      "qualityScore": 4
-    },
-    {
-      "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
-      "link": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
-      "date": "2026-12-22T11:30:00.000Z",
-      "summary": "The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Bri",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "Parallels独立游戏活动组织方向《Unpacking》开发者道歉，调查发现对其犹太复国主义的指控“毫无根据”。",
-      "summaryZh": "澳大利亚游戏会议Parallels 2026的主办方Freeplay董事会向《Unpacking》开发者Wren Brier公开致歉。十月份有消息称，该组织曾撤销了对Brier的支持。",
-      "qualityScore": 5
     },
     {
       "title": "R星官方谈《GTA4》主角回归！解释通关后游玩内容",
@@ -6646,19 +6710,6 @@
       "qualityScore": 4
     },
     {
-      "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
-      "link": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
-      "date": "2026-12-13T22:58:37.000Z",
-      "summary": "The man who was once young Batman (and Sonic, and Ezio) may just be regular Batman in games to come.",
-      "source": "PC Gamer",
-      "companies": [
-        "sega"
-      ],
-      "titleZh": "罗杰·克雷格·史密斯将在《不义联盟3》中饰演蝙蝠侠，并据称也将出演Rocksteady的下一款阿卡姆游戏。",
-      "summaryZh": "曾经扮演年轻版蝙蝠侠（以及索尼克、艾齐奥）的演员，或许在今后的游戏里将成为常规的蝙蝠侠。",
-      "qualityScore": 4
-    },
-    {
       "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
       "link": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
       "date": "2026-12-13T18:00:00.000Z",
@@ -6669,19 +6720,6 @@
       ],
       "titleZh": "《GTA 6》的全明星专辑已登顶榜单，但其原声同样值得称赞。",
       "summaryZh": "正在执行列奥尼达式的正义。",
-      "qualityScore": 3
-    },
-    {
-      "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
-      "link": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-      "date": "2026-12-13T13:04:20.000Z",
-      "summary": "Sega is asking fans to vote on which of its classic series it should bring back into the spotlight next year as part of its Sega Universe project. Read more",
-      "source": "Eurogamer",
-      "companies": [
-        "sega"
-      ],
-      "titleZh": "世嘉希望你投票决定哪款经典系列将在2027年重新回到大众视野。",
-      "summaryZh": "作为其“世嘉宇宙”计划的一部分，世嘉正在邀请粉丝投票，选出明年应该重新推向公众的经典系列作品。了解更多",
       "qualityScore": 3
     },
     {
