@@ -1,38 +1,6 @@
 {
-  "updatedAt": "2026-12-24T14:39:29.547Z",
+  "updatedAt": "2026-12-24T20:16:04.830Z",
   "links": {
-    "https://www.3dmgame.com/news/202611/3961177.html": {
-      "reason": "low-value",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/the-reason-behind-pokemons-mysterious-social-media-countdown-has-been-revealed": {
-      "reason": "low-value",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://www.gamespot.com/articles/lego-first-marvel-rivals-set-is-a-495-piece-tribute-to-the-games-most-adorable-terror/": {
-      "reason": "non-game",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://www.nintendolife.com/news/2026/11/pokemon-teams-up-with-casetify-on-a-new-line-of-phone-cases-and-accessories": {
-      "reason": "non-game",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://www.gematsu.com/2026/11/nintendo-gamecube-nintendo-classics-adds-wave-race-blue-storm": {
-      "reason": "low-value",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/": {
-      "reason": "low-value",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://www.eurogamer.net/god-of-war-laufey-faye-amazon-series": {
-      "reason": "non-game",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
-    "https://www.gcores.com/radios/222714": {
-      "reason": "non-game",
-      "at": "2026-11-24T15:32:55.920Z"
-    },
     "https://www.gamersky.com/news/202611/2253459.shtml": {
       "reason": "low-value",
       "at": "2026-11-25T09:30:26.113Z"
@@ -10088,6 +10056,94 @@
     "https://www.gamersky.com/news/202612/2276792.shtml": {
       "reason": "non-game",
       "at": "2026-12-24T14:39:29.547Z"
+    },
+    "https://www.3dmgame.com/news/202612/3964152.html": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://news.17173.com/content/12252026/030708233.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamespot.com/articles/mixtape-is-a-reminder-that-you-never-really-stop-growing-up/": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279604.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279606.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://news.17173.com/content/12242026/230834773.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://news.17173.com/content/12242026/230736424.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gcores.com/radios/223720": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279535.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279534.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279524.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279508.shtml": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279497.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279423.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.gamersky.com/news/202612/2279259.shtml": {
+      "reason": "non-game",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
+    },
+    "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week": {
+      "reason": "low-value",
+      "at": "2026-12-24T20:16:04.830Z"
     }
   }
 }
