@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-25T20:00:26.735Z",
+  "updatedAt": "2026-12-25T23:47:56.861Z",
   "items": [
+    {
+      "title": "Link’s Return To Kokiri Forest Is Even More Haunting In The Ocarina Of Time Remake",
+      "link": "https://www.gamespot.com/articles/links-return-to-kokiri-forest-is-even-more-haunting-in-the-ocarina-of-time-remake/",
+      "date": "2026-12-25T22:00:00.000Z",
+      "summary": "More so than other entries in its series, The Legend of Zelda: Ocarina of Time is a game defined by its moments, and that quality shines through in the Switch 2 remake. The lavish new visuals have all",
+      "source": "GameSpot",
+      "companies": [
+        "nintendo"
+      ],
+      "titleZh": "在《时之笛》重制版中，林克重返科奇里森林更加令人难忘",
+      "summaryZh": "与该系列中的其他作品相比，《塞尔达传说：时之笛》是一款由其时刻定义的游戏，这种品质在 Switch 2 重制版中得到了体现。奢华的新视觉效果拥有一切"
+    },
+    {
+      "title": "Boxing Day PC gaming deals 2026",
+      "link": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "date": "2026-12-25T20:00:00.000Z",
+      "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+      "source": "PC Gamer",
+      "companies": [],
+      "titleZh": "2026 年节礼日 PC 游戏优惠",
+      "summaryZh": "节礼日销售是无尽资本主义旋转木马上的下一个活动。"
+    },
     {
       "title": "《古墓丽影：亚特兰蒂斯遗迹》公布10分钟实机演示 展示希腊关卡",
       "link": "https://www.3dmgame.com/news/202612/3964086.html",
@@ -150,6 +172,14 @@
       ]
     },
     {
+      "title": "12306软件也有山寨版！《人民日报》：应用商店岂能沦为李鬼藏身地",
+      "link": "https://www.gamersky.com/news/202612/2279188.shtml",
+      "date": "2026-12-25T15:37:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
       "title": "新款PS5手柄现身！可更换电池终于要来了？",
       "link": "https://www.gamersky.com/news/202612/2280359.shtml",
       "date": "2026-12-25T15:15:00.000Z",
@@ -161,6 +191,14 @@
       "title": "给他爱6官方送你史上最大豪宅！玩家:不如第一章小屋",
       "link": "https://www.gamersky.com/news/202612/2280358.shtml",
       "date": "2026-12-25T15:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "曝复联5删减片段：托比蜘蛛侠",
+      "link": "https://www.gamersky.com/news/202612/2280357.shtml",
+      "date": "2026-12-25T15:14:00.000Z",
       "summary": "",
       "source": "游民星空",
       "companies": []
@@ -459,6 +497,14 @@
       "title": "SE的AI学会自己打游戏了！打不过Boss还会逃跑",
       "link": "https://www.gamersky.com/news/202612/2280339.shtml",
       "date": "2026-12-25T13:12:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "马斯克星舰大突破!完全可重复使用 赶上星际时代了?",
+      "link": "https://www.gamersky.com/news/202612/2279598.shtml",
+      "date": "2026-12-25T13:08:00.000Z",
       "summary": "",
       "source": "游民星空",
       "companies": []
@@ -1006,6 +1052,14 @@
       "companies": []
     },
     {
+      "title": "史上最伟大APRG！《流放之路2》新评测爆了 900h玩不够",
+      "link": "https://www.gamersky.com/news/202612/2280155.shtml",
+      "date": "2026-12-25T08:02:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
       "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
       "link": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
       "date": "2026-12-25T08:00:00.000Z",
@@ -1353,6 +1407,14 @@
       "qualityScore": 4
     },
     {
+      "title": "堺雅人拍麦当劳《鬼灭之刃》广告！大喊台词太中二",
+      "link": "https://www.gamersky.com/news/202612/2279948.shtml",
+      "date": "2026-12-25T03:19:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
       "title": "《生化危机9 周年版》实体版开预购！NS2还是钥匙卡",
       "link": "https://www.gamersky.com/news/202612/2279941.shtml",
       "date": "2026-12-25T03:09:00.000Z",
@@ -1469,6 +1531,14 @@
         "nintendo"
       ],
       "qualityScore": 4
+    },
+    {
+      "title": "金晨直播聊午餐肉引热议！王楚然无妄之灾意外被卷入",
+      "link": "https://www.gamersky.com/news/202612/2279713.shtml",
+      "date": "2026-12-25T01:51:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
     },
     {
       "title": "《赛博朋克2077》要免费了？曝Epic第10款游戏线索",
@@ -1760,24 +1830,6 @@
       "qualityScore": 4
     },
     {
-      "title": "初代网恋神游，把最温暖的开放世界MMO，带回了这个平安夜",
-      "link": "https://www.yystv.cn/p/14810",
-      "date": "2026-12-24T16:00:00.000Z",
-      "summary": "曾经延续情怀的产品，自己也成为了情怀。 如果要在国内网游史上找一个生命力最奇特的IP，《仙境传说RO》无疑会排在前列。 从2003年国服正式上线算起，RO在国内已经走过了二十多个年头。 在千禧年初那个多数人还得去网吧上网的年代，RO就曾在2003至2004年间，创下过全球同时在线超百万的纪录，更是罕见地达成了接近1比1的男女玩家比例。这也让它成为了国内初代“网恋神游”——要是哪个公会里没人因为这款",
-      "source": "游研社",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "神秘人做的400万销量Steam爆款，原来是“满级大佬开小号”",
-      "link": "https://www.yystv.cn/p/14809",
-      "date": "2026-12-24T16:00:00.000Z",
-      "summary": "他成功骗过了TGA，却没能瞒过自己的粉丝。 12月18日，停更四年多的油管游戏博主Dani，突然在自己的370万粉主频道更新了一条41分钟的长视频，名字叫《我偷偷做了一款爆火的游戏》。 这款游戏，就是去年9月在Steam上大杀四方的3D类吸血鬼幸存者肉鸽《Megabonk》。 《Megabonk》发售两周就卖了100万份，最高同时在线逼近12万，至今总销量已经突破400万。而在过去一年多里，外界只",
-      "source": "游研社",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
       "title": "《穿越火线》3A单机新作新图公开！双主角超帅",
       "link": "https://www.gamersky.com/news/202612/2279613.shtml",
       "date": "2026-12-24T15:20:00.000Z",
@@ -1787,17 +1839,6 @@
         "tencent"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
-      "link": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
-      "date": "2026-12-24T15:00:00.000Z",
-      "summary": "Marathon was easily one of my favorite games earlier this year, until suddenly, it wasn’t. While extraction shooter rival Arc Raiders felt like a PvE survival game with PvP potential, its focus on the",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "《马拉松》在大型PvE更新仅数周后跌至历史最低价",
-      "summaryZh": "《马拉松》曾是我今年上半年最喜爱的游戏之一，直到突然不再如此。尽管其竞争对手《Arc Raiders》更像是一款带有PvP潜力的PvE生存游戏，但它专注于…",
-      "qualityScore": 4
     },
     {
       "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
@@ -1857,33 +1898,6 @@
       "qualityScore": 4
     },
     {
-      "title": "横版推理探案游戏《风潮归处1940》Steam商店页公开",
-      "link": "https://www.3dmgame.com/news/202612/3964147.html",
-      "date": "2026-12-24T14:38:13.116Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "Techland回顾自研引擎起因：开放世界技术授权费太高",
-      "link": "https://www.3dmgame.com/news/202612/3964103.html",
-      "date": "2026-12-24T14:38:13.116Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《魔女之泉》团队新作《人偶之影》公布第二支预告 首次展示“共鸣”系统",
-      "link": "https://www.3dmgame.com/news/202612/3964143.html",
-      "date": "2026-12-24T14:38:13.116Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
       "title": "《暗黑破坏神3》年度活动“崔斯特姆毁灭”将于2027年元旦回归",
       "link": "https://www.3dmgame.com/news/202612/3964142.html",
       "date": "2026-12-24T14:38:13.116Z",
@@ -1892,15 +1906,6 @@
       "companies": [
         "blizzard"
       ],
-      "qualityScore": 3
-    },
-    {
-      "title": "知乎游戏举办“游戏大师课”：三位传奇制作人畅享游戏真心话",
-      "link": "https://www.3dmgame.com/news/202612/3964141.html",
-      "date": "2026-12-24T14:38:13.116Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
       "qualityScore": 3
     },
     {
@@ -3003,17 +3008,6 @@
       "titleZh": "直播：观看《塞尔达传说》电影发布会！",
       "summaryZh": "预告片时间到，各位！经过漫长的等待后，任天堂终于通过一场Direct发布会揭开了其即将上映的《塞尔达传说》电影的神秘面纱。活动将于格林尼治标准时间下午2点/太平洋时间上午6点/东部时间上午9点开始……",
       "qualityScore": 3
-    },
-    {
-      "title": "任天堂《银河战士》新作新片公布！明年独占登陆NS2",
-      "link": "https://www.gamersky.com/news/202612/2277909.shtml",
-      "date": "2026-12-22T12:21:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 5
     },
     {
       "title": "World of Warcraft: Forever review",
@@ -9777,19 +9771,6 @@
       ],
       "titleZh": "《刺客信条：黑旗》重新同步的最终重大更新增加了期待已久的新游戏附加内容、新的噩梦难度等等",
       "summaryZh": "经过一段时间的沉寂和一些小更新后，育碧今天发布了《刺客信条：黑旗重新同步》的大型更新。这是游戏的最后一个主要补丁，其中包括一些",
-      "qualityScore": 5
-    },
-    {
-      "title": "Assassin's Creed Black Flag Resynced Final Major Content Update Coming This Week",
-      "link": "https://www.ign.com/articles/assassins-creed-black-flag-resynced-final-major-content-update-coming-this-week",
-      "date": "2026-10-26T20:43:26.000Z",
-      "summary": "Ubisoft has detailed Assassin's Creed Black Flag Resynced's final major content update, revealing a closer look at new game+, Nightmare difficulty, and more.",
-      "source": "IGN",
-      "companies": [
-        "ubisoft"
-      ],
-      "titleZh": "《刺客信条：黑旗》重新同步最终主要内容更新将于本周推出",
-      "summaryZh": "育碧详细介绍了《刺客信条：黑旗重新同步》的最终主要内容更新，详细介绍了新游戏+、噩梦难度等内容。",
       "qualityScore": 5
     }
   ]
