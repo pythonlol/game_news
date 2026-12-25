@@ -1,6 +1,408 @@
 {
-  "updatedAt": "2026-12-25T00:19:26.021Z",
+  "updatedAt": "2026-12-25T06:41:53.170Z",
   "items": [
+    {
+      "title": "CC2社长松山洋否认正在开发《电锯人》和《咒术回战》游戏",
+      "link": "https://www.3dmgame.com/news/202612/3964210.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "曝华纳蒙特利尔正开发《超人》游戏 故事发生在2025年电影之前",
+      "link": "https://www.3dmgame.com/news/202612/3964208.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "Saber称《星球大战：旧共和国武士 重制版》规模超出原团队能力",
+      "link": "https://www.3dmgame.com/news/202612/3964170.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "卡普空社长重申游戏创作应由人负责 包括角色设计和操作手感",
+      "link": "https://www.3dmgame.com/news/202612/3964207.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "capcom"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "SNK计划招聘约200人 主攻格斗游戏和《合金弹头》并拟重启老IP",
+      "link": "https://www.3dmgame.com/news/202612/3964206.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《最终幻想：共鸣》制作人解释采用回合制的原因：照顾不擅长动作游戏的玩家",
+      "link": "https://www.3dmgame.com/news/202612/3964205.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "squareenix"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《炽焰天穹》主线最终章定于2027年3月上线 麻枝准生前已完成结局前的主要剧情",
+      "link": "https://www.3dmgame.com/news/202612/3964203.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "格斗游戏《诸神之战》四折降至5.99美元 圣诞老人可免费选用",
+      "link": "https://www.3dmgame.com/news/202612/3964200.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "国产视觉小说《纸房子》将于2027年1月21日登陆Switch",
+      "link": "https://www.3dmgame.com/news/202612/3964199.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《上古卷轴OL》2027年第三赛季将重返冬堡 开发团队加大基础系统投入",
+      "link": "https://www.3dmgame.com/news/202612/3964195.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "Bungie称《命运2》恢复旧内容是为改善玩家体验并为未来做准备",
+      "link": "https://www.3dmgame.com/news/202612/3964193.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《欧洲卡车模拟2》《美国卡车模拟》力争2027年登陆PS5和Xbox Series",
+      "link": "https://www.3dmgame.com/news/202612/3964192.html",
+      "date": "2026-12-25T06:40:44.751Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "瀚海狂沙，双旦剪彩！《远征OL》12月25日争霸赛新区盛大开启！",
+      "link": "https://news.17173.com/content/12252026/141546202.shtml",
+      "date": "2026-12-25T06:15:46.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《生化9》DLC紧接8代结局！串联起两部作品",
+      "link": "https://www.gamersky.com/news/202612/2280021.shtml",
+      "date": "2026-12-25T05:57:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《神鬼寓言》允许玩家与所有NPC结婚，但离婚费用可能导致破产",
+      "link": "https://www.gcores.com/articles/223995",
+      "date": "2026-12-25T05:51:14.000Z",
+      "summary": "Playground Games 开发团队在接受 Game Informer 采访时透露，《神鬼寓言》允许玩家与所有 NPC 结婚，但接连离婚可能让玩家破产。 联合创始人兼总经理 Ralph Fulton 表示，一旦伴侣发现玩家不忠，就会提出离婚并拿走玩家一半的金币。他提醒玩家，维持多段婚姻要留意的不是道德问题，而是经济代价。 即便瞒过了伴侣，玩家也可能遇上麻烦。开发团队从《神鬼寓言2》的任务《B",
+      "source": "机核",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《给他爱6》暗藏圣诞活动？R星疑似放出预告",
+      "link": "https://www.gamersky.com/news/202612/2280019.shtml",
+      "date": "2026-12-25T05:40:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "taketwo"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《鬼泣》之父：我的新作能战胜《给他爱7》！",
+      "link": "https://www.gamersky.com/news/202612/2280016.shtml",
+      "date": "2026-12-25T05:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "capcom"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《红色沙漠》官方承认移植NS2难点：游戏太大了",
+      "link": "https://www.gamersky.com/news/202612/2280014.shtml",
+      "date": "2026-12-25T04:58:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "《无畏契约》中国区预选赛回顾：Any Questions Gaming 与 A Team 晋级",
+      "link": "https://news.17173.com/content/12252026/123758015.shtml",
+      "date": "2026-12-25T04:37:58.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "tencent"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《英雄联盟》新版本更吃配置了！最低配置或将提高",
+      "link": "https://www.gamersky.com/news/202612/2274684.shtml",
+      "date": "2026-12-25T04:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "tencent"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "奥斯卡影后杨紫琼加盟《燕云》，首次参演游戏BOSS！",
+      "link": "https://www.gamersky.com/news/202612/2280011.shtml",
+      "date": "2026-12-25T04:01:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "EDGE年度游戏大奖公布！任天堂获最佳发行商",
+      "link": "https://www.gamersky.com/news/202612/2279983.shtml",
+      "date": "2026-12-25T03:55:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《燕云十六声》二周年版本正式开启：初见重逢正当时",
+      "link": "https://www.gamersky.com/news/202612/2279980.shtml",
+      "date": "2026-12-25T03:50:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "netease"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《封神演义》全球首曝试玩！姜子牙徒弟挑战申公豹",
+      "link": "https://www.gamersky.com/news/202612/2279970.shtml",
+      "date": "2026-12-25T03:37:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《寄生前夜》精神续作！通过索尼批准 即将官宣发售日",
+      "link": "https://www.gamersky.com/news/202612/2279961.shtml",
+      "date": "2026-12-25T03:30:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "sony"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《生化危机9 周年版》实体版开预购！NS2还是钥匙卡",
+      "link": "https://www.gamersky.com/news/202612/2279941.shtml",
+      "date": "2026-12-25T03:09:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "capcom"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《魔域》羊年幻兽首曝！九州灵羊踏祥而来",
+      "link": "https://news.17173.com/content/12252026/110829535.shtml",
+      "date": "2026-12-25T03:08:29.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "劲舞团 × 奶龙联动福利炸场永久道具薅到爽！",
+      "link": "https://news.17173.com/content/12252026/105622326.shtml",
+      "date": "2026-12-25T02:56:22.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "界渊探秘！魔域口袋版山海异界持续爆料",
+      "link": "https://news.17173.com/content/12252026/105613638.shtml",
+      "date": "2026-12-25T02:56:13.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《征服》怀旧端内容持续爆料：经典回归，长线打磨",
+      "link": "https://news.17173.com/content/12252026/105604108.shtml",
+      "date": "2026-12-25T02:56:04.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "《英魂之刃》火舞歌灵“致爱丽丝”梦幻登场 冒险模式新版本正式上线！",
+      "link": "https://news.17173.com/content/12252026/105552093.shtml",
+      "date": "2026-12-25T02:55:52.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
+      "title": "「DRECOM CREATORS STUDIO」宣布 《独自游戏》试玩版今日于Steam上线!",
+      "link": "https://www.gamersky.com/news/202612/2279906.shtml",
+      "date": "2026-12-25T02:49:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "PS5新款手柄细节曝光！重大改款 可自行换电池",
+      "link": "https://www.gamersky.com/news/202612/2279890.shtml",
+      "date": "2026-12-25T02:33:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
+      "title": "成家班打造承影伞《逆水寒》手游12月25日跨年版本上线",
+      "link": "https://news.17173.com/content/12252026/101802509.shtml",
+      "date": "2026-12-25T02:18:02.000Z",
+      "summary": "",
+      "source": "17173",
+      "companies": [
+        "netease"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《塞尔达》电影林克演员是游戏铁粉！8岁就当云玩家",
+      "link": "https://www.gamersky.com/news/202612/2279817.shtml",
+      "date": "2026-12-25T02:12:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "五年磨一剑，《永劫无间》在广州办了场怎样的“武林大会”？",
+      "link": "https://www.gamersky.com/news/202612/2279874.shtml",
+      "date": "2026-12-25T01:57:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "netease"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "3D马里奥十年没续作！外媒：NS2急需一款新作撑场",
+      "link": "https://www.gamersky.com/news/202612/2279716.shtml",
+      "date": "2026-12-25T01:51:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "nintendo"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "《赛博朋克2077》要免费了？曝Epic第10款游戏线索",
+      "link": "https://www.gamersky.com/news/202612/2279679.shtml",
+      "date": "2026-12-25T01:35:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "cdprojekt"
+      ],
+      "qualityScore": 3
+    },
+    {
+      "title": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线",
+      "link": "https://www.gcores.com/articles/223977",
+      "date": "2026-12-25T01:25:00.000Z",
+      "summary": "《索尼克赛车 交叉世界》×《新世纪福音战士》联动将于1月13日上线。在本次联动中，不仅有“绫波零”与“式波·明日香·兰格雷”作为赛车手前来参战，以“第3新东京市”为主题的赛道和联动赛车也将亮相。官方表示，欢迎借此机会享受索尼克们与新世纪福音战士世界纵横交错的竞速体验。 据悉，赛季2将上线共计6款联动DLC，分别为“哥斯拉”“新世纪福音战士”“Virtual Sanrio Puroland”“世嘉乐",
+      "source": "机核",
+      "companies": [
+        "sony",
+        "sega"
+      ],
+      "qualityScore": 4
+    },
+    {
+      "title": "白金工作室暂停Project G.G.开发",
+      "link": "https://www.gcores.com/articles/223953",
+      "date": "2026-12-25T01:00:00.000Z",
+      "summary": "白金工作室在圆桌采访中透露， Project G.G. 的开发工作已被正式暂停，不过未来仍有可能重启。Project G.G.于2020年2月首次公布，约一年后就没有新消息。根据团队的介绍，本作原本为与《红侠乔伊》和《神奇101》主题相似的全新 IP。 白金工作室副总裁山根隆雄表示，团队并非已彻底放弃项目，但也没有推进的相关计划。社长稻叶敦志指出，项目此前仍按过时的流程开发。在大型项目上叠加多个新",
+      "source": "机核",
+      "companies": [],
+      "qualityScore": 5
+    },
+    {
+      "title": "《牧场物语来吧！风之繁华市集》销量突破一百万",
+      "link": "https://www.gcores.com/articles/223958",
+      "date": "2026-12-25T00:30:00.000Z",
+      "summary": "Marvelous Inc. 宣布，温馨生活游戏《牧场物语》系列最新作《牧场物语 来吧！风之繁华集市》全球累计出货量正式突破100万套。 《牧场物语 来吧！风之繁华集市》改编自2008年发售的《牧场物语 欢迎来到风之集市》（原名：牧場物語 ようこそ！風のバザールへ）。本作延续了原作中“亲手将牧场收获带到集市售卖”的经典乐趣，并在画面、角色与游戏体验上全面升级，打造焕然一新的“煦风镇”。玩家将在这片",
+      "source": "机核",
+      "companies": [],
+      "qualityScore": 4
+    },
     {
       "title": "Epic喜加一第九弹：免费领取JRPG《星之海：日落版》",
       "link": "https://www.3dmgame.com/news/202612/3964183.html",
@@ -596,6 +998,15 @@
       "qualityScore": 3
     },
     {
+      "title": "《洛奇英雄传》隐晦回应物理效果争议",
+      "link": "https://www.gamersky.com/news/202612/2279552.shtml",
+      "date": "2026-12-24T11:25:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
+    },
+    {
       "title": "多款游戏要告别PS平台！12月31日起下架或停服",
       "link": "https://www.gamersky.com/news/202612/2279540.shtml",
       "date": "2026-12-24T10:50:00.000Z",
@@ -697,6 +1108,15 @@
       "qualityScore": 4
     },
     {
+      "title": "Vol.279 午夜对决！萨拉马斯远征记",
+      "link": "https://www.gcores.com/radios/223988",
+      "date": "2026-12-24T09:40:00.000Z",
+      "summary": "狮王VS蝠王！决战于萨拉马斯征程的午夜深处！",
+      "source": "机核",
+      "companies": [],
+      "qualityScore": 4
+    },
+    {
       "title": "《红色沙漠》已疯狂更新65次！开发商有点后悔了",
       "link": "https://www.gamersky.com/news/202612/2279512.shtml",
       "date": "2026-12-24T09:35:00.000Z",
@@ -717,6 +1137,15 @@
       "titleZh": "任天堂将收购新子公司以加强其游戏开发能力。",
       "summaryZh": "PUXtreme。任天堂宣布计划从Morpho Inc.手中收购PUX Corporation的更多股份，使其正式成为子公司。没听说过PUX Corporation？别担心。这两家……",
       "qualityScore": 4
+    },
+    {
+      "title": "《给他爱6》没动力通关！玩家吐槽太平庸 再也不预购",
+      "link": "https://www.gamersky.com/news/202612/2279428.shtml",
+      "date": "2026-12-24T08:47:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [],
+      "qualityScore": 3
     },
     {
       "title": "KK 世纪经典电竞嘉年华今日开票！专属怀旧玩家的老友聚会！",
@@ -1689,15 +2118,6 @@
       "qualityScore": 4
     },
     {
-      "title": "PG Connects伦敦站将于2027年1月举行 公布三大专题",
-      "link": "https://www.3dmgame.com/news/202612/3964076.html",
-      "date": "2026-12-23T15:12:36.722Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "北濑佳范称《最终幻想7：重制版》从一开始就按三部曲构思",
       "link": "https://www.3dmgame.com/news/202612/3964074.html",
       "date": "2026-12-23T15:12:36.722Z",
@@ -1720,33 +2140,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《独自游戏》Steam试玩版上线 较展会版新增剧情和新手模式",
-      "link": "https://www.3dmgame.com/news/202612/3964071.html",
-      "date": "2026-12-23T15:12:36.722Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "V更新Proton Experimental 修复Steam Frame游戏问题及《地铁：归来》卡顿",
-      "link": "https://www.3dmgame.com/news/202612/3964070.html",
-      "date": "2026-12-23T15:12:36.722Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "玩家耗时7个月将Xbox Series S改成掌机 保留原版Xbox系统",
-      "link": "https://www.3dmgame.com/news/202612/3964066.html",
-      "date": "2026-12-23T15:12:36.722Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
       "title": "IW称《使命召唤：现代战争4》完结141特遣队故事，系列仍有望延续",
       "link": "https://www.3dmgame.com/news/202612/3964063.html",
       "date": "2026-12-23T15:12:36.722Z",
@@ -1755,15 +2148,6 @@
       "companies": [
         "activision"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "初代重制版《闪电十一人 RE》宣布延期 新发售时间尚未确定",
-      "link": "https://www.3dmgame.com/news/202612/3964061.html",
-      "date": "2026-12-23T15:12:36.722Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [],
       "qualityScore": 4
     },
     {
@@ -1776,33 +2160,6 @@
         "nintendo"
       ],
       "qualityScore": 5
-    },
-    {
-      "title": "《影之刃零》新活动票价最低仅180！还能见梁其伟",
-      "link": "https://www.gamersky.com/news/202612/2278771.shtml",
-      "date": "2026-12-23T14:48:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 3
-    },
-    {
-      "title": "PS5主机端独占！韩国二次元动作新游新消息来了",
-      "link": "https://www.gamersky.com/news/202612/2278768.shtml",
-      "date": "2026-12-23T14:36:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《赤痕》新作曝新图！《恶魔城》画风回来了",
-      "link": "https://www.gamersky.com/news/202612/2278767.shtml",
-      "date": "2026-12-23T14:32:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
     },
     {
       "title": "卡普空《大神》新消息官宣！喜庆系列20周年",
@@ -1825,15 +2182,6 @@
         "sony"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "Cliff Bleszinski将开发者使用AI比作好莱坞与奥兹匹克",
-      "link": "https://news.17173.com/content/12232026/221155185.shtml",
-      "date": "2026-12-23T14:11:55.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 3
     },
     {
       "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
@@ -1873,62 +2221,6 @@
       "qualityScore": 5
     },
     {
-      "title": "法老控《轨迹》新作情报曝光！有望系列规模最大作品",
-      "link": "https://www.gamersky.com/news/202612/2278744.shtml",
-      "date": "2026-12-23T13:24:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "《伊苏》新作正式确认开发！法老控多款新作计划曝光",
-      "link": "https://www.gamersky.com/news/202612/2278730.shtml",
-      "date": "2026-12-23T13:12:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "核心成员相继离职后，白金工作室社长表示“并无遗憾”，并确认 Project GG 已搁置。",
-      "link": "https://news.17173.com/content/12232026/210716687.shtml",
-      "date": "2026-12-23T13:07:16.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "AfterZero: The Last Drive ‘Old Grizzly’ gameplay trailer, screenshots",
-      "link": "https://www.gematsu.com/2026/12/afterzero-the-last-drive-old-grizzly-gameplay-trailer-screenshots",
-      "date": "2026-12-23T13:00:36.000Z",
-      "summary": "3DClouds has released a new gameplay trailer and screenshots for story-driven single-player driving survival adventure …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "AfterZero: The Last Drive“老灰熊”游戏预告片及截图",
-      "summaryZh": "3DClouds发布了这款以剧情为导向的单人驾驶生存冒险游戏的新预告片和截图……",
-      "qualityScore": 4
-    },
-    {
-      "title": "游戏帝国S3 Vol.2丨虚拟世界（中）",
-      "link": "https://www.gcores.com/radios/221882",
-      "date": "2026-12-23T13:00:00.000Z",
-      "summary": "本期时间轴制作：阿机Adji 在互联网尚未普及的年代，曾经有过数以千计的、完全由文字构成的虚拟世界。这些MUD沿着已有的源代码开枝散叶，形成了完全不同的，根本意义上的设计取舍，背后是对于“乐趣”二字内涵的分歧。 这期《游戏帝国》，我们聊聊网络游戏1978-1995年间的探索，以及它们曾经寄托过的那些远超电子游戏所能承载的愿望。",
-      "source": "机核",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "《影之刃零》实体盘明年发售！老外已经开始催DLC了",
-      "link": "https://www.gamersky.com/news/202612/2278724.shtml",
-      "date": "2026-12-23T12:54:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
       "title": "《巫师4》官方提前揭露重要剧情！世界对撞 希里做出选择",
       "link": "https://www.gamersky.com/news/202612/2278720.shtml",
       "date": "2026-12-23T12:44:00.000Z",
@@ -1949,139 +2241,6 @@
         "cdprojekt"
       ],
       "qualityScore": 3
-    },
-    {
-      "title": "Level-5's Inazuma Eleven Remake Has Been Delayed",
-      "link": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
-      "date": "2026-12-23T12:30:00.000Z",
-      "summary": "Not making its 2026 window? What a surprise! In perhaps the least surprising bit of news of the year, Level-5 has rolled out yet another delay message, this time for the upcoming Inazuma Eleven RE . T",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "Level-5的《闪电十一人》重制版已被推迟",
-      "summaryZh": "没能在2026年如期推出？这并不意外！作为今年最不令人惊讶的消息之一，Level-5再次宣布延期，这次是针对即将推出的《闪电十一人RE》。T",
-      "qualityScore": 4
-    },
-    {
-      "title": "US Federal Trade Commission sues Roblox for putting children at risk of online sexual predation",
-      "link": "https://www.eurogamer.net/ftc-sues-roblox-for-putting-children-at-risk-of-online-predators",
-      "date": "2026-12-23T12:21:00.000Z",
-      "summary": "The US Federal Trade Commission (FTC), alongside the American states of Utah and Pennsylvania, are suing the Roblox Corporation for putting children at risk of online sexual predation, as well as dece",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "美国联邦贸易委员会起诉Roblox，称其使儿童面临网络性侵风险",
-      "summaryZh": "美国联邦贸易委员会（FTC）与犹他州和宾夕法尼亚州联合起诉Roblox公司，指控其使儿童面临网络性侵风险，并涉嫌欺骗",
-      "qualityScore": 5
-    },
-    {
-      "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
-      "link": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
-      "date": "2026-12-23T12:00:30.000Z",
-      "summary": "Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "《黎明行者之血》那充满动荡又错综复杂的吸血鬼世界，使其成为2026年最具可塑性的角色扮演游戏之一",
-      "summaryZh": "天哪。又是吸血鬼？而且这一次你亲自感受到了渴望：对滚烫甘甜血液的渴求，其强度只比你想去接父母回家时的急切稍逊一筹——他们原本计划好的",
-      "qualityScore": 4
-    },
-    {
-      "title": "科乐美经典《黄金鹰之剑》官宣回归！登陆PS5等主机",
-      "link": "https://www.gamersky.com/news/202612/2278704.shtml",
-      "date": "2026-12-23T11:56:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "Mortal Shell 2, one of the most brutal Soulslikes, reaches an \"incredibly rewarding\" sales milestone",
-      "link": "https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027",
-      "date": "2026-12-23T11:36:40.000Z",
-      "summary": "Brutal action RPG Mortal Shell 2 has surpassed 1 million copies sold, publisher Playstack has announced. The game, released in August on PC, PS5 and Xbox Series X/S, achieved the sales milestone in fo",
-      "source": "Eurogamer",
-      "companies": [],
-      "titleZh": "最为残酷的魂系游戏之一《Mortal Shell 2》达成“极其丰厚”的销量里程碑",
-      "summaryZh": "残酷动作RPG《Mortal Shell 2》已突破百万份销量，发行商Playstack宣布。这款游戏于八月登陆PC、PS5和Xbox Series X/S平台，仅用四个月便实现了这一销售目标",
-      "qualityScore": 4
-    },
-    {
-      "title": "小高和刚完全新作曝光！日式克苏鲁风格 全新IP",
-      "link": "https://www.gamersky.com/news/202612/2278695.shtml",
-      "date": "2026-12-23T11:20:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
-      "link": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-      "date": "2026-12-23T11:17:20.000Z",
-      "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal bo",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "《空洞骑士：丝之歌》的下一次扩展“钢铁杀手”中，黄蜂被神秘刺客追杀。",
-      "summaryZh": "《空洞骑士：丝之歌》刚刚在最近推出的、相当有趣的“悲伤之海”扩展中稍作停留，但开发商Team Cherry又公布了下一个扩展：“钢铁杀手”。承诺带来“致命的…",
-      "qualityScore": 4
-    },
-    {
-      "title": "《空洞骑士：丝之歌》公布全新免费DLC Steelslayer，以刺客Sharpe为核心内容",
-      "link": "https://news.17173.com/content/12232026/191136623.shtml",
-      "date": "2026-12-23T11:11:36.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 5
-    },
-    {
-      "title": "《Sekiro》“不败”动画制作人就电影传闻误导粉丝一事致歉",
-      "link": "https://news.17173.com/content/12232026/191100769.shtml",
-      "date": "2026-12-23T11:11:00.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "HARUKA: Beyond the Stars delayed to 2027, crowdfunding campaign announced",
-      "link": "https://www.gematsu.com/2026/12/haruka-beyond-the-stars-delayed-to-2027-crowdfunding-campaign-announced",
-      "date": "2026-12-23T11:00:14.000Z",
-      "summary": "Publisher PLAYISM and developer atelier mimina have delayed science-fiction juvenile action RPG HARUKA: Beyond the …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "《HARUKA：超越星辰》延期至2027年，众筹活动宣布启动",
-      "summaryZh": "发行商PLAYISM与开发商atelier mimina将科幻少年动作RPG《HARUKA：超越星辰》的发售时间推迟到了…",
-      "qualityScore": 5
-    },
-    {
-      "title": "《异于天堂》PS5预购销量卖爆！608港币豪华版登顶",
-      "link": "https://www.gamersky.com/news/202612/2278677.shtml",
-      "date": "2026-12-23T10:40:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [],
-      "qualityScore": 4
-    },
-    {
-      "title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
-      "link": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
-      "date": "2026-12-23T10:30:00.000Z",
-      "summary": "Project G.G. A No-No. A new interview with key executives at PlatinumGames reveals that the company has halted development on the mysterious Project G.G . This shouldn't come as a surprise considering",
-      "source": "Nintendo Life",
-      "companies": [],
-      "titleZh": "毫不意外，白金工作室已暂停Project G.G.的开发",
-      "summaryZh": "Project G.G.不再继续。白金工作室几位高管的新采访透露，公司已经叫停了神秘项目Project G.G.的开发。考虑到……这并不令人意外。",
-      "qualityScore": 5
-    },
-    {
-      "title": "Holy Horror Mansion Cross-Media Presentation postponed to 2027",
-      "link": "https://www.gematsu.com/2026/12/holy-horror-mansion-cross-media-presentation-postponed-to-2027",
-      "date": "2026-12-23T10:20:25.000Z",
-      "summary": "LEVEL-5 has postponed its Holy Horror Mansion Cross-Media Presentation, originally scheduled for 2026, to 2027. …",
-      "source": "Gematsu",
-      "companies": [],
-      "titleZh": "《圣魔大战》跨媒体发布会推迟至2027年",
-      "summaryZh": "LEVEL-5将其原定于2026年的《圣魔大战》跨媒体发布会推迟到了2027年。…",
-      "qualityScore": 4
     },
     {
       "title": "PS6定价逼近高端PC？索尼定价多少你才愿意买？",
@@ -3851,19 +4010,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Pokémon Champions Producer Outlines Plans For Future Game Updates",
-      "link": "https://www.nintendolife.com/news/2026/12/pokemon-champions-producer-outlines-plans-for-future-game-updates",
-      "date": "2026-12-20T09:05:00.000Z",
-      "summary": "Version 1.3.0 launched earlier this month. The free-to-play competitive battle game Pokémon Champions got a major update earlier this month. It bumped the title up to Version 1.3.0 and added more Poké",
-      "source": "Nintendo Life",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "《宝可梦冠军》制作人概述未来游戏更新计划",
-      "summaryZh": "本月早些时候推出了1.3.0版本。这款免费竞技对战游戏《宝可梦冠军》于本月初迎来了重大更新，将版本升级至1.3.0，并新增了更多宝可梦……",
-      "qualityScore": 4
-    },
-    {
       "title": "KRÜ签下Darker、Shyy、benG、raised和david，组建全新无畏契约五人阵容",
       "link": "https://news.17173.com/content/12202026/164129697.shtml",
       "date": "2026-12-20T08:41:29.000Z",
@@ -3873,20 +4019,6 @@
         "tencent"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "Gallery: Here's Another Look At The Duskbloods Limited Edition Switch 2",
-      "link": "https://www.nintendolife.com/news/2026/12/gallery-heres-another-look-at-the-duskbloods-limited-edition-switch-2",
-      "date": "2026-12-20T08:00:00.000Z",
-      "summary": "Releasing next March. Last week, Nintendo and FromSoftware unveiled a \"limited edition\" Switch 2 console, which will release alongside The Duskbloods on 18th March 2027 . If you haven't already seen i",
-      "source": "Nintendo Life",
-      "companies": [
-        "nintendo",
-        "bandai"
-      ],
-      "titleZh": "图集：再来一览限量版《暮血》Switch 2主机",
-      "summaryZh": "将于明年3月发售。上周，任天堂和FromSoftware公布了一款“限量版”Switch 2主机，它将与《暮血》一同于2027年3月18日上市。如果你还没看过的话……",
-      "qualityScore": 5
     },
     {
       "title": "《战神：劳菲》领跑2027年PS5预购榜 国产GTA冲上前十",
@@ -4041,19 +4173,6 @@
       "companies": [
         "taketwo"
       ],
-      "qualityScore": 4
-    },
-    {
-      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
-      "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "date": "2026-12-19T18:54:00.000Z",
-      "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest era of graphics belongs to the Nintendo 3DS. This is",
-      "source": "Rock Paper Shotgun",
-      "companies": [
-        "nintendo"
-      ],
-      "titleZh": "《月刃：深渊女神》是一款带有3DS风格的银河战士恶魔城类游戏，背景设定在一个被隐藏在一道关闭了两万年的门后的空心地球中。",
-      "summaryZh": "我要跟大家分享一个观点，请大家保持平常心，好吗？好的，谢谢。我认为，在PS2之外，图形表现最好的时代属于任天堂3DS。这就是",
       "qualityScore": 4
     },
     {
@@ -5868,19 +5987,6 @@
       "qualityScore": 3
     },
     {
-      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
-      "link": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
-      "date": "2026-12-16T22:31:16.000Z",
-      "summary": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily’s evil schemes in his fight for everlasting peace. On December 17, the Blue Bomber celebrates ",
-      "source": "PlayStation Blog",
-      "companies": [
-        "sony"
-      ],
-      "titleZh": "《洛克人：双重覆盖》将于 4 月 23 日登陆 PS5 和 PS4。",
-      "summaryZh": "近四十年来，洛克人在对抗邪恶博士威利的阴谋、追求永恒和平的道路上，不断跳跃穿过 Boss 房间、击败机器人。12 月 17 日，这位蓝色炸弹人将迎来…",
-      "qualityScore": 4
-    },
-    {
       "title": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
       "link": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
       "date": "2026-12-16T22:30:00.000Z",
@@ -6124,17 +6230,6 @@
       "qualityScore": 5
     },
     {
-      "title": "索尼官宣新口号：想玩漫威游戏 就选PS5！",
-      "link": "https://www.gamersky.com/news/202612/2270253.shtml",
-      "date": "2026-12-16T12:32:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "sony"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
       "link": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
       "date": "2026-12-16T12:13:09.000Z",
@@ -6263,17 +6358,6 @@
       "source": "3DM游戏网",
       "companies": [
         "sega"
-      ],
-      "qualityScore": 4
-    },
-    {
-      "title": "《巫师4》开发商回应Switch 2版：现在谈能否推出还为时尚早",
-      "link": "https://www.3dmgame.com/news/202612/3963405.html",
-      "date": "2026-12-16T03:51:39.336Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "cdprojekt"
       ],
       "qualityScore": 4
     },
@@ -7032,19 +7116,6 @@
       "qualityScore": 5
     },
     {
-      "title": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games",
-      "link": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games",
-      "date": "2026-12-11T12:00:00.000Z",
-      "summary": "A new animated anthology. Capcom has revealed Resident Evil Fragments , a new animated anthology that tells stories based on the first nine mainline games. Just so you're not confused, that doesn't me",
-      "source": "Nintendo Life",
-      "companies": [
-        "capcom"
-      ],
-      "titleZh": "《生化危机：碎片》讲述了前九部主线游戏中的故事。",
-      "summaryZh": "一部新的动画短篇集。卡普空公布了《生化危机：碎片》，这是一部基于前九部主线游戏改编的新动画短篇集。为了避免大家混淆，这并不意味着……",
-      "qualityScore": 3
-    },
-    {
       "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
       "link": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
       "date": "2026-12-11T09:00:00.000Z",
@@ -7068,32 +7139,6 @@
       ],
       "titleZh": "经过24年以及对游戏可能被取消的担忧， 《辛普森一家：逃出虚拟世界》的重制版终于由动视旗下的《古惑狼赛车》工作室推出。",
       "summaryZh": "网络上呼声最高的重制/重置/复活项目终于成真。 动视在昨晚的TGA颁奖典礼上宣布将推出《辛普森一家：逃出虚拟世界》的“现代版本”。 了解更多",
-      "qualityScore": 5
-    },
-    {
-      "title": "Mega Man Anniversary Special broadcast set for December 16",
-      "link": "https://www.gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16",
-      "date": "2026-12-11T04:32:12.000Z",
-      "summary": "Capcom will host a Mega Man Anniversary Special broadcast celebrating Mega Man‘s 39th anniversary on …",
-      "source": "Gematsu",
-      "companies": [
-        "capcom"
-      ],
-      "titleZh": "Mega Man周年特别直播定于12月16日播出",
-      "summaryZh": "卡普空将于……举办Mega Man周年特别直播，庆祝Mega Man问世39周年。",
-      "qualityScore": 4
-    },
-    {
-      "title": "Ace Attorney: Next Chapter announced for PS5, Xbox Series, Switch 2, and PC",
-      "link": "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
-      "date": "2026-12-11T04:04:51.000Z",
-      "summary": "Capcom has announced Ace Attorney: Next Chapter for PlayStation 5, Xbox Series, Switch 2, and …",
-      "source": "Gematsu",
-      "companies": [
-        "capcom"
-      ],
-      "titleZh": "《逆转裁判：下一章》宣布登陆PS5、Xbox Series、Switch 2和PC",
-      "summaryZh": "卡普空宣布《逆转裁判：下一章》将登陆PlayStation 5、Xbox Series、Switch 2和……",
       "qualityScore": 5
     },
     {
@@ -8954,28 +8999,6 @@
       "qualityScore": 4
     },
     {
-      "title": "热点预告：《英雄联盟》S16全球总决赛即将展开！《GTA6》将于11月10日开始预载 GTA6",
-      "link": "https://news.17173.com/content/11092026/094846210.shtml",
-      "date": "2026-11-09T09:48:46.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "tencent"
-      ],
-      "qualityScore": 5
-    },
-    {
-      "title": "《英雄联盟》2026全球总决赛BLG以3:1击败T1晋级决赛",
-      "link": "https://www.3dmgame.com/news/202611/3959365.html",
-      "date": "2026-11-09T07:36:39.547Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "tencent"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "Petit Planet, aka HoYoverse's Take on Animal Crossing, Is Packed With Charm and Attention to Detail | IGN Preview",
       "link": "https://www.ign.com/articles/petit-planet-aka-hoyoverses-take-on-animal-crossing-is-packed-with-charm-and-attention-to-detail-ign-preview",
       "date": "2026-11-09T01:00:00.000Z",
@@ -9568,28 +9591,6 @@
       "qualityScore": 3
     },
     {
-      "title": "第五人格IVL：MRC_BaiLu关键四抓扳平比分，助力队伍击败强敌！",
-      "link": "https://news.17173.com/content/11022026/094736617.shtml",
-      "date": "2026-11-02T09:47:36.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "netease"
-      ],
-      "qualityScore": 3
-    },
-    {
-      "title": "第五人格IVL：成都Wolves求生者默契配合拿下四跑，助队伍获胜！",
-      "link": "https://news.17173.com/content/11022026/094534350.shtml",
-      "date": "2026-11-02T09:45:34.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "netease"
-      ],
-      "qualityScore": 3
-    },
-    {
       "title": "热游情报：我来打叶问！《影之刃零》正式发售在线峰值超77万！米哈游《星布谷地》公测定档 影之刃零 - 星布谷地 - 怪物猎人：旅人",
       "link": "https://news.17173.com/content/11022026/084223703.shtml",
       "date": "2026-11-02T08:42:23.000Z",
@@ -9600,17 +9601,6 @@
         "capcom"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "名越稔洋工作室现已正式解散",
-      "link": "https://www.gcores.com/articles/221810",
-      "date": "2026-11-02T07:37:29.000Z",
-      "summary": "日本政府官报《官报》的公告显示，名越稔洋工作室已于10月31日通过股东会决议正式解散。此前，已资助名越工作室5年的网易在 得知还需要70亿日元（约合3亿人民币）才能完成游戏后 ，决定停止对游戏的投资。 2025年12月，名越工作室公布了以歌舞伎町为背景的动作冒险游戏《龙帮》，由由亚洲动作巨星马东锡饰演的 Shin Ji-seong 担任主角，他是以歌舞伎町为据点的韩国黑帮干部。随着他不断探索新宿街",
-      "source": "机核",
-      "companies": [
-        "netease"
-      ],
-      "qualityScore": 5
     },
     {
       "title": "EA叫停《模拟人生》“莲花项目”开发",
