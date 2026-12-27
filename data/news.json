@@ -1,6 +1,534 @@
 {
-  "updatedAt": "2026-12-27T05:39:24.280Z",
+  "updatedAt": "2026-12-27T12:06:18.269Z",
   "items": [
+    {
+      "title": "铁拳制作人谈2026艰难处境 透露系列外多款新作",
+      "link": "https://www.3dmgame.com/news/202612/3964291.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "bandai"
+      ]
+    },
+    {
+      "title": "三上真司旗下Unbound工作室 首款游戏确认2027年发售",
+      "link": "https://www.3dmgame.com/news/202612/3964290.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": []
+    },
+    {
+      "title": "Valve推出Steamworks快速身份验证 审核时长从数月缩至分钟",
+      "link": "https://www.3dmgame.com/news/202612/3964288.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": [
+        "valve"
+      ]
+    },
+    {
+      "title": "《给他爱6》补丁新增隐藏设置 可降低画面暗角",
+      "link": "https://www.3dmgame.com/news/202612/3964287.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": []
+    },
+    {
+      "title": "白金社长称核心人员离职无悔 确认GG项目搁置",
+      "link": "https://www.3dmgame.com/news/202612/3964286.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": []
+    },
+    {
+      "title": "《辛普森：横冲直撞》确认回归 重制版形式引热议",
+      "link": "https://www.3dmgame.com/news/202612/3964285.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": []
+    },
+    {
+      "title": "语音化身私人司机 女司机实测特斯拉FSD V15.2自主归家",
+      "link": "https://www.3dmgame.com/news/202612/3964284.html",
+      "date": "2026-12-27T12:06:04.233Z",
+      "summary": "",
+      "source": "3DM游戏网",
+      "companies": []
+    },
+    {
+      "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
+      "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+      "date": "2026-12-27T12:00:00.000Z",
+      "summary": "Wooting pushed its gaming keyboard dominance to the next level this year.",
+      "source": "PC Gamer",
+      "companies": []
+    },
+    {
+      "title": "Community: Which Switch 2 Games Are You Wishlisting For 2027?",
+      "link": "https://www.nintendolife.com/features/community-which-switch-2-games-are-you-wishlisting-for-2027",
+      "date": "2026-12-27T12:00:00.000Z",
+      "summary": "Twenty-twenty-heaven. As 2026 draws to a close, it's time to look ahead to the coming year. We've got months' worth of last year's games still to enjoy, but 2027 isn't giving us much of a breather, wi",
+      "source": "Nintendo Life",
+      "companies": []
+    },
+    {
+      "title": "肉感女孩如何上传照片 不要亲吻陌生女性的囧图",
+      "link": "https://www.gamersky.com/news/202612/2280895.shtml",
+      "date": "2026-12-27T11:34:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "给他爱6害惨利物浦！当家球星自游戏发售后没进过球",
+      "link": "https://www.gamersky.com/news/202612/2280894.shtml",
+      "date": "2026-12-27T11:26:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "炸裂！给他爱6民间PC版加载时间暴降67%：仅需12秒",
+      "link": "https://www.gamersky.com/news/202612/2280892.shtml",
+      "date": "2026-12-27T11:16:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "博主批R星封杀给他爱6民间PC移植:不会再花一分钱！",
+      "link": "https://www.gamersky.com/news/202612/2280884.shtml",
+      "date": "2026-12-27T11:11:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "taketwo"
+      ]
+    },
+    {
+      "title": "全女队挑战男队开局就内讧致输 男女电竞差距究竟在哪",
+      "link": "https://www.gamersky.com/news/202612/2280880.shtml",
+      "date": "2026-12-27T10:40:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "iPhone 16 Pro充电自燃，苹果赔了台18 Pro",
+      "link": "https://www.gamersky.com/news/202612/2280625.shtml",
+      "date": "2026-12-27T10:37:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "网传给他爱6盗版看不起R星：帧数比我高我吃屎",
+      "link": "https://www.gamersky.com/news/202612/2280843.shtml",
+      "date": "2026-12-27T10:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "taketwo"
+      ]
+    },
+    {
+      "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "link": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "date": "2026-12-27T10:00:00.000Z",
+      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Sherif has perhaps the fight",
+      "source": "Eurogamer",
+      "companies": []
+    },
+    {
+      "title": "The third RPS Christmas Cracker 2026",
+      "link": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+      "date": "2026-12-27T10:00:00.000Z",
+      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced ga",
+      "source": "Rock Paper Shotgun",
+      "companies": []
+    },
+    {
+      "title": "Poll: Which Nintendo 2026 Box Art Is The Best?",
+      "link": "https://www.nintendolife.com/features/poll-which-nintendo-2026-box-art-is-the-best",
+      "date": "2026-12-27T10:00:00.000Z",
+      "summary": "Year in review. We have reached the final Box Art Brawl of 2026, and we have a special edition to finish. Before we get to that, however, let's recap what happened last time . It was Mega Man 5 that w",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ]
+    },
+    {
+      "title": "《科隆在场》先导预告：大环境变了，好游戏该怎么做？",
+      "link": "https://www.gcores.com/videos/224067",
+      "date": "2026-12-27T10:00:00.000Z",
+      "summary": "2026年，我们玩到了不少令人惊喜的游戏，却也频频听到裁员、工作室关停的消息。在这个充满不确定性的时代，身处一线的创作者们究竟在思考什么？ 2026年8月，机核团队带着这个问题走进德国科隆游戏展，以及同期由腾讯举办的 Worlds of Play 游戏艺术展，记录下了Remedy、Mundfish、GGG以及《影之刃零》《三角洲行动》《鸣潮》等海内外研发团队的真实对话。 从独树一帜的美术表达、玩法",
+      "source": "机核",
+      "companies": [
+        "tencent"
+      ]
+    },
+    {
+      "title": "《鬼武者》获外媒年度第十！《影之刃零》排名第七",
+      "link": "https://www.gamersky.com/news/202612/2280833.shtml",
+      "date": "2026-12-27T09:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《艾尔登法环》登顶Steam销量榜！发售多年依旧能打",
+      "link": "https://www.gamersky.com/news/202612/2280832.shtml",
+      "date": "2026-12-27T09:15:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "bandai"
+      ]
+    },
+    {
+      "title": "忍者组新作确认！玩家喊话",
+      "link": "https://www.gamersky.com/news/202612/2280831.shtml",
+      "date": "2026-12-27T09:14:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "父亲让年仅10岁的女儿玩《给他爱6》！你能接受吗",
+      "link": "https://www.gamersky.com/news/202612/2280827.shtml",
+      "date": "2026-12-27T09:01:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "007 First Light Reaffirms IO Interactive Is The Best In The Business At One Very Particular Thing",
+      "link": "https://www.gamespot.com/articles/007-first-light-reaffirms-io-interactive-is-the-best-in-the-business-at-one-very-particular-thing/",
+      "date": "2026-12-27T09:00:00.000Z",
+      "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Over the last 60 years, James Bond on-screen has been known for ",
+      "source": "GameSpot",
+      "companies": []
+    },
+    {
+      "title": "初代《现代战争3》焕然一新！光追加持还支持DLSS5",
+      "link": "https://www.gamersky.com/news/202612/2280819.shtml",
+      "date": "2026-12-27T08:52:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《红色沙漠》剧情引玩家不满 官方大改！回应来了",
+      "link": "https://www.gamersky.com/news/202612/2280818.shtml",
+      "date": "2026-12-27T08:51:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《黑客帝国》民间重制版发布！可达60帧 支持帧生成",
+      "link": "https://www.gamersky.com/news/202612/2280816.shtml",
+      "date": "2026-12-27T08:51:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "苍井空亲自确认自己的身材",
+      "link": "https://www.gamersky.com/news/202612/2280814.shtml",
+      "date": "2026-12-27T08:42:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "小明剑魔告前房管一审败诉 为何喊他“明狗”不算侮辱？",
+      "link": "https://www.gamersky.com/news/202612/2280824.shtml",
+      "date": "2026-12-27T08:27:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "假如G胖离世后Steam还能保持原样吗?玩家担忧引热议",
+      "link": "https://www.gamersky.com/news/202612/2280812.shtml",
+      "date": "2026-12-27T08:26:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "30多岁离婚两次 但还好有游戏相伴！",
+      "link": "https://www.gamersky.com/news/202612/2280813.shtml",
+      "date": "2026-12-27T08:26:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "通关黑魂|法环后挑战怪猎！惨遭黑龙打破防 竟这么难?",
+      "link": "https://www.gamersky.com/news/202612/2280811.shtml",
+      "date": "2026-12-27T08:23:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "bandai"
+      ]
+    },
+    {
+      "title": "黑丝高跟鞋实时物理模拟展示",
+      "link": "https://www.gamersky.com/news/202612/2280810.shtml",
+      "date": "2026-12-27T08:22:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《神秘海域3》四大民间PC版对比！能跑4K 120帧",
+      "link": "https://www.gamersky.com/news/202612/2280808.shtml",
+      "date": "2026-12-27T08:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "没实体盘谁还买？玩家预测PS6国内销量将暴跌",
+      "link": "https://www.gamersky.com/news/202612/2280807.shtml",
+      "date": "2026-12-27T08:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "被妈妈送《给他爱6》但无激活码！商家还是惯犯",
+      "link": "https://www.gamersky.com/news/202612/2280806.shtml",
+      "date": "2026-12-27T08:08:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "知名说唱歌手喝大了？放豪言要做类《给他爱6》大作",
+      "link": "https://www.gamersky.com/news/202612/2280805.shtml",
+      "date": "2026-12-27T08:05:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "小狗挣脱牵引绳被碾死登顶热搜！主人称赔钱意义不大",
+      "link": "https://www.gamersky.com/news/202612/2280797.shtml",
+      "date": "2026-12-27T07:57:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "36岁百万粉丝网红突发心梗去世！身体早有预警",
+      "link": "https://www.gamersky.com/news/202612/2280800.shtml",
+      "date": "2026-12-27T07:57:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《影之刃零》获外媒年度第7！玩家不服：至少进前三",
+      "link": "https://www.gamersky.com/news/202612/2280798.shtml",
+      "date": "2026-12-27T07:57:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "39岁香港小姐亚军张秀文嫁入豪门五年宣布怀孕！晒照",
+      "link": "https://www.gamersky.com/news/202612/2280794.shtml",
+      "date": "2026-12-27T07:56:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《影之刃零》沐小葵脸模COS自己 一露面就被鬼差围住了",
+      "link": "https://www.gamersky.com/news/202612/2280823.shtml",
+      "date": "2026-12-27T07:55:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "分析师：索尼或亏本卖PS6！避免首发太贵吓跑玩家",
+      "link": "https://www.gamersky.com/news/202612/2280790.shtml",
+      "date": "2026-12-27T07:51:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "sony"
+      ]
+    },
+    {
+      "title": "《给他爱6》跑步机/单车真能100分！堪比逃脱5星通缉",
+      "link": "https://www.gamersky.com/news/202612/2280785.shtml",
+      "date": "2026-12-27T07:43:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《哈利·波特》卢修斯神似威斯克！网友：这下波特惨了",
+      "link": "https://www.gamersky.com/news/202612/2280779.shtml",
+      "date": "2026-12-27T07:35:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "一根烟赚1000W鬼屋，吓死人但天天爆满，爽到昏厥《鬼屋大亨》即将发售",
+      "link": "https://www.gamersky.com/news/202612/2280783.shtml",
+      "date": "2026-12-27T07:14:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《血源诅咒》路径追踪Mod发布！PC版画质再升级",
+      "link": "https://www.gamersky.com/news/202612/2280733.shtml",
+      "date": "2026-12-27T07:08:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "塔图姆想继续饰演牌皇！知道自己老了 但还是想演",
+      "link": "https://www.gamersky.com/news/202612/2280729.shtml",
+      "date": "2026-12-27T07:05:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "Lisa圣诞写真美照！",
+      "link": "https://www.gamersky.com/news/202612/2280728.shtml",
+      "date": "2026-12-27T07:02:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "Marvel Rivals Switch 2 Accessory Pack Supposedly Spotted In Stores",
+      "link": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+      "date": "2026-12-27T07:00:00.000Z",
+      "summary": "We're ready for the game now. The free-to-play team-based multiplayer title Marvel Rivals has apparently been in the works for the Switch 2 for some time now, but there's been no official updates sinc",
+      "source": "Nintendo Life",
+      "companies": [
+        "netease"
+      ]
+    },
+    {
+      "title": "剧版《哈利波特》伏地魔演员曝光！真容长这样",
+      "link": "https://www.gamersky.com/news/202612/2280727.shtml",
+      "date": "2026-12-27T06:58:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "曝PS独占超英新作来了！失眠组操刀：2027年底发售",
+      "link": "https://www.gamersky.com/news/202612/2280724.shtml",
+      "date": "2026-12-27T06:45:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "又一《给他爱6》PC项目崛起 RTX5090跑出4K近60帧",
+      "link": "https://www.gamersky.com/news/202612/2280723.shtml",
+      "date": "2026-12-27T06:43:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "全新模拟器！诱人款式随便换 还能涂美甲",
+      "link": "https://www.gamersky.com/news/202612/2280721.shtml",
+      "date": "2026-12-27T06:39:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "挑眉哥女友美照",
+      "link": "https://www.gamersky.com/news/202612/2280718.shtml",
+      "date": "2026-12-27T06:23:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "甲亢哥韩国行见超美韩团女星！俩人竟用中文聊天",
+      "link": "https://www.gamersky.com/news/202612/2280716.shtml",
+      "date": "2026-12-27T06:22:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "TVB女星陈熹潼新照",
+      "link": "https://www.gamersky.com/news/202612/2280715.shtml",
+      "date": "2026-12-27T06:21:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "PS5装上Win11后跑分曝光！性能媲美RTX 4060",
+      "link": "https://www.gamersky.com/news/202612/2280714.shtml",
+      "date": "2026-12-27T06:14:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "Zelda Producer Eiji Aonuma Says Switch 2 \"Still Has A Lot Of Untapped Potential\"",
+      "link": "https://www.nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential",
+      "date": "2026-12-27T06:00:00.000Z",
+      "summary": "He's already thinking about how to \"further leverage its capabilities\". Nintendo has already demonstrated what the Switch 2 is capable of, but it's reportedly confident it can get even more out of its",
+      "source": "Nintendo Life",
+      "companies": [
+        "nintendo"
+      ]
+    },
+    {
+      "title": "TES官宣JackeyLove离队！六年滔搏生涯结束",
+      "link": "https://www.gamersky.com/news/202612/2280711.shtml",
+      "date": "2026-12-27T05:52:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "狗头萝莉晒温泉照 羊羊女团火到日本的动态图",
+      "link": "https://www.gamersky.com/news/202612/2280712.shtml",
+      "date": "2026-12-27T05:50:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "卡普空建议：玩《生化9》DLC前先补5代和8代！",
+      "link": "https://www.gamersky.com/news/202612/2280710.shtml",
+      "date": "2026-12-27T05:38:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": [
+        "capcom"
+      ]
+    },
     {
       "title": "HBO哈利波特剧集以关键死亡开篇 编剧称双核心关键时刻",
       "link": "https://www.3dmgame.com/news/202612/3964283.html",
@@ -78,6 +606,14 @@
       "companies": []
     },
     {
+      "title": "曝顽皮狗黑人女光头将于明年秋发售！PS重磅独占",
+      "link": "https://www.gamersky.com/news/202612/2280708.shtml",
+      "date": "2026-12-27T05:27:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
       "title": "任天堂社长：只要还能承担成本 Switch 2就不涨价！",
       "link": "https://www.gamersky.com/news/202612/2280707.shtml",
       "date": "2026-12-27T05:11:00.000Z",
@@ -88,9 +624,33 @@
       ]
     },
     {
+      "title": "老外居然觉得女儿国国王长得平平无奇？",
+      "link": "https://www.gamersky.com/news/202612/2280744.shtml",
+      "date": "2026-12-27T04:25:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
       "title": "野兽先生10亿播放视频收入公布!约2500万元 正好回本",
       "link": "https://www.gamersky.com/news/202612/2280698.shtml",
       "date": "2026-12-27T04:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "多人目击巨型UFO！大小堪比航母 又是在美国",
+      "link": "https://www.gamersky.com/news/202612/2280702.shtml",
+      "date": "2026-12-27T04:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "《林冲：风雪山神庙》鲁智深变“脂包肌” 主创回应",
+      "link": "https://www.gamersky.com/news/202612/2280700.shtml",
+      "date": "2026-12-27T04:09:00.000Z",
       "summary": "",
       "source": "游民星空",
       "companies": []
@@ -362,6 +922,14 @@
     {
       "title": "吓哭了！《影之刃零》三面新Cos 新手最严厉的父亲",
       "link": "https://www.gamersky.com/news/202612/2280666.shtml",
+      "date": "2026-12-27T01:40:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "漫威官方回应唐尼回归！钢铁侠回归早就定好了",
+      "link": "https://www.gamersky.com/news/202612/2280667.shtml",
       "date": "2026-12-27T01:40:00.000Z",
       "summary": "",
       "source": "游民星空",
@@ -716,6 +1284,22 @@
       "companies": []
     },
     {
+      "title": "捡2.7万元手机称损坏已丢弃 被判赔失主10000元",
+      "link": "https://www.gamersky.com/news/202612/2280653.shtml",
+      "date": "2026-12-26T16:43:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "歌手许飞回应近期走红:像一场梦不愿醒来",
+      "link": "https://www.gamersky.com/news/202612/2280652.shtml",
+      "date": "2026-12-26T16:35:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
       "title": "Entergram announces Even the Student Council Has Its Holes! game for consoles",
       "link": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
       "date": "2026-12-26T16:00:21.000Z",
@@ -897,6 +1481,14 @@
       "title": "娄艺潇重新变回胡一菲！新美照来了",
       "link": "https://www.gamersky.com/news/202612/2280637.shtml",
       "date": "2026-12-26T14:10:00.000Z",
+      "summary": "",
+      "source": "游民星空",
+      "companies": []
+    },
+    {
+      "title": "4架无人机抬棺上山3分钟收费1.6万 官方回应了",
+      "link": "https://www.gamersky.com/news/202612/2280636.shtml",
+      "date": "2026-12-26T14:09:00.000Z",
       "summary": "",
       "source": "游民星空",
       "companies": []
@@ -1138,70 +1730,6 @@
       ]
     },
     {
-      "title": "列出今年你玩得最爽的游戏！不能是给他爱6或时之笛",
-      "link": "https://www.gamersky.com/news/202612/2280574.shtml",
-      "date": "2026-12-26T11:30:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《给他爱6》五大未解之谜！发售一个月仍无人破解",
-      "link": "https://www.gamersky.com/news/202612/2280570.shtml",
-      "date": "2026-12-26T11:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "中国多家AI公司集体抵制Claude！直接拉黑Anthropic",
-      "link": "https://www.gamersky.com/news/202612/2280572.shtml",
-      "date": "2026-12-26T11:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《老滚5》路径追踪MOD发布！RTX 5080最高90帧",
-      "link": "https://www.gamersky.com/news/202612/2280573.shtml",
-      "date": "2026-12-26T11:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "AMD矿卡变身PS5！成功运行《给他爱6》平均35帧",
-      "link": "https://www.gamersky.com/news/202612/2280571.shtml",
-      "date": "2026-12-26T11:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《逃离塔科夫》第二赛季“UNTAR”之手上线，《逃离塔科夫：竞技场》0.7.0跨年版本同步更新",
-      "link": "https://www.gcores.com/articles/224044",
-      "date": "2026-12-26T11:12:53.000Z",
-      "summary": "Battlestate Games发布《逃离塔科夫》大型更新，开启第二赛季“UNTAR”之手，同时推出《逃离塔科夫：竞技场》0.7.0跨年版本更新。《逃离塔科夫》带来全新地图“尽头”及Boss“Povodyr”、新武器FAMAS及G3，以及GPS定位、弹匣相关动作动画和物品栏操作选项拓展等一系列全新游戏机制和体验优化。《竞技场》则新增登机口和52层两张全新地图，并带来基于RenderStack技术",
-      "source": "机核",
-      "companies": []
-    },
-    {
-      "title": "大雷音寺是哪个大雷？成人用品不保密发货的囧图",
-      "link": "https://www.gamersky.com/news/202612/2280569.shtml",
-      "date": "2026-12-26T11:02:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "乌克兰野生动物救助中心在中国起号！发宫百万日常",
-      "link": "https://www.gamersky.com/news/202612/2280568.shtml",
-      "date": "2026-12-26T11:00:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
       "title": "《漫威争锋》NS2配件套装 游戏发售前现身零售渠道",
       "link": "https://www.3dmgame.com/news/202612/3964258.html",
       "date": "2026-12-26T10:56:44.419Z",
@@ -1210,62 +1738,6 @@
       "companies": [
         "netease"
       ]
-    },
-    {
-      "title": "萨博CEO称侏罗纪公园求生开发提速 演员阵容将公布",
-      "link": "https://www.3dmgame.com/news/202612/3964257.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "EDGE第432期评分揭晓 女王领域9分雷曼传奇重述7分",
-      "link": "https://www.3dmgame.com/news/202612/3964256.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "研究显示多平台玩家对AI生成游戏抵触情绪升温",
-      "link": "https://www.3dmgame.com/news/202612/3964255.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "PS5全新越狱链发布 支持最高14.40版本固件",
-      "link": "https://www.3dmgame.com/news/202612/3964254.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "《以撒的结合：重生》圣诞更新 优化道具协同每日跑联机",
-      "link": "https://www.3dmgame.com/news/202612/3964253.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "《仁王3》3.01.01更新 修复天草大乱DLC流程战斗装备BUG",
-      "link": "https://www.3dmgame.com/news/202612/3964252.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "数据挖掘已流出给他爱6测试版 数百载具文件名曝光",
-      "link": "https://www.3dmgame.com/news/202612/3964251.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
     },
     {
       "title": "《王国之心4》副总监称本作体量属系列顶级 2027年发售",
@@ -1288,78 +1760,6 @@
       ]
     },
     {
-      "title": "《乐高赛车》发售近三十年 迎来全新赛道更新",
-      "link": "https://www.3dmgame.com/news/202612/3964248.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "《昭和米国物语》主要内容完成 进入最终打磨",
-      "link": "https://www.3dmgame.com/news/202612/3964181.html",
-      "date": "2026-12-26T10:56:44.419Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": []
-    },
-    {
-      "title": "《给他爱6》强开DLSS5新实机!画质惊人 可观测最真实质感",
-      "link": "https://www.gamersky.com/news/202612/2280566.shtml",
-      "date": "2026-12-26T10:51:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《鬼武者：剑之道》官方真挚感谢玩家！新图释出 明年也请支持",
-      "link": "https://www.gamersky.com/news/202612/2280565.shtml",
-      "date": "2026-12-26T10:35:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "宝马5系一夜暴降14万 新车仅22.9万！到底是真是假",
-      "link": "https://www.gamersky.com/news/202612/2280613.shtml",
-      "date": "2026-12-26T10:19:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "全球限量500台，史上最强宾利来了！",
-      "link": "https://www.gamersky.com/news/202612/2280616.shtml",
-      "date": "2026-12-26T10:19:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "日本人疯狂研究怎么飞合肥 居然是为了去烧烤店看女团",
-      "link": "https://www.gamersky.com/news/202612/2280621.shtml",
-      "date": "2026-12-26T10:17:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "警惕新掌机、旧闪存！太无耻了！",
-      "link": "https://www.gamersky.com/news/202612/2280626.shtml",
-      "date": "2026-12-26T10:11:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《给他爱6》隐藏更新曝光！画面设置新选项",
-      "link": "https://www.gamersky.com/news/202612/2280557.shtml",
-      "date": "2026-12-26T10:08:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
       "title": "Hearing The Legend of Zelda: Ocarina of Time's Saria's Song for the very first time made me want to live in Kokiri Forest",
       "link": "https://www.eurogamer.net/the-legend-of-zelda-ocarina-of-time-best-of-2026",
       "date": "2026-12-26T10:00:00.000Z",
@@ -1372,16 +1772,6 @@
       "summaryZh": "2026 年即将结束，Eurogamer 回顾了过去 12 个月中我们最喜欢的一些视频游戏时刻，庆祝又一个辉煌的发布年。今天，玛丽回忆起她的经历"
     },
     {
-      "title": "The second RPS Christmas Cracker 2026",
-      "link": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-      "date": "2026-12-26T10:00:00.000Z",
-      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced ga",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "2026 年第二次 RPS 圣诞拉炮",
-      "summaryZh": "在这奇异的黄昏里。在圣诞节和下一次星际航行之间，RPS 树屋匆忙密谋。当惊慌失措的居民卷起装有爆炸物的衣服时，羽毛笔划伤，羊皮纸溢出。"
-    },
-    {
       "title": "Talking Point: What Are You Playing This Weekend? (26th December)",
       "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
       "date": "2026-12-26T10:00:00.000Z",
@@ -1392,38 +1782,6 @@
       ],
       "titleZh": "谈话要点：这个周末你玩什么？ （12月26日）",
       "summaryZh": "最节礼日。朋友们大家好，希望你们都度过了一个愉快、宁静的圣诞节——无论你们如何庆祝！这里有点安静，但任天堂的第一条火车确实让我们感到惊讶"
-    },
-    {
-      "title": "Steam全球畅销Top 2：一群痴人莽出了国产大作",
-      "link": "https://www.gamersky.com/news/202612/2280595.shtml",
-      "date": "2026-12-26T09:44:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "因为电脑被蚊子爆了 玩家开始对蚊子实行",
-      "link": "https://www.gamersky.com/news/202612/2280596.shtml",
-      "date": "2026-12-26T09:43:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "美团淘宝闪购取消超时罚款！骑手：还不如直接扣钱",
-      "link": "https://www.gamersky.com/news/202612/2280601.shtml",
-      "date": "2026-12-26T09:39:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "被网暴到退网的漫画家回归 第一件事居然是攻击粉丝",
-      "link": "https://www.gamersky.com/news/202612/2280606.shtml",
-      "date": "2026-12-26T09:36:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
     },
     {
       "title": "《龙之信条》《鬼泣》总监谈新作！尽快与玩家见面",
@@ -1446,38 +1804,6 @@
       ]
     },
     {
-      "title": "男子头晕疑中毒！豆包反复催就医 一查竟是大重病",
-      "link": "https://www.gamersky.com/news/202612/2280548.shtml",
-      "date": "2026-12-26T09:24:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《给他爱6》演员：成年人玩游戏就是浪费时间！",
-      "link": "https://www.gamersky.com/news/202612/2280547.shtml",
-      "date": "2026-12-26T09:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "安雅·泰勒-乔伊新图！黑纱透视裙",
-      "link": "https://www.gamersky.com/news/202612/2280545.shtml",
-      "date": "2026-12-26T09:11:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《符文工房6》终于有消息了！制作人官方喊话",
-      "link": "https://www.gamersky.com/news/202612/2280544.shtml",
-      "date": "2026-12-26T09:10:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
       "title": "女神异闻录总监年度游戏！时之笛第一鬼武者第二",
       "link": "https://www.gamersky.com/news/202612/2280543.shtml",
       "date": "2026-12-26T09:09:00.000Z",
@@ -1486,128 +1812,6 @@
       "companies": [
         "sega"
       ]
-    },
-    {
-      "title": "中国游戏统治PS5！日本商店前八 五个是国产",
-      "link": "https://www.gamersky.com/news/202612/2280542.shtml",
-      "date": "2026-12-26T09:06:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "光荣又展示审美！圣诞贺图用《卧龙2》中国抽象怪物",
-      "link": "https://www.gamersky.com/news/202612/2280541.shtml",
-      "date": "2026-12-26T09:03:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "Love Eternal Has One Of The Best (And Weirdest) Genre Mash Ups Of 2026",
-      "link": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/",
-      "date": "2026-12-26T09:00:00.000Z",
-      "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Of all the memorable and moving games this year, whether indie o",
-      "source": "GameSpot",
-      "companies": [],
-      "titleZh": "《爱情永恒》是 2026 年最好（也是最奇怪）的类型混搭之一",
-      "summaryZh": "这个故事是 GameSpot 2026 年最佳庆祝活动的一部分，其中我们回顾了我们最喜欢的游戏、时刻、角色等等。在今年所有令人难忘和感人的游戏中，无论是独立游戏还是"
-    },
-    {
-      "title": "44岁李茏怡新照",
-      "link": "https://www.gamersky.com/news/202612/2280539.shtml",
-      "date": "2026-12-26T08:57:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "知名女神张曼玉现在长这样！62岁颜值依旧能打",
-      "link": "https://www.gamersky.com/news/202612/2280538.shtml",
-      "date": "2026-12-26T08:56:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《给他爱6》玩家做出时间倒流MOD 整个世界开始倒放",
-      "link": "https://www.gamersky.com/news/202612/2280536.shtml",
-      "date": "2026-12-26T08:54:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "AI假图骗惨玩家！宣传图精美 330元买实物惨不忍睹",
-      "link": "https://www.gamersky.com/news/202612/2280534.shtml",
-      "date": "2026-12-26T08:52:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "玩1000遍只狼也不玩忍龙4？传统ACT不受人待见",
-      "link": "https://www.gamersky.com/news/202612/2280533.shtml",
-      "date": "2026-12-26T08:52:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "网友喊话沈腾演斯内普！大佬自制“沈内普”太魔性",
-      "link": "https://www.gamersky.com/news/202612/2280535.shtml",
-      "date": "2026-12-26T08:52:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "大连火锅店女员工下跪反转！涉事男子被刑拘",
-      "link": "https://www.gamersky.com/news/202612/2280530.shtml",
-      "date": "2026-12-26T08:43:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "豆瓣年度恐怖片TOP5出炉！神仙打架 第一堪称经典",
-      "link": "https://www.gamersky.com/news/202612/2280529.shtml",
-      "date": "2026-12-26T08:40:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "野兽先生昔日神作播放量破10亿！本人都惊了：太疯狂",
-      "link": "https://www.gamersky.com/news/202612/2280528.shtml",
-      "date": "2026-12-26T08:37:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "力挺！《霍格沃茨之遗》官方宣传《哈利·波特》新剧",
-      "link": "https://www.gamersky.com/news/202612/2280527.shtml",
-      "date": "2026-12-26T08:37:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "豆瓣年度华语电影TOP10出炉！沈腾龙餐馆拿下第二名",
-      "link": "https://www.gamersky.com/news/202612/2280526.shtml",
-      "date": "2026-12-26T08:36:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "7块就能爽杀！10款拳拳到肉的动作佳作闭眼入，每一款都能冲爆",
-      "link": "https://www.gamersky.com/news/202612/2278660.shtml",
-      "date": "2026-12-26T08:29:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
     },
     {
       "title": "可惜了！《巫师4》Lady Gaga加盟少了一大看点",
@@ -1630,30 +1834,6 @@
       ]
     },
     {
-      "title": "曝小米REDMI手机明年涨到7000元！内存价格飙升",
-      "link": "https://www.gamersky.com/news/202612/2280522.shtml",
-      "date": "2026-12-26T08:24:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "给他爱6恶心设计：云摄像头 自动报警完全无解？",
-      "link": "https://www.gamersky.com/news/202612/2280521.shtml",
-      "date": "2026-12-26T08:22:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "《给他爱6》排面拉满！迈阿密惊现大型无人机灯光秀",
-      "link": "https://www.gamersky.com/news/202612/2280519.shtml",
-      "date": "2026-12-26T08:19:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
       "title": "《最终幻想7》拆成三部很明智！游戏更出色 总监发声",
       "link": "https://www.gamersky.com/news/202612/2280518.shtml",
       "date": "2026-12-26T08:15:00.000Z",
@@ -1662,14 +1842,6 @@
       "companies": [
         "squareenix"
       ]
-    },
-    {
-      "title": "俄罗斯车评人：开完理想L9 脑子进水才买丰田陆巡",
-      "link": "https://www.gamersky.com/news/202612/2280517.shtml",
-      "date": "2026-12-26T08:14:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
     },
     {
       "title": "《生化9》里昂啥也不怕？卡普空：这辈子什么没见过",
@@ -1682,14 +1854,6 @@
       ]
     },
     {
-      "title": "金晨吐槽午餐肉像假的被指内涵王楚然！海底捞回应",
-      "link": "https://www.gamersky.com/news/202612/2280512.shtml",
-      "date": "2026-12-26T08:03:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
       "title": "玩家向R星举报盗版《给他爱6》 惨遭攻击",
       "link": "https://www.gamersky.com/news/202612/2280513.shtml",
       "date": "2026-12-26T08:03:00.000Z",
@@ -1698,56 +1862,6 @@
       "companies": [
         "taketwo"
       ]
-    },
-    {
-      "title": "What are we all playing this weekend?",
-      "link": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
-      "date": "2026-12-26T08:00:00.000Z",
-      "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as p",
-      "source": "Rock Paper Shotgun",
-      "companies": [],
-      "titleZh": "这个周末我们都玩什么？",
-      "summaryZh": "天气是否会保持寒冷、清爽的天气，适合在林地里散步，然后喝杯茶，吃剩菜，还是会下倾盆大雨，迫使人们进行一天的室内活动，例如户外活动？"
-    },
-    {
-      "title": "黄晓明自曝曾因",
-      "link": "https://www.gamersky.com/news/202612/2280509.shtml",
-      "date": "2026-12-26T07:54:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "曝《神鬼寓言》能与两人结婚！但离婚会分走一半财产",
-      "link": "https://www.gamersky.com/news/202612/2280507.shtml",
-      "date": "2026-12-26T07:49:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "太猎奇！光荣放出超丑贺图 别人家都是超美小姐姐",
-      "link": "https://www.gamersky.com/news/202612/2280506.shtml",
-      "date": "2026-12-26T07:48:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "金晨质疑海底捞午餐肉是假的 官方回应登热搜",
-      "link": "https://www.gamersky.com/news/202612/2280503.shtml",
-      "date": "2026-12-26T07:46:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
-    },
-    {
-      "title": "中国造出美女机器人！肌肤白嫩神似真人 细节太逼真",
-      "link": "https://www.gamersky.com/news/202612/2280589.shtml",
-      "date": "2026-12-26T07:46:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": []
     },
     {
       "title": "R星真神了！游戏里接吻能清场银行还能逃脱抓捕",
@@ -3170,17 +3284,6 @@
       "qualityScore": 3
     },
     {
-      "title": "《塞尔达》电影是完全的新故事！大胆还是偷懒？",
-      "link": "https://www.gamersky.com/news/202612/2278314.shtml",
-      "date": "2026-12-23T03:56:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month",
       "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month",
       "date": "2026-12-23T03:45:00.000Z",
@@ -3236,17 +3339,6 @@
         "mihoyo"
       ],
       "qualityScore": 4
-    },
-    {
-      "title": "塞尔达新电影或是系列历史起始！宫本茂：一切的开始",
-      "link": "https://www.gamersky.com/news/202612/2278122.shtml",
-      "date": "2026-12-23T02:13:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "nintendo"
-      ],
-      "qualityScore": 5
     },
     {
       "title": "索尼被曝正开发多款神秘新作！第一方悄悄憋大招",
@@ -5584,18 +5676,6 @@
       "qualityScore": 4
     },
     {
-      "title": "索尼CEO回应PS6！分析师：售价将高达1000美元",
-      "link": "https://www.gamersky.com/news/202612/2273298.shtml",
-      "date": "2026-12-18T02:58:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "sony",
-        "bandai"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "《反恐精英2》以逾3380万美元登顶2026年电竞赛事奖金榜",
       "link": "https://www.3dmgame.com/news/202612/3963580.html",
       "date": "2026-12-18T02:44:42.398Z",
@@ -6689,17 +6769,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《怪物猎人：荒野》DLC测试遇冷！在线峰值暴跌76.5%",
-      "link": "https://www.gamersky.com/news/202612/2267241.shtml",
-      "date": "2026-12-16T02:20:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "capcom"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/299505/",
       "date": "2026-12-16T01:39:00.000Z",
@@ -7515,32 +7584,6 @@
       ],
       "titleZh": "Santa Ragione的《Horses》在被Steam和Epic商店下架约一年后，推出了特别纪念版。",
       "summaryZh": "恐怖游戏《Horses》去年因被两大平台认定违反成人内容相关规则而遭到封禁，未能在Steam和Epic Games Store上发布，如今却……",
-      "qualityScore": 3
-    },
-    {
-      "title": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-      "link": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-      "date": "2026-12-03T15:05:00.000Z",
-      "summary": "One of Grand Theft Auto 6 's early big missions takes place at the end of Chapter 3. This is the game's first major heist, requiring a multi-step setup process before you could even attempt it, but on",
-      "source": "Eurogamer",
-      "companies": [
-        "taketwo"
-      ],
-      "titleZh": "《GTA 6》中最精彩的任务之一竟然有两种截然不同的结局，但没人知道究竟是什么导致了这种差异。",
-      "summaryZh": "《侠盗猎车手6》早期的重要任务之一发生在第三章末尾。这是游戏中首个大型抢劫行动，需要经历多步骤的准备过程才能尝试，然而……",
-      "qualityScore": 5
-    },
-    {
-      "title": "Love and destruction in Vice City: the captivating dynamic at the heart of GTA 6",
-      "link": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
-      "date": "2026-12-03T11:58:00.000Z",
-      "summary": "GTA is legendary for enabling players to indulge in spectacular destruction. In Grand Theft Auto 6 , however, that famous sense of destruction has a counterpart - an equally mighty form of creation - ",
-      "source": "Eurogamer",
-      "companies": [
-        "taketwo"
-      ],
-      "titleZh": "在罪恶都市中的爱与破坏：《GTA 6》核心引人入胜的动态。",
-      "summaryZh": "《GTA》以让玩家尽情享受壮观的破坏而闻名。然而，在《侠盗猎车手6》中，这种著名的破坏感有了一个对应的伙伴——同样强大的创造形式。",
       "qualityScore": 3
     },
     {
@@ -8632,17 +8675,6 @@
       "qualityScore": 4
     },
     {
-      "title": "《英雄联盟》2027年First Stand移师中国，参赛规模将创纪录",
-      "link": "https://www.3dmgame.com/news/202611/3960084.html",
-      "date": "2026-11-14T07:18:58.740Z",
-      "summary": "",
-      "source": "3DM游戏网",
-      "companies": [
-        "tencent"
-      ],
-      "qualityScore": 5
-    },
-    {
       "title": "《全境封锁：中心区域》评测",
       "link": "https://news.17173.com/content/11142026/060956999.shtml",
       "date": "2026-11-14T06:09:56.000Z",
@@ -9514,17 +9546,6 @@
       "qualityScore": 4
     },
     {
-      "title": "绝境突围！成都Wolves求生者默契救援四跑逆转胜局！——《第五人格》2026IVL秋季赛第五周赛报",
-      "link": "https://news.17173.com/content/11032026/111427183.shtml",
-      "date": "2026-11-03T11:14:27.000Z",
-      "summary": "",
-      "source": "17173",
-      "companies": [
-        "netease"
-      ],
-      "qualityScore": 4
-    },
-    {
       "title": "10月Steam新作近半数披露使用AI",
       "link": "https://www.gcores.com/articles/221856",
       "date": "2026-11-03T09:54:54.000Z",
@@ -9607,19 +9628,6 @@
       "titleZh": "由于改装者和一些重大泄露，《传送门》前传《白鲸 F-Stop》的剩余部分现在可以完全玩了",
       "summaryZh": "如果您是《传送门》或《半条命》的爱好者，您可能已经熟悉《F-Stop》，这是一部未发行的《传送门》前传，多年来一直保持神秘。早在2020年，就有很多",
       "qualityScore": 3
-    },
-    {
-      "title": "Valve's long-lost prototype Portal prequel appears online after nearly 20 years",
-      "link": "https://www.pcgamer.com/games/fps/valves-long-lost-prototype-portal-prequel-appears-online-after-nearly-20-years/",
-      "date": "2026-11-01T17:44:47.000Z",
-      "summary": "F-Stop was a result of a post-Orange Box, 2007 Valve game jam.",
-      "source": "PC Gamer",
-      "companies": [
-        "valve"
-      ],
-      "titleZh": "Valve 失传已久的《传送门》前传原型在近 20 年后再次上线",
-      "summaryZh": "F-Stop 是 2007 年 Orange Box 之后 Valve 游戏即兴创作的结果。",
-      "qualityScore": 4
     },
     {
       "title": "Petit Planet coming to Switch 2 in 2027",
@@ -9751,17 +9759,6 @@
       "source": "游研社",
       "companies": [
         "ubisoft"
-      ],
-      "qualityScore": 5
-    },
-    {
-      "title": "米哈游泄密人员被判赔100万元！非法获取解包测试版",
-      "link": "https://www.gamersky.com/news/202610/2236335.shtml",
-      "date": "2026-10-28T06:23:00.000Z",
-      "summary": "",
-      "source": "游民星空",
-      "companies": [
-        "mihoyo"
       ],
       "qualityScore": 5
     }
