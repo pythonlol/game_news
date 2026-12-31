@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2026-12-31T07:24:32.717Z",
+  "updatedAt": "2026-12-31T15:36:19.789Z",
   "sources": [
+    {
+      "name": "Steam 官方新闻",
+      "status": "ok",
+      "count": 20
+    },
     {
       "name": "Xbox Wire",
       "status": "ok",
@@ -10,11 +15,6 @@
       "name": "GameSpot",
       "status": "ok",
       "count": 15
-    },
-    {
-      "name": "Steam 官方新闻",
-      "status": "ok",
-      "count": 20
     },
     {
       "name": "Eurogamer",
@@ -52,24 +52,24 @@
       "count": 20
     },
     {
+      "name": "游民星空",
+      "status": "ok",
+      "count": 99
+    },
+    {
       "name": "游研社",
       "status": "ok",
       "count": 12
     },
     {
-      "name": "游民星空",
+      "name": "3DM游戏网",
       "status": "ok",
-      "count": 102
+      "count": 34
     },
     {
       "name": "17173",
       "status": "ok",
-      "count": 25
-    },
-    {
-      "name": "3DM游戏网",
-      "status": "ok",
-      "count": 34
+      "count": 24
     },
     {
       "name": "PlayStation Blog",
